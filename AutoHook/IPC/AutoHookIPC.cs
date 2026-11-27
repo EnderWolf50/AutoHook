@@ -53,6 +53,7 @@ public class AutoHookIPC
         Service.Save();
     }
 
+    [EzIPC]
     public void SetPresetAutogig(string preset)
     {
         Service.Save();
@@ -98,6 +99,16 @@ public class AutoHookIPC
         if (selected == null) return;
         _cfg.HookPresets.RemovePreset(selected.UniqueId);
         _cfg.HookPresets.SelectedPreset = null;
+        Service.Save();
+    }
+
+    [EzIPC]
+    public void DeleteSelectedAutogigPreset()
+    {
+        var selected = _cfg.AutoGigConfig.SelectedPreset;
+        if (selected == null) return;
+        _cfg.AutoGigConfig.RemovePreset(selected.UniqueId);
+        _cfg.AutoGigConfig.SelectedPreset = null;
         Service.Save();
     }
 
