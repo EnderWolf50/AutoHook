@@ -18,23 +18,23 @@
 
 `$DALAMUD_HOME` (machine-local environment variable) points at the Taiwan Dalamud API 13 installation. AutoHook and `PunishLib` both receive an explicit `DalamudLibPath` so they resolve the same assembly set.
 
-```bash
-dotnet restore AutoHook/AutoHook.csproj --locked-mode \
-  "-p:DalamudLibPath=${DALAMUD_HOME}\\" --nologo
+Build command, run from the repository root:
 
-dotnet build AutoHook/AutoHook.csproj -c Release --no-restore \
-  "-p:DalamudLibPath=${DALAMUD_HOME}\\" --nologo
+```bash
+dotnet restore AutoHook/AutoHook.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build AutoHook/AutoHook.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
 ```
 
-Last verified (date: Not recorded; whether that build included the uncommitted IPC change: Not recorded):
+Last verified build: 2026-11-27, commit `b55fc06d2`:
 
-- Locked restore passed.
-- Release build passed with upstream warnings and no errors.
-- Package: `AutoHook/bin/Release/AutoHook/latest.zip`.
 - `DalamudApiLevel`: 13.
 - `AssemblyVersion`: 5.0.0.11.
-- `latest.zip` SHA-256: `9c619ecdbe430251328ddfa528d9e5159260b43de9cf9bf22ef4c87e5bf43cf3`.
-- Deployment: the Release root copied to the local plugin directory, excluding the package directory `AutoHook/bin/Release/AutoHook` so no nested duplicate appears. 18 files copied and each matched to the Release output by SHA-256; no extra or nested files at the destination.
+- Package: `AutoHook/bin/Release/AutoHook/latest.zip`.
+- `latest.zip` SHA-256: `c5978a137d5f49831f391e10b40f85a85574defffd4b6efba8490be399c3285c`.
+
+This build supersedes the earlier `latest.zip` SHA-256 `9c619ecd…`, which no longer matched the file on disk. An earlier build passed the locked restore and the Release build with upstream warnings and no errors.
+
+Deployed on 2026-11-27 to `<deployRoot>/AutoHook`, every file verified by SHA-256 against the Release output, with the package subfolder excluded. The package directory `AutoHook/bin/Release/AutoHook` was excluded so no nested duplicate appears; an earlier deploy copied 18 files and found no extra or nested files at the destination. `<deployRoot>` is the machine's plugin collection folder, recorded in the home repo's gitignored `.local/dalamud.json`.
 
 ## Runtime verification
 
