@@ -201,7 +201,7 @@ d4d93ddcc0	AutoHook/PluginChangelog.cs	43	preserve	-	4.3.3.1
 5b087a4990	AutoHook/PluginChangelog.cs	47	translate	P1	!!Autohook is looking for a maintainer!!		!!Autohook 正在尋找維護者!!	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 89ccd654ef	AutoHook/PluginChangelog.cs	48	translate	P1	Add initial support for Cosmic Exploration	Cosmic Exploration=宇宙探索#Addon:3849:0	新增宇宙探索的初步支援	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 6d4b2fbac0	AutoHook/PluginChangelog.cs	49	translate	P1	Add Stellar Hookset option	Stellar Hookset=華麗提鉤#Action:41278:0;Hook=提鉤#Action:296:0	新增華麗提鉤選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
-79e024a581	AutoHook/PluginChangelog.cs	50	translate	P1	Add All Baits and All Moochs to custom presets	Mooch=以小釣大#Action:297:0;Presets=預設#Lobby:200:3	在自訂預設中新增所有釣餌與所有以小釣大	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: bait=釣餌
+79e024a581	AutoHook/PluginChangelog.cs	50	translate	P1	Add All Baits and All Moochs to custom presets	Mooch=以小釣大#Action:297:0;Presets=預設#Lobby:200:3	在自訂預設中新增「所有釣餌」與「所有以小釣大用魚」選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: bait=釣餌
 592aee48ff	AutoHook/PluginChangelog.cs	54	translate	P1	Fixed CE baits not being swapped	!Fixed=固定#Addon:7982:0;!CE=青磷水#Addon:11344:0	修正 CE 釣餌未切換的問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: bait=釣餌
 3ddc25fd76	AutoHook/PluginChangelog.cs	57	preserve	-	4.3.2.3			
 93b8c4fa7d	AutoHook/PluginChangelog.cs	61	translate	P1	Translation Update		翻譯更新	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
@@ -212,7 +212,7 @@ f3e0cc08e7	AutoHook/PluginChangelog.cs	75	preserve	-	4.3.2.0
 d1cb77abb6	AutoHook/PluginChangelog.cs	79	translate	P1	Added a new condition for hooking: Only when Prize Catch is active/not active	!Condition=狀態#Addon:215:0;!Condition=耐久度#Addon:498:0;Condition=條件#Addon:3625:0;Prize Catch=大魚獵手#Action:26806:0;!Prize Catch=下次必定釣到大尺寸的魚#Status:2780:0;Hook=提鉤#Action:296:0	新增提鉤條件：僅在大魚獵手生效／未生效時	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 359c5b7948	AutoHook/PluginChangelog.cs	83	translate	P1	Small UI update for nested options (sorry i know its ugly)		巢狀選項的小幅 UI 更新（抱歉，我知道很醜）	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 42b9906c0f	AutoHook/PluginChangelog.cs	84	translate	P1	Updated bite timers for preset generation	Updated=更新#Addon:11189:0;Preset=預設#Addon:14686:0;bite=咬鉤#glossary	更新預設產生的咬鉤計時	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: bite=咬鉤
-ec85d3bc9a	AutoHook/PluginChangelog.cs	85	translate	P1	Fixed a bug where the some options were being saved correctly	!Fixed=固定#Addon:7982:0	修正部分選項儲存正確的錯誤	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
+ec85d3bc9a	AutoHook/PluginChangelog.cs	85	translate	P1	Fixed a bug where the some options were being saved correctly	!Fixed=固定#Addon:7982:0	修正部分選項未正確儲存的問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 cd4e519f90	AutoHook/PluginChangelog.cs	86	translate	P1	Translation Update		翻譯更新	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 3027cc9d74	AutoHook/PluginChangelog.cs	89	preserve	-	4.3.1.10			
 4dd00e0117	AutoHook/PluginChangelog.cs	93	translate	P1	You can now Drag and Drop to organize the presets order. Folders will be added another time	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Presets=預設#Lobby:200:3	現在可以拖放來整理預設的順序。資料夾之後再加入	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: folder=資料夾
@@ -220,7 +220,7 @@ cd4e519f90	AutoHook/PluginChangelog.cs	86	translate	P1	Translation Update		翻�
 24d8edbc91	AutoHook/PluginChangelog.cs	100	translate	P1	Fixed AutoGig	!Fixed=固定#Addon:7982:0	修正 AutoGig	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 5132da61d7	AutoHook/PluginChangelog.cs	103	preserve	-	4.3.1.x			
 1de3843574	AutoHook/PluginChangelog.cs	107	translate	P1	7.1 Update		7.1 更新	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
-697db32028	AutoHook/PluginChangelog.cs	111	translate	P1	Fixed Ver/Amb Lures	!Fixed=固定#Addon:7982:0	修正萬能／雄心誘餌	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: lure=誘餌
+697db32028	AutoHook/PluginChangelog.cs	111	translate	P1	Fixed Ver/Amb Lures	!Fixed=固定#Addon:7982:0	修正萬能擬餌與雄心之餌	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: lure=誘餌
 705b6fecd1	AutoHook/PluginChangelog.cs	112	translate	P1	Localization Update		在地化更新	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 f4af90af98	AutoHook/PluginChangelog.cs	115	preserve	-	4.3.0.x			
 378576644e	AutoHook/PluginChangelog.cs	119	translate	P1	Improved Status display at the top to show more information about why the plugin didn't hook	plugin=插件#glossary;Hook=提鉤#Action:296:0	改進頂部的狀態顯示，提供更多插件未提鉤原因的資訊	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
@@ -249,7 +249,7 @@ afc2240f41	AutoHook/PluginChangelog.cs	152	translate	P1	Small changes to the pre
 c5e60f9af0	AutoHook/PluginChangelog.cs	160	translate	P1	Added new /ahbait command for swapping baits using names or id		新增 /ahbait 指令，可用名稱或 ID 切換釣餌	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: bait=釣餌
 9877e6629f	AutoHook/PluginChangelog.cs	163	preserve	-	4.2.8.2			
 cdbedbf334	AutoHook/PluginChangelog.cs	167	translate	P1	Initial support for swimbait to be recognized as bait/mooch. This will be improved later	Mooch=以小釣大#Action:297:0;Swimbait=游動餌#Addon:3852:0;bait=釣餌#glossary	初步支援將游動餌識別為釣餌／以小釣大。之後會再改進	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: bait=釣餌
-0304c07a75	AutoHook/PluginChangelog.cs	168	translate	P1	Added optional delay before canceling a bite in the	bite=咬鉤#glossary	新增取消咬鉤前的選用延遲，位於	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: bite=咬鉤
+0304c07a75	AutoHook/PluginChangelog.cs	168	translate	P1	Added optional delay before canceling a bite in the	bite=咬鉤#glossary	新增可選的延遲，供取消咬鉤前使用	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: bite=咬鉤
 16a8a6226e	AutoHook/PluginChangelog.cs	172	translate	P1	Preset List can be resized	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設清單可以調整大小	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 f393a6af6d	AutoHook/PluginChangelog.cs	173	translate	P1	Fixed animation cancel spamming collect	!Fixed=固定#Addon:7982:0	修正取消動畫時連續使用收藏品採集的問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 22af971a17	AutoHook/PluginChangelog.cs	174	translate	P1	Fixed preset DropDownMenu, i hate ImGui	!Fixed=固定#Addon:7982:0;Preset=預設#Addon:14686:0	修正預設下拉選單，我討厭 ImGui	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
@@ -276,7 +276,7 @@ d299c588b9	AutoHook/PluginChangelog.cs	228	preserve	-	4.2.3.0
 0551ab2d29	AutoHook/PluginChangelog.cs	239	translate	P1	Localization Update		在地化更新	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 8cbd44aa89	AutoHook/PluginChangelog.cs	242	preserve	-	4.2.2.0			
 938c268e78	AutoHook/PluginChangelog.cs	246	translate	P1	Update to net8		更新至 net8	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
-963c5f4563	AutoHook/PluginChangelog.cs	247	translate	P1	Added 'use only when mooch2 is on cd' options to msb and patience.	Mooch=以小釣大#Action:297:0;Patience=耐心#Action:4102:0	為熟練漁技與耐心新增「僅在以小釣大II 冷卻中時使用」選項。	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
+963c5f4563	AutoHook/PluginChangelog.cs	247	translate	P1	Added 'use only when mooch2 is on cd' options to msb and patience.	Mooch=以小釣大#Action:297:0;Patience=耐心#Action:4102:0	為熟練漁技與耐心新增「僅在以小釣大II 冷卻期間使用」選項。	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 6b30d95395	AutoHook/PluginChangelog.cs	250	preserve	-	4.2.1.9			
 8ed0cb0ee6	AutoHook/PluginChangelog.cs	254	translate	P1	Added an option to only use Makeshift Bait when mooch is not available	Makeshift Bait=熟練漁技#Action:26805:0;!Makeshift Bait=不受以小釣大發動條件限制#Status:2779:0;!Not Available=現在無法領取任務。#Addon:3681:0;Mooch=以小釣大#Action:297:0	新增僅在無法以小釣大時使用熟練漁技的選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 70d3d0b406	AutoHook/PluginChangelog.cs	257	preserve	-	4.2.1.8			
@@ -311,7 +311,7 @@ f846021643	AutoHook/PluginChangelog.cs	323	translate	P1	4.2.0.7 - Wrong text in 
 dd71095444	AutoHook/PluginChangelog.cs	325	translate	P1	4.2.0.5 - You can now choose to let Cast Line cancel mooch or not (always cancelled before)	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0;Mooch=以小釣大#Action:297:0;Cast=拋竿#Action:289:0	4.2.0.5 - 現在可以選擇是否讓拋竿取消以小釣大（之前一律取消）	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 7a1448d815	AutoHook/PluginChangelog.cs	326	translate	P1	Reduced the size of preset exports (by a lot)	Preset=預設#Addon:14686:0	縮小預設匯出的大小（大幅縮小）	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 2ce725a510	AutoHook/PluginChangelog.cs	327	translate	P1	When a fish is set to Never Mooch, actions will now be able to cancel that mooching attempt	Mooch=以小釣大#Action:297:0	當魚設為永不以小釣大時，技能現在可以取消該次以小釣大	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
-b8cdb7a38b	AutoHook/PluginChangelog.cs	328	translate	P1	Added option to not hide Extra/Autocast when they are disabled		新增停用時不隱藏額外／自動施放的選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
+b8cdb7a38b	AutoHook/PluginChangelog.cs	328	translate	P1	Added option to not hide Extra/Autocast when they are disabled		新增選項，可在額外設定／自動施放停用時繼續顯示這些選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 8768ebf760	AutoHook/PluginChangelog.cs	331	preserve	-	4.1.0.8			
 322b0bd758	AutoHook/PluginChangelog.cs	335	translate	P1	Fixed hook timers for Normal/Patience Hooks	!Fixed=固定#Addon:7982:0;Hook=提鉤#Action:296:0;Patience=耐心#Action:4102:0	修正普通／耐心提鉤的提鉤計時	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 47ace16062	AutoHook/PluginChangelog.cs	338	preserve	-	4.1.0.7			
@@ -328,7 +328,7 @@ ea130b40b6	AutoHook/PluginChangelog.cs	369	translate	P1	Another rework on the ho
 80899e3ce6	AutoHook/PluginChangelog.cs	370	translate	P1	Each Bite (!, !!, !!!) has its own configuration	bite=咬鉤#glossary	每種咬鉤（!、!!、!!!）都有自己的設定	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: bite=咬鉤
 10d7627f76	AutoHook/PluginChangelog.cs	371	translate	P1	You can now make a separate hooking config for intuition	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Hook=提鉤#Action:296:0	現在可以為漁師之識建立獨立的提鉤設定	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 8fa161e7a1	AutoHook/PluginChangelog.cs	375	translate	P1	Bait/Mooch tab were moved to a new Hooking tab	Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;bait=釣餌#glossary	釣餌／以小釣大分頁已移至新的提鉤分頁	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: bait=釣餌
-e54e4c490d	AutoHook/PluginChangelog.cs	376	translate	P1	Default Preset was renamed to Global Preset	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設預設已更名為全域預設	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
+e54e4c490d	AutoHook/PluginChangelog.cs	376	translate	P1	Default Preset was renamed to Global Preset	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	「預設配置」已更名為「全域預設」	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 19a413091d	AutoHook/PluginChangelog.cs	377	translate	P1	Added an option to swap the UI style (just a bit) in the config / guides tab		在設定／指南分頁新增切換 UI 樣式（只有一點）的選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 2e3a8fe569	AutoHook/PluginChangelog.cs	378	translate	P1	Added an option to cast cordial outside of the specified time window	Cordial=強心劑#Item:6141:9	新增在指定時段外使用強心劑的選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 e06cb796ff	AutoHook/PluginChangelog.cs	381	preserve	-	4.0.0.8			
@@ -336,14 +336,14 @@ e06cb796ff	AutoHook/PluginChangelog.cs	381	preserve	-	4.0.0.8
 a7385a18e4	AutoHook/PluginChangelog.cs	386	translate	P1	Added logging to try and debug Spearfishing problems	spearfishing=刺魚#glossary	新增記錄以嘗試除錯刺魚問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: spearfishing=刺魚
 0c0d371c6c	AutoHook/PluginChangelog.cs	389	preserve	-	4.0.0.7			
 769a69e814	AutoHook/PluginChangelog.cs	393	translate	P1	Fixed an issue swapping presets if the fish escaped/not hooked	!Fixed=固定#Addon:7982:0;Hook=提鉤#Action:296:0;Presets=預設#Lobby:200:3	修正魚逃走／未提鉤時切換預設的問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
-778e3e9f44	AutoHook/PluginChangelog.cs	394	translate	P1	Fixed an issue when trying to add new presets without changing the default name of existing ones (New Preset 1,2,3...)	!Fixed=固定#Addon:7982:0;Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0;Presets=預設#Lobby:200:3	修正未變更現有預設的預設名稱（新預設 1,2,3...）就新增預設時的問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
+778e3e9f44	AutoHook/PluginChangelog.cs	394	translate	P1	Fixed an issue when trying to add new presets without changing the default name of existing ones (New Preset 1,2,3...)	!Fixed=固定#Addon:7982:0;Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0;Presets=預設#Lobby:200:3	修正保留既有預設的原始名稱（新預設 1,2,3...）時新增預設所發生的問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 d7519a815e	AutoHook/PluginChangelog.cs	397	preserve	-	4.0.0.6			
 b8a0fef37b	AutoHook/PluginChangelog.cs	401	translate	P1	Issue where clicking a button in the custom Mooch tab would corrupt all fonts has been fixed.	Mooch=以小釣大#Action:297:0	已修正在自訂以小釣大分頁按下按鈕會讓所有字型損壞的問題。	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 329480a751	AutoHook/PluginChangelog.cs	402	translate	P1	Fixed the letter case for Makeshift Bait	!Fixed=固定#Addon:7982:0;Makeshift Bait=熟練漁技#Action:26805:0;!Makeshift Bait=不受以小釣大發動條件限制#Status:2779:0	修正熟練漁技的大小寫	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 544fc444d2	AutoHook/PluginChangelog.cs	405	preserve	-	4.0.0.5			
 87d0189331	AutoHook/PluginChangelog.cs	409	translate	P1	Auto Casts can now be re-ordered to be used in a different priority		自動施放現在可以重新排序，以不同的優先順序使用	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 2a898ad123	AutoHook/PluginChangelog.cs	410	translate	P1	Allows bait to be imported from selected bait in game	bait=釣餌#glossary	允許從遊戲中選擇的釣餌匯入釣餌	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: bait=釣餌
-ef95f15ab7	AutoHook/PluginChangelog.cs	411	translate	P1	Allow casting only within specific Eorzea times		允許僅在特定艾奧傑亞時間內施放	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
+ef95f15ab7	AutoHook/PluginChangelog.cs	411	translate	P1	Allow casting only within specific Eorzea times		僅允許在指定的艾奧傑亞時段內自動施放	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 c7da6c8a91	AutoHook/PluginChangelog.cs	415	translate	P1	Allow to stop/quit fishing after intuition is lost	Quit=中斷#Action:299:0	允許在失去漁師之識後停止／中斷釣魚	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 7a94090fb9	AutoHook/PluginChangelog.cs	416	translate	P1	Fixed issue where certain actions would still be used if the plugin was disabled	!Fixed=固定#Addon:7982:0;plugin=插件#glossary	修正插件停用時仍會使用某些技能的問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 9f9640e170	AutoHook/PluginChangelog.cs	419	preserve	-	4.0.0.4			
@@ -358,7 +358,7 @@ b5b76f67d4	AutoHook/PluginChangelog.cs	429	translate	P1	"- -Added an option to r
 9adcaca72f	AutoHook/PluginChangelog.cs	431	translate	P1	- -Added an option to reset the counter when a preset swap happens.	Preset=預設#Addon:14686:0	- -新增切換預設時重設計數器的選項。	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 16d11cd6aa	AutoHook/PluginChangelog.cs	435	translate	P1	Fix spectral current settings not working.	Spectral Current=幻海流#Weather:145:1	修正幻海流設定無效的問題。	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 5cf553e4a2	AutoHook/PluginChangelog.cs	438	preserve	-	4.0.0.3			
-09435d8c6b	AutoHook/PluginChangelog.cs	442	translate	P1	Enabling Extra Casts or Auto Casts in a preset will disable the corresponding config in the opposite kind of preset (i.e enabling Default Auto Casts will disable Custom Auto Casts and vice versa)	Preset=預設#Addon:14686:0	在預設中啟用額外設定或自動施放，會停用另一種預設中對應的設定（即啟用預設的自動施放會停用自訂的自動施放，反之亦然）	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
+09435d8c6b	AutoHook/PluginChangelog.cs	442	translate	P1	Enabling Extra Casts or Auto Casts in a preset will disable the corresponding config in the opposite kind of preset (i.e enabling Default Auto Casts will disable Custom Auto Casts and vice versa)	Preset=預設#Addon:14686:0	在某個預設中啟用額外設定或自動施放，會停用另一類預設的對應設定（例如啟用預設配置的自動施放，會停用自訂預設的自動施放，反之亦然）	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 eb76af541b	AutoHook/PluginChangelog.cs	446	translate	P1	"Fix new ""Use Cordials before Thaliak's Favor"" setting"	Thaliak's Favor=沙利亞克的恩寵#Action:26804:0;Cordial=強心劑#Item:6141:9	修正新的「在沙利亞克的恩寵之前使用強心劑」設定	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 811fddfa4d	AutoHook/PluginChangelog.cs	447	translate	P1	Allow setting GP threshold for Thaliak's Favor down to 0 instead of 3	Thaliak's Favor=沙利亞克的恩寵#Action:26804:0	允許沙利亞克的恩寵的 GP 門檻設為最低 0，而不是 3	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 f7b1d2c59d	AutoHook/PluginChangelog.cs	450	preserve	-	4.0.0.2			
@@ -427,7 +427,7 @@ b422615635	AutoHook/PluginChangelog.cs	595	translate	P1	Added an option to only 
 71281a9424	AutoHook/PluginUI.cs	33	preserve	-	{0} {1}			
 38d0535de2	AutoHook/PluginUI.cs	33	preserve	-				
 9263ce413a	AutoHook/PluginUI.cs	42	preserve	-	https://ko-fi.com/initialdet			
-d660fb0a47	AutoHook/PluginUI.cs	44	translate	P1	Support AutoHook	!Support=服務#Addon:1133:0	支持 AutoHook	
+d660fb0a47	AutoHook/PluginUI.cs	44	translate	P1	Support AutoHook	!Support=服務#Addon:1133:0	贊助 AutoHook	
 f441f89912	AutoHook/PluginUI.cs	87	internal-id	-	###PluginEnable			
 028de35f58	AutoHook/PluginUI.cs	135	internal-id	-	debug			
 5e51680312	AutoHook/PluginUI.cs	137	preserve	-	DebugWIndows			
@@ -519,11 +519,11 @@ eefabab2ab	AutoHook/Resources/Localization/UIStrings.resx	148	translate	P1	Expor
 1f900b5a39	AutoHook/Resources/Localization/UIStrings.resx	151	translate	P1	Preset exported to the clipboard	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設已匯出至剪貼簿	
 8ce36689c8	AutoHook/Resources/Localization/UIStrings.resx	154	translate	P1	A preset with the same name already exists	Preset=預設#Addon:14686:0	已有相同名稱的預設	
 eb1da7dad1	AutoHook/Resources/Localization/UIStrings.resx	157	translate	P1	A preset with the same name already exists	Preset=預設#Addon:14686:0	已有相同名稱的預設	
-e25171e899	AutoHook/Resources/Localization/UIStrings.resx	160	translate	P1	Current bait/mooch:	Mooch=以小釣大#Action:297:0;bait=釣餌#glossary	目前的釣餌／以小釣大：	glossary: bait=釣餌
-34bbd9003a	AutoHook/Resources/Localization/UIStrings.resx	163	translate	P1	Add Current Bait/Mooch	Mooch=以小釣大#Action:297:0;bait=釣餌#glossary	加入目前的釣餌／以小釣大	glossary: bait=釣餌
+e25171e899	AutoHook/Resources/Localization/UIStrings.resx	160	translate	P1	Current bait/mooch:	Mooch=以小釣大#Action:297:0;bait=釣餌#glossary	目前的釣餌／以小釣大用魚：	glossary: bait=釣餌
+34bbd9003a	AutoHook/Resources/Localization/UIStrings.resx	163	translate	P1	Add Current Bait/Mooch	Mooch=以小釣大#Action:297:0;bait=釣餌#glossary	加入目前的釣餌／以小釣大用魚	glossary: bait=釣餌
 de669d1290	AutoHook/Resources/Localization/UIStrings.resx	166	translate	P1	is enabled by default when new bait/mooch is added 	Mooch=以小釣大#Action:297:0;bait=釣餌#glossary	在加入新的釣餌／以小釣大時預設為啟用	glossary: bait=釣餌
-6322ec20f9	AutoHook/Resources/Localization/UIStrings.resx	169	translate	P1	"""All Baits"" and ""All Mooches"" have the lowest priority"	Mooch=以小釣大#Action:297:0	「所有釣餌」與「所有以小釣大」的優先順序最低	glossary: bait=釣餌
-31aaae4679	AutoHook/Resources/Localization/UIStrings.resx	172	translate	P1	New bait/mooch	Mooch=以小釣大#Action:297:0;bait=釣餌#glossary	新的釣餌／以小釣大	glossary: bait=釣餌
+6322ec20f9	AutoHook/Resources/Localization/UIStrings.resx	169	translate	P1	"""All Baits"" and ""All Mooches"" have the lowest priority"	Mooch=以小釣大#Action:297:0	「所有釣餌」與「所有以小釣大用魚」的優先順序最低	glossary: bait=釣餌
+31aaae4679	AutoHook/Resources/Localization/UIStrings.resx	172	translate	P1	New bait/mooch	Mooch=以小釣大#Action:297:0;bait=釣餌#glossary	新的釣餌／以小釣大用魚	glossary: bait=釣餌
 6080279d7d	AutoHook/Resources/Localization/UIStrings.resx	175	preserve	-	EditMe			resx key EditMe is unused in code
 47102608c8	AutoHook/Resources/Localization/UIStrings.resx	178	translate	P1	Add		加入	
 297c2dc7f2	AutoHook/Resources/Localization/UIStrings.resx	181	translate	P1	Hold SHIFT to delete.	Hold=按住#Addon:7793:0;!Hold=保留#Addon:8136:0	按住 SHIFT 以刪除。	
@@ -548,13 +548,13 @@ e2900e06f2	AutoHook/Resources/Localization/UIStrings.resx	232	translate	P1	None	
 1c879bc5b5	AutoHook/Resources/Localization/UIStrings.resx	241	translate	P1	Check the new changes in the Changelog below		請在下方的更新日誌查看新的變更	
 cbd5b539b7	AutoHook/Resources/Localization/UIStrings.resx	244	translate	P1	Click here to report an issue or make a suggestion		按此回報問題或提出建議	
 00d513ed20	AutoHook/Resources/Localization/UIStrings.resx	247	translate	P1	Changelog		更新日誌	
-a1508078e6	AutoHook/Resources/Localization/UIStrings.resx	250	translate	P1	Hook Weak (!)	!Weak=弱：標準#Addon:4251:0;!Weak=低#Addon:16347:0;Hook=提鉤#Action:296:0	弱咬鉤時提鉤 (!)	
-b6eb443972	AutoHook/Resources/Localization/UIStrings.resx	253	translate	P1	Hook Strong (!!)	!Strong=強：高負荷#Addon:4250:0;!Strong=高#Addon:16346:0;Hook=提鉤#Action:296:0	強咬鉤時提鉤 (!!)	
-ef2b6cad3c	AutoHook/Resources/Localization/UIStrings.resx	256	translate	P1	Hook Legendary (!!!)	Hook=提鉤#Action:296:0	傳說咬鉤時提鉤 (!!!)	
+a1508078e6	AutoHook/Resources/Localization/UIStrings.resx	250	translate	P1	Hook Weak (!)	!Weak=弱：標準#Addon:4251:0;!Weak=低#Addon:16347:0;Hook=提鉤#Action:296:0	輕竿時提鉤 (!)	
+b6eb443972	AutoHook/Resources/Localization/UIStrings.resx	253	translate	P1	Hook Strong (!!)	!Strong=強：高負荷#Addon:4250:0;!Strong=高#Addon:16346:0;Hook=提鉤#Action:296:0	重竿時提鉤 (!!)	
+ef2b6cad3c	AutoHook/Resources/Localization/UIStrings.resx	256	translate	P1	Hook Legendary (!!!)	Hook=提鉤#Action:296:0	魚王竿時提鉤 (!!!)	
 ed6f32fd8c	AutoHook/Resources/Localization/UIStrings.resx	259	translate	P1	"""Hook"" will be used if Patience is not up"	Hook=提鉤#Action:296:0;Patience=耐心#Action:4102:0	耐心未生效時將使用「提鉤」	
 f4c91a1cbb	AutoHook/Resources/Localization/UIStrings.resx	262	translate	P1	Precision Hookset	Precision Hookset=精準提鉤#Addon:3854:0;Hook=提鉤#Action:296:0	精準提鉤	
 fbcb4de64c	AutoHook/Resources/Localization/UIStrings.resx	265	translate	P1	Powerful Hookset	Powerful Hookset=強力提鉤#Addon:3853:0;Hook=提鉤#Action:296:0	強力提鉤	
-70d74c5bcd	AutoHook/Resources/Localization/UIStrings.resx	268	translate	P1	Mooch/Bait Name	Mooch=以小釣大#Action:297:0;bait=釣餌#glossary	以小釣大／釣餌名稱	glossary: bait=釣餌
+70d74c5bcd	AutoHook/Resources/Localization/UIStrings.resx	268	translate	P1	Mooch/Bait Name	Mooch=以小釣大#Action:297:0;bait=釣餌#glossary	以小釣大用魚／釣餌名稱	glossary: bait=釣餌
 7b0dd284fd	AutoHook/Resources/Localization/UIStrings.resx	271	translate	P1	Bait already exists	bait=釣餌#glossary	釣餌已存在	glossary: bait=釣餌
 b3ac29f060	AutoHook/Resources/Localization/UIStrings.resx	274	translate	P1	Max. Wait		最長等待	
 0b59935496	AutoHook/Resources/Localization/UIStrings.resx	278	translate	P1	Hook will NOT be used after the defined amount of time has passed\nEx: If you set the Max. Wait to 10 and something bites after 12 seconds, the fish will be ignored	Hook=提鉤#Action:296:0	經過設定的時間後將不會提鉤\n例：若最長等待設為 10，而魚在 12 秒後咬鉤，將忽略該魚	glossary: bite=咬鉤
@@ -567,7 +567,7 @@ ee84a0c0f5	AutoHook/Resources/Localization/UIStrings.resx	282	translate	P1	Set Z
 0cdbd14d65	AutoHook/Resources/Localization/UIStrings.resx	302	translate	P1	Stop fishing after...		在以下條件後停止釣魚...	
 066b08d32f	AutoHook/Resources/Localization/UIStrings.resx	305	translate	P1	Stop fishing		停止釣魚	
 497ac16681	AutoHook/Resources/Localization/UIStrings.resx	308	translate	P1	After being caught...		在被釣到後...	
-0430c9f18f	AutoHook/Resources/Localization/UIStrings.resx	311	translate	P1	- If this config is a bait: Stops fishing after X amount of fish is caught\n- If this config is a fish: Stops fishing after it being caught X amount of times	bait=釣餌#glossary	- 若此設定為釣餌：釣到 X 條魚後停止釣魚\n- 若此設定為魚：該魚被釣到 X 次後停止釣魚	glossary: bait=釣餌
+0430c9f18f	AutoHook/Resources/Localization/UIStrings.resx	311	translate	P1	- If this config is a bait: Stops fishing after X amount of fish is caught\n- If this config is a fish: Stops fishing after it being caught X amount of times	bait=釣餌#glossary	- 若設定對象是釣餌：釣到 X 條魚後停止釣魚\n- 若設定對象是魚：釣到該魚 X 次後停止釣魚	glossary: bait=釣餌
 7ac2dbefdb	AutoHook/Resources/Localization/UIStrings.resx	315	translate	P1	time(s)		次	
 4c7eede056	AutoHook/Resources/Localization/UIStrings.resx	319	translate	P1	Surface Slap & Identical Cast	Surface Slap=拍擊水面#Action:4595:0;Identical Cast=專一垂釣#Action:4596:0	拍擊水面與專一垂釣	
 29d054ed14	AutoHook/Resources/Localization/UIStrings.resx	322	translate	P1	Overrides Identical Cast	Identical Cast=專一垂釣#Action:4596:0	覆蓋專一垂釣	
@@ -653,7 +653,7 @@ aa6f7bb16b	AutoHook/Resources/Localization/UIStrings.resx	548	translate	P1	Ident
 a74a7efcb3	AutoHook/Resources/Localization/UIStrings.resx	569	translate	P1	This is not a valid import.		這不是有效的匯入資料。	
 4176aeb55a	AutoHook/Resources/Localization/UIStrings.resx	572	translate	P1	New Preset	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	新預設	
 14f2b55a76	AutoHook/Resources/Localization/UIStrings.resx	575	translate	P1	Auto Casts		自動施放	
-e6eb414621	AutoHook/Resources/Localization/UIStrings.resx	578	translate	P1	Cast (FSH Action) will be used after a bite\n\nIMPORTANT!!!\nIf Auto Mooch (Global or Custom Preset) is not enabled, the line will be casted normally and you'll lose your mooch opportunity (If available)	!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0;Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0;Mooch=以小釣大#Action:297:0;Cast=拋竿#Action:289:0;bite=咬鉤#glossary	咬鉤後將使用拋竿（捕魚人技能）\n\n重要！！！\n若未啟用自動以小釣大（全域或自訂預設），將正常拋竿，你會失去以小釣大的機會（若可用）	glossary: bite=咬鉤
+e6eb414621	AutoHook/Resources/Localization/UIStrings.resx	578	translate	P1	Cast (FSH Action) will be used after a bite\n\nIMPORTANT!!!\nIf Auto Mooch (Global or Custom Preset) is not enabled, the line will be casted normally and you'll lose your mooch opportunity (If available)	!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0;Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0;Mooch=以小釣大#Action:297:0;Cast=拋竿#Action:289:0;bite=咬鉤#glossary	咬鉤後將使用拋竿（漁師技能）\n\n重要！！！\n若未啟用自動以小釣大（全域或自訂預設），將正常拋竿，你會失去以小釣大的機會（若原本有此機會）	glossary: bite=咬鉤
 bf33d6e7ed	AutoHook/Resources/Localization/UIStrings.resx	584	translate	P1	Global Auto Cast Line	!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0;Cast=拋竿#Action:289:0	全域自動拋竿	
 560dc48f17	AutoHook/Resources/Localization/UIStrings.resx	587	translate	P1	Use Thaliak's Favor	Thaliak's Favor=沙利亞克的恩寵#Action:26804:0	使用沙利亞克的恩寵	
 2f10e47340	AutoHook/Resources/Localization/UIStrings.resx	590	translate	P1	Use Nature's Bounty	Nature's Bounty=嘉惠#Action:7909:0	使用嘉惠	
@@ -673,16 +673,16 @@ d9a5231eaf	AutoHook/Resources/Localization/UIStrings.resx	626	translate	P1	Don't
 9437aea027	AutoHook/Resources/Localization/UIStrings.resx	632	translate	P1	Only use when Fisher's Intuition is active	Fisher's Intuition=漁師之識#Status:568:0	僅在漁師之識生效時使用	
 527728aaf6	AutoHook/Resources/Localization/UIStrings.resx	635	translate	P1	Use Mooch II	Mooch II=以小釣大II#Action:268:0;Mooch=以小釣大#Action:297:0	使用以小釣大II	
 0176d57fb1	AutoHook/Resources/Localization/UIStrings.resx	638	translate	P1	Global Auto Mooch	Mooch=以小釣大#Action:297:0	全域自動以小釣大	
-13960d75fb	AutoHook/Resources/Localization/UIStrings.resx	641	translate	P1	Guide: How to auto accept Collectables	!Guide=查看說明#Addon:14263:0;Collectables=收藏品#Addon:1456:0	指南：如何自動接受收藏品	
-091056edfc	AutoHook/Resources/Localization/UIStrings.resx	644	translate	P1	Mooch everything! This option have priority over 'Auto Cast Line'\n\nIf you want to Auto Mooch only a specific fish and ignore others, disable this option add use the Fish Caught tab.	!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0;Fish Caught=釣到的魚#Addon:13613:0;Mooch=以小釣大#Action:297:0;Cast=拋竿#Action:289:0	所有魚都以小釣大！此選項的優先順序高於「自動拋竿」\n\n若只想對特定的魚自動以小釣大並忽略其他魚，請停用此選項並使用「釣到的魚」分頁。	
-76a4a9500d	AutoHook/Resources/Localization/UIStrings.resx	649	translate	P1	Support me on Ko-fi	!Support=服務#Addon:1133:0	在 Ko-fi 上支持我	
+13960d75fb	AutoHook/Resources/Localization/UIStrings.resx	641	translate	P1	Guide: How to auto accept Collectables	!Guide=查看說明#Addon:14263:0;Collectables=收藏品#Addon:1456:0	指南：如何自動確認收藏品採集	
+091056edfc	AutoHook/Resources/Localization/UIStrings.resx	644	translate	P1	Mooch everything! This option have priority over 'Auto Cast Line'\n\nIf you want to Auto Mooch only a specific fish and ignore others, disable this option add use the Fish Caught tab.	!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0;Fish Caught=釣到的魚#Addon:13613:0;Mooch=以小釣大#Action:297:0;Cast=拋竿#Action:289:0	用所有魚以小釣大！此選項的優先順序高於「自動拋竿」\n\n若只想用特定的魚自動以小釣大並略過其他魚，請停用此選項並使用「釣到的魚」分頁。	
+76a4a9500d	AutoHook/Resources/Localization/UIStrings.resx	649	translate	P1	Support me on Ko-fi	!Support=服務#Addon:1133:0	在 Ko-fi 上贊助我	
 72a2860f4a	AutoHook/Resources/Localization/UIStrings.resx	652	translate	P1	Complete	Complete=已完成#Addon:453:0;Complete=完成#Addon:472:0;!Complete=圓滿達成#Addon:3930:0;!Complete=結束#Addon:6167:0;!Complete=已達成#Addon:8909:0;!Complete=達成#Addon:12441:0	已完成	
 2d02e66678	AutoHook/Resources/Localization/UIStrings.resx	655	translate	P1	Incomplete	Incomplete=未達成#Addon:8910:0	未達成	
 b2bb35da61	AutoHook/Resources/Localization/UIStrings.resx	658	translate	P1	AutoHook		AutoHook	
 6879c3c143	AutoHook/Resources/Localization/UIStrings.resx	661	translate	P1	Language		語言	
 601ba8853d	AutoHook/Resources/Localization/UIStrings.resx	664	translate	P1	Help with the plugin localization (Crowdin)	plugin=插件#glossary	協助插件在地化（Crowdin）	
 5b0f0086f6	AutoHook/Resources/Localization/UIStrings.resx	667	translate	P1	Add new bait	bait=釣餌#glossary	加入新的釣餌	glossary: bait=釣餌
-ef13ce0182	AutoHook/Resources/Localization/UIStrings.resx	670	translate	P1	Add new mooch	Mooch=以小釣大#Action:297:0	加入新的以小釣大	
+ef13ce0182	AutoHook/Resources/Localization/UIStrings.resx	670	translate	P1	Add new mooch	Mooch=以小釣大#Action:297:0	加入新的以小釣大用魚	
 2833d05b7c	AutoHook/Resources/Localization/UIStrings.resx	673	translate	P1	Hook	Hook=提鉤#Action:296:0	提鉤	
 f5248b44c7	AutoHook/Resources/Localization/UIStrings.resx	676	translate	P1	Mooch	Mooch=以小釣大#Action:297:0	以小釣大	
 d43a0c4aaa	AutoHook/Resources/Localization/UIStrings.resx	679	translate	P1	Auto Cast Line	!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0;Cast=拋竿#Action:289:0	自動拋竿	
@@ -691,7 +691,7 @@ aa915b0dea	AutoHook/Resources/Localization/UIStrings.resx	685	translate	P1	Norma
 1afb94b45c	AutoHook/Resources/Localization/UIStrings.resx	688	translate	P1	Global Preset	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	全域預設	
 d1ee4fdd27	AutoHook/Resources/Localization/UIStrings.resx	691	translate	P1	Bait	bait=釣餌#glossary	釣餌	glossary: bait=釣餌
 ed5b97d04d	AutoHook/Resources/Localization/UIStrings.resx	694	translate	P1	All Baits		所有釣餌	glossary: bait=釣餌
-21d877b744	AutoHook/Resources/Localization/UIStrings.resx	697	translate	P1	All Mooches	Mooch=以小釣大#Action:297:0	所有以小釣大	
+21d877b744	AutoHook/Resources/Localization/UIStrings.resx	697	translate	P1	All Mooches	Mooch=以小釣大#Action:297:0	所有以小釣大用魚	
 a64687fb48	AutoHook/Resources/Localization/UIStrings.resx	700	translate	P1	Patience	Patience=耐心#Action:4102:0	耐心	
 cd444c4512	AutoHook/Resources/Localization/UIStrings.resx	703	translate	P1	Fish	!Fish=觀賞魚#Addon:6801:0	魚	
 df87c0f5ec	AutoHook/Resources/Localization/UIStrings.resx	706	translate	P1	Fish Caught	Fish Caught=釣到的魚#Addon:13613:0	釣到的魚	
@@ -715,14 +715,14 @@ c58eb151f4	AutoHook/Resources/Localization/UIStrings.resx	716	translate	P1	Mooch
 9da765b8e8	AutoHook/Resources/Localization/UIStrings.resx	763	translate	P1	Quit Fishing	!Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;Quit=中斷#Action:299:0	中斷釣魚	
 ccc74a9d32	AutoHook/Resources/Localization/UIStrings.resx	766	translate	P1	Quit action will be used and completely stop fishing	Quit=中斷#Action:299:0	將使用中斷技能並完全停止釣魚	
 96e704da71	AutoHook/Resources/Localization/UIStrings.resx	769	translate	P1	Description		說明	
-de6c0770d4	AutoHook/Resources/Localization/UIStrings.resx	772	translate	P1	The default preset is used when no custom bait/mooch/fish/autocast is detected. Here you can set the hooking behavior that will be used for all baits and mooches unless a custom preset is created. \nCheck the Guide Tab for Guides.	!Guide=查看說明#Addon:14263:0;Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;Preset=預設#Addon:14686:0;bait=釣餌#glossary	未偵測到自訂的釣餌／以小釣大／魚／自動施放時，會使用預設設定。你可以在此設定所有釣餌與以小釣大使用的提鉤行為，除非已建立自訂預設。\n指南請查看「指南」分頁。	glossary: bait=釣餌
-d4aac73bbf	AutoHook/Resources/Localization/UIStrings.resx	776	translate	P1	The global preset is used when no custom hooking/fish caught/autocast is found. Here you can set the global behavior that will be used for all baits and mooches unless a custom preset is created	Fish Caught=釣到的魚#Addon:13613:0;Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;Preset=預設#Addon:14686:0	找不到自訂的提鉤／釣到的魚／自動施放設定時，會使用全域預設。你可以在此設定所有釣餌與以小釣大使用的全域行為，除非已建立自訂預設	glossary: bait=釣餌
+de6c0770d4	AutoHook/Resources/Localization/UIStrings.resx	772	translate	P1	The default preset is used when no custom bait/mooch/fish/autocast is detected. Here you can set the hooking behavior that will be used for all baits and mooches unless a custom preset is created. \nCheck the Guide Tab for Guides.	!Guide=查看說明#Addon:14263:0;Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;Preset=預設#Addon:14686:0;bait=釣餌#glossary	未偵測到自訂的釣餌／以小釣大／魚／自動施放時，會使用預設配置。你可以在此設定所有釣餌與以小釣大用魚的提鉤行為，除非已建立自訂預設。\n指南請查看「指南」分頁。	glossary: bait=釣餌
+d4aac73bbf	AutoHook/Resources/Localization/UIStrings.resx	776	translate	P1	The global preset is used when no custom hooking/fish caught/autocast is found. Here you can set the global behavior that will be used for all baits and mooches unless a custom preset is created	Fish Caught=釣到的魚#Addon:13613:0;Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;Preset=預設#Addon:14686:0	找不到自訂的提鉤／釣到的魚／自動施放設定時，會使用全域預設。你可以在此設定所有釣餌與以小釣大用魚的共同行為，除非已建立自訂預設	glossary: bait=釣餌
 42474c25df	AutoHook/Resources/Localization/UIStrings.resx	779	translate	P1	This is an old import, some settings might be missing.		這是舊版的匯入資料，部分設定可能遺失。	
 e1ddb0787c	AutoHook/Resources/Localization/UIStrings.resx	782	translate	P1	Show Chat Logs	Chat=聊天#Addon:1212:0;!Logs=筆記#MainCommand:38:5;!Logs=手冊管理#MainCommandCategory:3:1	顯示聊天訊息	
 51bcf9f602	AutoHook/Resources/Localization/UIStrings.resx	785	translate	P1	Show Current Status Header		顯示目前狀態標題	
 381ae391fc	AutoHook/Resources/Localization/UIStrings.resx	788	translate	P1	Max.		最長	
 38d76614ef	AutoHook/Resources/Localization/UIStrings.resx	791	translate	P1	Min.		最短	
-1f6b3499f1	AutoHook/Resources/Localization/UIStrings.resx	794	translate	P1	Delay Between Casts (in ms):	!Delay=攻擊間隔#Addon:268:0;Cast=拋竿#Action:289:0	拋竿間隔（毫秒）：	
+1f6b3499f1	AutoHook/Resources/Localization/UIStrings.resx	794	translate	P1	Delay Between Casts (in ms):	!Delay=攻擊間隔#Addon:268:0;!Cast=拋竿#Action:289:0	自動施放間隔（毫秒）：	
 96ac5db4da	AutoHook/Resources/Localization/UIStrings.resx	797	translate	P1	Show Debug Console		顯示除錯主控台	
 d01ac99cf2	AutoHook/Resources/Localization/UIStrings.resx	800	translate	P1	"Show messages like ""Preset Swapped"" in chat"	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	在聊天中顯示「已切換預設」等訊息	
 d9da06e28f	AutoHook/Resources/Localization/UIStrings.resx	803	translate	P1	Config / Guides		設定／指南	
@@ -777,13 +777,13 @@ ac5269c27b	AutoHook/Resources/Localization/UIStrings.resx	945	translate	P1	Colle
 084628182b	AutoHook/Resources/Localization/UIStrings.resx	951	translate	P1	Refresh when buff timer is less than or equal to		在效果剩餘時間小於或等於以下數值時重新施放	
 f7b12d83ca	AutoHook/Resources/Localization/UIStrings.resx	954	translate	P1	Allow GP overcap if Identical Cast is active	Identical Cast=專一垂釣#Action:4596:0	專一垂釣生效時允許 GP 溢出	
 a63889c7a4	AutoHook/Resources/Localization/UIStrings.resx	957	translate	P1	Use Cordials before Thaliak's Favor	Thaliak's Favor=沙利亞克的恩寵#Action:26804:0;Cordial=強心劑#Item:6141:9	在沙利亞克的恩寵之前使用強心劑	
-b04bdf14a4	AutoHook/Resources/Localization/UIStrings.resx	960	translate	P1	Only use when cordial is on cooldown	Cordial=強心劑#Item:6141:9	僅在強心劑冷卻中時使用	
+b04bdf14a4	AutoHook/Resources/Localization/UIStrings.resx	960	translate	P1	Only use when cordial is on cooldown	Cordial=強心劑#Item:6141:9	僅在強心劑冷卻期間使用	
 2212876947	AutoHook/Resources/Localization/UIStrings.resx	963	translate	P1	Only applies when Cordial is enabled	Cordial=強心劑#Item:6141:9	僅在啟用強心劑時適用	
 55097d6aa6	AutoHook/Resources/Localization/UIStrings.resx	966	translate	P1	Show preset menu as a sidebar	Preset=預設#Addon:14686:0	將預設選單顯示為側邊欄	
 7e13845ced	AutoHook/Resources/Localization/UIStrings.resx	969	translate	P1	Hide tabs descriptions		隱藏分頁說明	
 21727adac2	AutoHook/Resources/Localization/UIStrings.resx	972	translate	P1	Ignore fish setting when intuition is active		漁師之識生效時忽略魚的設定	
 da2b682940	AutoHook/Resources/Localization/UIStrings.resx	975	translate	P1	Reset the counter		重設計數器	
-63d4ea5f15	AutoHook/Resources/Localization/UIStrings.resx	978	translate	P1	Reset hook/fish counter after swapping presets	Hook=提鉤#Action:296:0;Presets=預設#Lobby:200:3	切換預設後重設提鉤／魚的計數器	
+63d4ea5f15	AutoHook/Resources/Localization/UIStrings.resx	978	translate	P1	Reset hook/fish counter after swapping presets	Hook=提鉤#Action:296:0;Presets=預設#Lobby:200:3	切換預設後重設提鉤次數／釣獲數	
 2cfe3a961b	AutoHook/Resources/Localization/UIStrings.resx	981	translate	P1	Only use when Cordial is available	Cordial=強心劑#Item:6141:9	僅在強心劑可用時使用	
 9e138840f6	AutoHook/Resources/Localization/UIStrings.resx	984	translate	P1	Only use when the fish is caught		僅在釣到該魚時使用	
 99b9cad251	AutoHook/Resources/Localization/UIStrings.resx	987	translate	P1	Selects currently selected bait from game	bait=釣餌#glossary	選擇遊戲中目前選擇的釣餌	glossary: bait=釣餌
@@ -812,7 +812,7 @@ d101483660	AutoHook/Resources/Localization/UIStrings.resx	1050	translate	P1	Hook
 6bbf80d527	AutoHook/Resources/Localization/UIStrings.resx	1056	translate	P1	Hooking settings when fishing with bait	Hook=提鉤#Action:296:0;bait=釣餌#glossary	使用釣餌釣魚時的提鉤設定	glossary: bait=釣餌
 20f21a8f4e	AutoHook/Resources/Localization/UIStrings.resx	1059	translate	P1	Hooking settings when mooching	Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0	以小釣大時的提鉤設定	
 0483d546d0	AutoHook/Resources/Localization/UIStrings.resx	1062	translate	P1	If disabled, the Default hook will be used instead	Hook=提鉤#Action:296:0	若停用，將改用預設的提鉤	
-de004404b7	AutoHook/Resources/Localization/UIStrings.resx	1065	translate	P1	Anti-Afk while fishing		釣魚時防止閒置	
+de004404b7	AutoHook/Resources/Localization/UIStrings.resx	1065	translate	P1	Anti-Afk while fishing		釣魚時防止被判定為閒置	
 457a1871ca	AutoHook/Resources/Localization/UIStrings.resx	1068	translate	P1	Automatically cast when not fishing	Cast=拋竿#Action:289:0	未釣魚時自動拋竿	
 384d8cfb4a	AutoHook/Resources/Localization/UIStrings.resx	1071	translate	P1	Automatically casts line when not fishing. Disable if you keep AutoHook on at all times.	Cast=拋竿#Action:289:0	未釣魚時自動拋竿。若你一直開著 AutoHook，請停用此選項。	
 069aa78f61	AutoHook/Resources/Localization/UIStrings.resx	1074	translate	P1	Swap Tree Node to Buttons	!node=採集點#glossary	將樹狀節點換成按鈕	
@@ -825,7 +825,7 @@ ea1945a6b4	AutoHook/Resources/Localization/UIStrings.resx	1093	translate	P1	Type
 1021859f4d	AutoHook/Resources/Localization/UIStrings.resx	1096	translate	P1	Type 2	Type 2=類型2#Addon:1243:0;!Type 2=口型2#Addon:14010:0;!Type 2=顏色2#Addon:14072:0	類型2	
 74fa24862e	AutoHook/Resources/Localization/UIStrings.resx	1099	translate	P1	Use cordial outside of the specified auto cast time window	Cordial=強心劑#Item:6141:9	在指定的自動施放時段外使用強心劑	
 c255995a23	AutoHook/Resources/Localization/UIStrings.resx	1102	translate	P1	Affected actions: Auto Cast Line, Auto Mooch I/II, Cordial (optional), Fish Eyes, Makeshift Bait, Patience I/II	!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0;!II=貳型#Addon:4373:0;II=II#Addon:13035:0;Fish Eyes=魚眼#Action:4105:0;Makeshift Bait=熟練漁技#Action:26805:0;!Makeshift Bait=不受以小釣大發動條件限制#Status:2779:0;Mooch=以小釣大#Action:297:0;Cast=拋竿#Action:289:0;Patience=耐心#Action:4102:0;Cordial=強心劑#Item:6141:9	受影響的技能：自動拋竿、自動以小釣大／以小釣大II、強心劑（選用）、魚眼、熟練漁技、耐心／耐心II	
-0f836d8f58	AutoHook/Resources/Localization/UIStrings.resx	1105	translate	P1	By default, cordial will not be used outside of the time window (if enabled). This option will override that behavior	Cordial=強心劑#Item:6141:9	預設情況下，強心劑不會在時段外使用（若已啟用）。此選項會覆蓋該行為	
+0f836d8f58	AutoHook/Resources/Localization/UIStrings.resx	1105	translate	P1	By default, cordial will not be used outside of the time window (if enabled). This option will override that behavior	Cordial=強心劑#Item:6141:9	若已啟用時段限制，預設不會在時段外使用強心劑。此選項可解除這項限制	
 7eb183d4b5	AutoHook/Resources/Localization/UIStrings.resx	1108	translate	P1	Time Limit	!Time Limit=招募期限#Addon:2214:0;!Time Limit=挑戰期限#Addon:8153:0;!Time Limit=完成期限#Addon:15886:0;Time Limit=時間限制#Addon:16970:0	時間限制	
 908492334e	AutoHook/Resources/Localization/UIStrings.resx	1111	translate	P1	Chum Time Limit	!Time Limit=招募期限#Addon:2214:0;!Time Limit=挑戰期限#Addon:8153:0;!Time Limit=完成期限#Addon:15886:0;Time Limit=時間限制#Addon:16970:0;Chum=撒餌#Action:4104:0	撒餌時間限制	
 630df614cd	AutoHook/Resources/Localization/UIStrings.resx	1114	translate	P1	Set zero (0) to ignore Min. or Max. timers		設為零 (0) 以忽略最短或最長計時	
@@ -858,8 +858,8 @@ da82ceb487	AutoHook/Resources/Localization/UIStrings.resx	1179	translate	P1	Catc
 53fc8934ae	AutoHook/Resources/Localization/UIStrings.resx	1197	translate	P1	Delay Settings	!Delay=攻擊間隔#Addon:268:0	延遲設定	
 8eaa36b039	AutoHook/Resources/Localization/UIStrings.resx	1200	translate	P1	Generate Preset	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	產生預設	
 7819ed7fcb	AutoHook/Resources/Localization/UIStrings.resx	1203	translate	P1	Only when mooch is not available	!Not Available=現在無法領取任務。#Addon:3681:0;Mooch=以小釣大#Action:297:0	僅在無法以小釣大時	
-f1afe1983f	AutoHook/Resources/Localization/UIStrings.resx	1206	translate	P1	Only use when Mooch II is on cooldown	Mooch II=以小釣大II#Action:268:0;Mooch=以小釣大#Action:297:0	僅在以小釣大II 冷卻中時使用	
-1fae56fea6	AutoHook/Resources/Localization/UIStrings.resx	1209	translate	P1	Only use when Mooch II is on cooldown	Mooch II=以小釣大II#Action:268:0;Mooch=以小釣大#Action:297:0	僅在以小釣大II 冷卻中時使用	
+f1afe1983f	AutoHook/Resources/Localization/UIStrings.resx	1206	translate	P1	Only use when Mooch II is on cooldown	Mooch II=以小釣大II#Action:268:0;Mooch=以小釣大#Action:297:0	僅在以小釣大II 冷卻期間使用	
+1fae56fea6	AutoHook/Resources/Localization/UIStrings.resx	1209	translate	P1	Only use when Mooch II is on cooldown	Mooch II=以小釣大II#Action:268:0;Mooch=以小釣大#Action:297:0	僅在以小釣大II 冷卻期間使用	
 5a44beaef9	AutoHook/Resources/Localization/UIStrings.resx	1212	translate	P1	Fish Hitbox Offset	!Fish=觀賞魚#Addon:6801:0	魚判定範圍偏移	
 940c2c6dcf	AutoHook/Resources/Localization/UIStrings.resx	1215	translate	P1	Offset (L->R)		偏移（左->右）	
 6d16e1b01b	AutoHook/Resources/Localization/UIStrings.resx	1218	translate	P1	Offset (R->L)		偏移（右->左）	
@@ -887,22 +887,22 @@ eee6af1811	AutoHook/Resources/Localization/UIStrings.resx	1278	translate	P1	Only
 1f63097024	AutoHook/Resources/Localization/UIStrings.resx	1284	translate	P1	Spareful Hand Settings	Spareful Hand=熟練妙招#Action:37045:0	熟練妙招設定	
 b3e922d9d2	AutoHook/Resources/Localization/UIStrings.resx	1287	translate	P1	Automatically use Spareful Hand when GP threshold is met	Spareful Hand=熟練妙招#Action:37045:0	達到 GP 門檻時自動使用熟練妙招	
 70e55a451b	AutoHook/Resources/Localization/UIStrings.resx	1290	translate	P1	Only use if swimbait count is less than:	Swimbait=游動餌#Addon:3852:0	僅在游動餌數量少於以下數值時使用：	
-2e44e05f0a	AutoHook/Resources/Localization/UIStrings.resx	1293	translate	P1	Only use Spareful Hand if the current fish has fewer than this many swimbaits stored (0-3)	Spareful Hand=熟練妙招#Action:37045:0;Swimbait=游動餌#Addon:3852:0	僅在目前的魚儲存的游動餌少於此數量時使用熟練妙招（0-3）	
+2e44e05f0a	AutoHook/Resources/Localization/UIStrings.resx	1293	translate	P1	Only use Spareful Hand if the current fish has fewer than this many swimbaits stored (0-3)	Spareful Hand=熟練妙招#Action:37045:0;Swimbait=游動餌#Addon:3852:0	僅在目前這種魚的游動餌存量少於指定數量時使用熟練妙招（0-3）	
 66d7e5128d	AutoHook/Resources/Localization/UIStrings.resx	1296	translate	P1	Swap Preset After Swimbait:	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0;Swimbait=游動餌#Addon:3852:0	游動餌後切換預設：	
 003d85fd63	AutoHook/Resources/Localization/UIStrings.resx	1299	translate	P1	When Swimbait Fills	Swimbait=游動餌#Addon:3852:0	游動餌已滿時	
 9e7276ab93	AutoHook/Resources/Localization/UIStrings.resx	1302	translate	P1	When Swimbait is Out	Swimbait=游動餌#Addon:3852:0	游動餌用完時	
 3767b97354	AutoHook/Resources/Localization/UIStrings.resx	1305	translate	P1	Swimbait Settings	Swimbait=游動餌#Addon:3852:0	游動餌設定	
 ab8d065a26	AutoHook/Resources/Localization/UIStrings.resx	1308	translate	P1	Use Stored Swimbait	Swimbait=游動餌#Addon:3852:0	使用儲存的游動餌	
-d972f9c4b3	AutoHook/Resources/Localization/UIStrings.resx	1311	translate	P1	Enable using this fish from swimbait	Swimbait=游動餌#Addon:3852:0	啟用從游動餌使用這條魚	
-360d8a38f3	AutoHook/Resources/Localization/UIStrings.resx	1314	translate	P1	When enabled, this fish will be used from swimbait instead of mooching the current fish. Uses this fish's mooch hooking settings.	Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;Swimbait=游動餌#Addon:3852:0	啟用後，將從游動餌使用這條魚，而不是對目前的魚以小釣大。使用這條魚的以小釣大提鉤設定。	
+d972f9c4b3	AutoHook/Resources/Localization/UIStrings.resx	1311	translate	P1	Enable using this fish from swimbait	Swimbait=游動餌#Addon:3852:0	允許使用這種魚的游動餌	
+360d8a38f3	AutoHook/Resources/Localization/UIStrings.resx	1314	translate	P1	When enabled, this fish will be used from swimbait instead of mooching the current fish. Uses this fish's mooch hooking settings.	Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;Swimbait=游動餌#Addon:3852:0	啟用後，會使用這種魚的游動餌，取代用目前釣到的魚以小釣大。提鉤方式依游動餌魚種的以小釣大設定。	
 d604ec36e7	AutoHook/Resources/Localization/UIStrings.resx	1317	translate	P1	Only use when swimbait count for this fish is at least:	Swimbait=游動餌#Addon:3852:0	僅在這條魚的游動餌數量至少為以下數值時使用：	
-943713e4ea	AutoHook/Resources/Localization/UIStrings.resx	1320	translate	P1	Only use this fish from swimbait if there are at least this many stored (1-3)	Swimbait=游動餌#Addon:3852:0	僅在儲存數量至少為此數值時才從游動餌使用這條魚（1-3）	
+943713e4ea	AutoHook/Resources/Localization/UIStrings.resx	1320	translate	P1	Only use this fish from swimbait if there are at least this many stored (1-3)	Swimbait=游動餌#Addon:3852:0	僅在這種魚的游動餌存量達到指定數量時使用（1-3）	
 83bf0c8a1c	AutoHook/Resources/Localization/UIStrings.resx	1323	translate	P1	Only use when no regular mooch is available	Mooch=以小釣大#Action:297:0	僅在無法進行一般的以小釣大時使用	
 9ae35949c3	AutoHook/Resources/Localization/UIStrings.resx	1326	translate	P1	Only use swimbait if the current fish cannot be mooched (e.g., Never Mooch is enabled or mooch is not available)	!Not Available=現在無法領取任務。#Addon:3681:0;Mooch=以小釣大#Action:297:0;Swimbait=游動餌#Addon:3852:0	僅在目前的魚無法以小釣大時使用游動餌（例：已啟用永不以小釣大或無法以小釣大）	
 c98207e054	AutoHook/Resources/Localization/UIStrings.resx	1329	translate	P1	Enable using stored swimbait	Swimbait=游動餌#Addon:3852:0	啟用使用儲存的游動餌	
 30db32315c	AutoHook/Resources/Localization/UIStrings.resx	1332	translate	P1	When enabled, stored swimbait will be used instead of mooching the current fish. Uses the mooch hooking settings for the fish in swimbait.	Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;Swimbait=游動餌#Addon:3852:0	啟用後，將使用儲存的游動餌，而不是對目前的魚以小釣大。使用游動餌中那條魚的以小釣大提鉤設定。	
 ba4ce4d84c	AutoHook/Resources/Localization/UIStrings.resx	1335	translate	P1	Only use when swimbait count is at least:	Swimbait=游動餌#Addon:3852:0	僅在游動餌數量至少為以下數值時使用：	
-5eb55f99d5	AutoHook/Resources/Localization/UIStrings.resx	1338	translate	P1	Only use swimbait if there are at least this many stored for the fish in swimbait (1-3)	Swimbait=游動餌#Addon:3852:0	僅在游動餌中的魚儲存數量至少為此數值時使用游動餌（1-3）	
+5eb55f99d5	AutoHook/Resources/Localization/UIStrings.resx	1338	translate	P1	Only use swimbait if there are at least this many stored for the fish in swimbait (1-3)	Swimbait=游動餌#Addon:3852:0	僅在該魚種的游動餌存量達到指定數量時使用游動餌（1-3）	
 595ff23f21	AutoHook/Resources/Localization/UIStrings.resx	1341	translate	P1	Delay before canceling the fishing attempt (in ms)	!Delay=攻擊間隔#Addon:268:0	取消這次釣魚前的延遲（毫秒）	
 f6ba761d7d	AutoHook/Resources/Localization/UIStrings.resx	1344	translate	P1	This will delay the use of action Rest when an unwanted bite happens and is not hooked	Hook=提鉤#Action:296:0;Rest=歇竿#Action:37047:0;bite=咬鉤#glossary	發生不想要的咬鉤且未提鉤時，將延遲使用歇竿技能	glossary: bite=咬鉤
 76a1078773	AutoHook/Resources/Localization/UIStrings.resx	1347	translate	P1	Switches fishing baits (by Name or ID)	!By Name=按名字排列#Addon:1173:0;!ID=編號#Addon:1897:0	切換釣魚的釣餌（依名稱或 ID）	glossary: bait=釣餌
@@ -930,7 +930,7 @@ ac9e55f23f	AutoHook/Resources/Localization/UIStrings.resx	1410	translate	P1	If n
 9dc64185a8	AutoHook/Resources/Localization/UIStrings.resx	1413	translate	P1	(Already Swapped)		（已切換）	
 61f9240d3d	AutoHook/Resources/Localization/UIStrings.resx	1416	translate	P1	Animation Canceling		取消動畫	
 023f97715b	AutoHook/Resources/Localization/UIStrings.resx	1419	translate	P1	Enable line recasting animation cancel		啟用重新拋竿時的取消動畫	
-a7d09aa168	AutoHook/Resources/Localization/UIStrings.resx	1422	translate	P1	Doesn't work if the fish is hooked, only works when recasting from a failed/canceled attempt	Hook=提鉤#Action:296:0	魚已提鉤時無效，僅在失敗／取消後重新拋竿時有效	
+a7d09aa168	AutoHook/Resources/Localization/UIStrings.resx	1422	translate	P1	Doesn't work if the fish is hooked, only works when recasting from a failed/canceled attempt	Hook=提鉤#Action:296:0	已提鉤釣到魚時無效，僅在釣魚失敗或取消後重新拋竿時有效	
 f4d34094f7	AutoHook/Resources/Localization/UIStrings.resx	1425	translate	P1	Turn Collector's Glove off if Auto Collect is also disabled	!Turn=回合#Addon:3603:0;!Turn=行動次數#Addon:7153:0;Collector's Glove=收藏品採集#Action:4074:0;Collect=收藏品採集#Addon:1459:0;!Collect=領取#Addon:14337:0	若自動收藏品採集也已停用，則關閉收藏品採集	
 49d9e5d091	AutoHook/Resources/Localization/UIStrings.resx	1428	translate	P1	Animation canceling requires turning Collector's Glove on before casting the line, this option ensures Collector's Glove will remain off while fishing	Collector's Glove=收藏品採集#Action:4074:0;Cast=拋竿#Action:289:0	取消動畫需要在拋竿前開啟收藏品採集，此選項可確保釣魚時收藏品採集保持關閉	
 87d2fd29bc	AutoHook/Resources/Localization/UIStrings.resx	1431	translate	P1	Enable Chum animation cancel	Chum=撒餌#Action:4104:0	啟用撒餌的取消動畫	
@@ -953,7 +953,7 @@ b1958f5c2f	AutoHook/Resources/Localization/UIStrings.resx	1479	translate	P1	Priz
 8aff02526b	AutoHook/Resources/Localization/UIStrings.resx	1482	translate	P1	Only hook when Prize Catch active	Prize Catch=大魚獵手#Action:26806:0;!Prize Catch=下次必定釣到大尺寸的魚#Status:2780:0;Hook=提鉤#Action:296:0	僅在大魚獵手生效時提鉤	
 6642d45956	AutoHook/Resources/Localization/UIStrings.resx	1485	translate	P1	Conditions	Conditions=條件#Addon:6692:0;!Conditions=招募條件#Addon:10932:0	條件	
 7c0f7a1161	AutoHook/Resources/Localization/UIStrings.resx	1488	translate	P1	Specific conditions for hooking	Hook=提鉤#Action:296:0	提鉤的特定條件	
-b0789595cf	AutoHook/Resources/Localization/UIStrings.resx	1491	translate	P1	Skipping bite - No hook for this bite is enabled	Hook=提鉤#Action:296:0;bite=咬鉤#glossary	略過咬鉤 - 未啟用適用於此咬鉤的提鉤	glossary: bite=咬鉤
+b0789595cf	AutoHook/Resources/Localization/UIStrings.resx	1491	translate	P1	Skipping bite - No hook for this bite is enabled	Hook=提鉤#Action:296:0;bite=咬鉤#glossary	略過咬鉤 - 未啟用此咬鉤強度的提鉤設定	glossary: bite=咬鉤
 fba91400a4	AutoHook/Resources/Localization/UIStrings.resx	1494	translate	P1	Skipping bite - Prize Catch is required for hooking, but is not active	Prize Catch=大魚獵手#Action:26806:0;!Prize Catch=下次必定釣到大尺寸的魚#Status:2780:0;Hook=提鉤#Action:296:0;bite=咬鉤#glossary	略過咬鉤 - 提鉤需要大魚獵手，但其未生效	glossary: bite=咬鉤
 262de1040d	AutoHook/Resources/Localization/UIStrings.resx	1497	translate	P1	Skipping bite - Identical Cast is required for hooking, but is not active	Identical Cast=專一垂釣#Action:4596:0;Hook=提鉤#Action:296:0;bite=咬鉤#glossary	略過咬鉤 - 提鉤需要專一垂釣，但其未生效	glossary: bite=咬鉤
 de8f6c8ecb	AutoHook/Resources/Localization/UIStrings.resx	1500	translate	P1	Skipping bite - Identical Cast is active, but NOT active is required for hooking	Identical Cast=專一垂釣#Action:4596:0;Hook=提鉤#Action:296:0;bite=咬鉤#glossary	略過咬鉤 - 專一垂釣生效中，但提鉤需要其未生效	glossary: bite=咬鉤
@@ -1126,7 +1126,7 @@ c528724e2c	AutoHook/Ui/TabDebug.cs	55	translate	P2	Theres no debug here its just
 b3fb7be894	AutoHook/Ui/TabDebug.cs	79	translate	P2	Fish Caught: {0}	Fish Caught=釣到的魚#Addon:13613:0	釣到的魚：{0}	
 c0ee1fbe13	AutoHook/Ui/TabDebug.cs	80	translate	P2	Current Bait: {0}	bait=釣餌#glossary	目前的釣餌：{0}	glossary: bait=釣餌
 5a4c03c40e	AutoHook/Ui/TabDebug.cs	81	translate	P2	Current Swimbait: {0}	Swimbait=游動餌#Addon:3852:0	目前的游動餌：{0}	
-17be9f2560	AutoHook/Ui/TabDebug.cs	82	translate	P2	Current BaitSwimbait: {0}		目前的 BaitSwimbait：{0}	
+17be9f2560	AutoHook/Ui/TabDebug.cs	82	translate	P2	Current BaitSwimbait: {0}		目前的釣餌／游動餌：{0}	
 f81a1748ae	AutoHook/Ui/TabDebug.cs	83	translate	P2	Current2: {0}/{1}		Current2：{0}/{1}	
 60c6d3e0a5	AutoHook/Ui/TabDebug.cs	84	translate	P2	Is Mooching (Swimbait): {0}	Mooching=以小釣大#Addon:14386:0;Swimbait=游動餌#Addon:3852:0;Mooch=以小釣大#Action:297:0	正在以小釣大（游動餌）：{0}	
 6f11f1c978	AutoHook/Ui/TabDebug.cs	85	translate	P2	Last Catch: {0} (ID: {1})	!Catch=連刺數#Addon:14361:0;!ID=編號#Addon:1897:0	最後釣到：{0}（ID：{1}）	

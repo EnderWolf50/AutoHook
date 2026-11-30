@@ -157,19 +157,19 @@
         <value>已有相同名稱的預設</value>
     </data>
     <data name="CurrentBaitMooch" xml:space="preserve">
-        <value>目前的釣餌／以小釣大：</value>
+        <value>目前的釣餌／以小釣大用魚：</value>
     </data>
     <data name="AddCurrentBaitMooch" xml:space="preserve">
-        <value>加入目前的釣餌／以小釣大</value>
+        <value>加入目前的釣餌／以小釣大用魚</value>
     </data>
     <data name="TabPresets_DrawHeader_IsEnabledByDefault" xml:space="preserve">
         <value>在加入新的釣餌／以小釣大時預設為啟用</value>
     </data>
     <data name="TabPresets_DrawHeader_CorrectlyEditTheBaitMoochName" xml:space="preserve">
-        <value>「所有釣餌」與「所有以小釣大」的優先順序最低</value>
+        <value>「所有釣餌」與「所有以小釣大用魚」的優先順序最低</value>
     </data>
     <data name="NewBaitMooch" xml:space="preserve">
-        <value>新的釣餌／以小釣大</value>
+        <value>新的釣餌／以小釣大用魚</value>
     </data>
     <data name="Add" xml:space="preserve">
         <value>加入</value>
@@ -243,13 +243,13 @@
         <value>更新日誌</value>
     </data>
     <data name="HookWeakExclamation" xml:space="preserve">
-        <value>弱咬鉤時提鉤 (!)</value>
+        <value>輕竿時提鉤 (!)</value>
     </data>
     <data name="HookStrongExclamation" xml:space="preserve">
-        <value>強咬鉤時提鉤 (!!)</value>
+        <value>重竿時提鉤 (!!)</value>
     </data>
     <data name="HookLegendaryExclamation" xml:space="preserve">
-        <value>傳說咬鉤時提鉤 (!!!)</value>
+        <value>魚王竿時提鉤 (!!!)</value>
     </data>
     <data name="HookWillBeUsedIfPatienceIsNotUp" xml:space="preserve">
         <value>耐心未生效時將使用「提鉤」</value>
@@ -261,7 +261,7 @@
         <value>強力提鉤</value>
     </data>
     <data name="MoochBaitName" xml:space="preserve">
-        <value>以小釣大／釣餌名稱</value>
+        <value>以小釣大用魚／釣餌名稱</value>
     </data>
     <data name="BaitAlreadyExists" xml:space="preserve">
         <value>釣餌已存在</value>
@@ -303,8 +303,8 @@
         <value>在被釣到後...</value>
     </data>
     <data name="AfterBeingCaughtDescription" xml:space="preserve">
-        <value>- 若此設定為釣餌：釣到 X 條魚後停止釣魚
-- 若此設定為魚：該魚被釣到 X 次後停止釣魚</value>
+        <value>- 若設定對象是釣餌：釣到 X 條魚後停止釣魚
+- 若設定對象是魚：釣到該魚 X 次後停止釣魚</value>
     </data>
     <data name="TimeS" xml:space="preserve">
         <value>次</value>
@@ -569,10 +569,10 @@
         <value>自動施放</value>
     </data>
     <data name="TabAutoCasts_DrawAutoCast_HelpText" xml:space="preserve">
-        <value>咬鉤後將使用拋竿（捕魚人技能）
+        <value>咬鉤後將使用拋竿（漁師技能）
 
 重要！！！
-若未啟用自動以小釣大（全域或自訂預設），將正常拋竿，你會失去以小釣大的機會（若可用）</value>
+若未啟用自動以小釣大（全域或自訂預設），將正常拋竿，你會失去以小釣大的機會（若原本有此機會）</value>
     </data>
     <data name="Global_Auto_Cast_Line" xml:space="preserve">
         <value>全域自動拋竿</value>
@@ -632,15 +632,15 @@
         <value>全域自動以小釣大</value>
     </data>
     <data name="TabAutoCasts_DrawHeader_Guide_Collectables" xml:space="preserve">
-        <value>指南：如何自動接受收藏品</value>
+        <value>指南：如何自動確認收藏品採集</value>
     </data>
     <data name="AutoMooch_HelpText" xml:space="preserve">
-        <value>所有魚都以小釣大！此選項的優先順序高於「自動拋竿」
+        <value>用所有魚以小釣大！此選項的優先順序高於「自動拋竿」
 
-若只想對特定的魚自動以小釣大並忽略其他魚，請停用此選項並使用「釣到的魚」分頁。</value>
+若只想用特定的魚自動以小釣大並略過其他魚，請停用此選項並使用「釣到的魚」分頁。</value>
     </data>
     <data name="Support_me_on_Ko_fi" xml:space="preserve">
-        <value>在 Ko-fi 上支持我</value>
+        <value>在 Ko-fi 上贊助我</value>
     </data>
     <data name="Complete" xml:space="preserve">
         <value>已完成</value>
@@ -661,7 +661,7 @@
         <value>加入新的釣餌</value>
     </data>
     <data name="Add_new_mooch" xml:space="preserve">
-        <value>加入新的以小釣大</value>
+        <value>加入新的以小釣大用魚</value>
     </data>
     <data name="Presets_Hook" xml:space="preserve">
         <value>提鉤</value>
@@ -688,7 +688,7 @@
         <value>所有釣餌</value>
     </data>
     <data name="All_Mooches" xml:space="preserve">
-        <value>所有以小釣大</value>
+        <value>所有以小釣大用魚</value>
     </data>
     <data name="AutoPatience_Patience" xml:space="preserve">
         <value>耐心</value>
@@ -760,11 +760,11 @@
         <value>說明</value>
     </data>
     <data name="TabDefaultPreset_Description" xml:space="preserve">
-        <value>未偵測到自訂的釣餌／以小釣大／魚／自動施放時，會使用預設設定。你可以在此設定所有釣餌與以小釣大使用的提鉤行為，除非已建立自訂預設。
+        <value>未偵測到自訂的釣餌／以小釣大／魚／自動施放時，會使用預設配置。你可以在此設定所有釣餌與以小釣大用魚的提鉤行為，除非已建立自訂預設。
 指南請查看「指南」分頁。</value>
     </data>
     <data name="TabGlobalPreset_Description" xml:space="preserve">
-        <value>找不到自訂的提鉤／釣到的魚／自動施放設定時，會使用全域預設。你可以在此設定所有釣餌與以小釣大使用的全域行為，除非已建立自訂預設</value>
+        <value>找不到自訂的提鉤／釣到的魚／自動施放設定時，會使用全域預設。你可以在此設定所有釣餌與以小釣大用魚的共同行為，除非已建立自訂預設</value>
     </data>
     <data name="Old_Preset_Warning" xml:space="preserve">
         <value>這是舊版的匯入資料，部分設定可能遺失。</value>
@@ -782,7 +782,7 @@
         <value>最短</value>
     </data>
     <data name="Delay_Between_Casts" xml:space="preserve">
-        <value>拋竿間隔（毫秒）：</value>
+        <value>自動施放間隔（毫秒）：</value>
     </data>
     <data name="Show_Debug_Console" xml:space="preserve">
         <value>顯示除錯主控台</value>
@@ -947,7 +947,7 @@
         <value>在沙利亞克的恩寵之前使用強心劑</value>
     </data>
     <data name="ThaliaksCordialOffCd" xml:space="preserve">
-        <value>僅在強心劑冷卻中時使用</value>
+        <value>僅在強心劑冷卻期間使用</value>
     </data>
     <data name="Use_Cordials_First_Help" xml:space="preserve">
         <value>僅在啟用強心劑時適用</value>
@@ -965,7 +965,7 @@
         <value>重設計數器</value>
     </data>
     <data name="Reset_counter_after_swapping_presets" xml:space="preserve">
-        <value>切換預設後重設提鉤／魚的計數器</value>
+        <value>切換預設後重設提鉤次數／釣獲數</value>
     </data>
     <data name="Only_use_when_Cordial_is_available" xml:space="preserve">
         <value>僅在強心劑可用時使用</value>
@@ -1052,7 +1052,7 @@
         <value>若停用，將改用預設的提鉤</value>
     </data>
     <data name="AntiAfkOption" xml:space="preserve">
-        <value>釣魚時防止閒置</value>
+        <value>釣魚時防止被判定為閒置</value>
     </data>
     <data name="AutoStartFishing" xml:space="preserve">
         <value>未釣魚時自動拋竿</value>
@@ -1091,7 +1091,7 @@
         <value>受影響的技能：自動拋竿、自動以小釣大／以小釣大II、強心劑（選用）、魚眼、熟練漁技、耐心／耐心II</value>
     </data>
     <data name="CordialOutsideTimeWindowHelpText" xml:space="preserve">
-        <value>預設情況下，強心劑不會在時段外使用（若已啟用）。此選項會覆蓋該行為</value>
+        <value>若已啟用時段限制，預設不會在時段外使用強心劑。此選項可解除這項限制</value>
     </data>
     <data name="TimeLimit" xml:space="preserve">
         <value>時間限制</value>
@@ -1192,10 +1192,10 @@
         <value>僅在無法以小釣大時</value>
     </data>
     <data name="AutoCastExtraOptionMakeshiftBait" xml:space="preserve">
-        <value>僅在以小釣大II 冷卻中時使用</value>
+        <value>僅在以小釣大II 冷卻期間使用</value>
     </data>
     <data name="AutoCastExtraOptionPatience" xml:space="preserve">
-        <value>僅在以小釣大II 冷卻中時使用</value>
+        <value>僅在以小釣大II 冷卻期間使用</value>
     </data>
     <data name="Fish_Hitbox_Offset" xml:space="preserve">
         <value>魚判定範圍偏移</value>
@@ -1279,7 +1279,7 @@
         <value>僅在游動餌數量少於以下數值時使用：</value>
     </data>
     <data name="OnlyUseIfSwimbaitCountLessThanHelpText" xml:space="preserve">
-        <value>僅在目前的魚儲存的游動餌少於此數量時使用熟練妙招（0-3）</value>
+        <value>僅在目前這種魚的游動餌存量少於指定數量時使用熟練妙招（0-3）</value>
     </data>
     <data name="Swap_Preset_After_Swimbait" xml:space="preserve">
         <value>游動餌後切換預設：</value>
@@ -1297,16 +1297,16 @@
         <value>使用儲存的游動餌</value>
     </data>
     <data name="EnableUsingSwimbait" xml:space="preserve">
-        <value>啟用從游動餌使用這條魚</value>
+        <value>允許使用這種魚的游動餌</value>
     </data>
     <data name="UseSwimbaitHelpText" xml:space="preserve">
-        <value>啟用後，將從游動餌使用這條魚，而不是對目前的魚以小釣大。使用這條魚的以小釣大提鉤設定。</value>
+        <value>啟用後，會使用這種魚的游動餌，取代用目前釣到的魚以小釣大。提鉤方式依游動餌魚種的以小釣大設定。</value>
     </data>
     <data name="OnlyUseWhenSwimbaitCount" xml:space="preserve">
         <value>僅在這條魚的游動餌數量至少為以下數值時使用：</value>
     </data>
     <data name="OnlyUseWhenSwimbaitCountHelpText" xml:space="preserve">
-        <value>僅在儲存數量至少為此數值時才從游動餌使用這條魚（1-3）</value>
+        <value>僅在這種魚的游動餌存量達到指定數量時使用（1-3）</value>
     </data>
     <data name="OnlyUseWhenNoMoochAvailable" xml:space="preserve">
         <value>僅在無法進行一般的以小釣大時使用</value>
@@ -1324,7 +1324,7 @@
         <value>僅在游動餌數量至少為以下數值時使用：</value>
     </data>
     <data name="OnlyUseWhenSwimbaitCountHelpTextGlobal" xml:space="preserve">
-        <value>僅在游動餌中的魚儲存數量至少為此數值時使用游動餌（1-3）</value>
+        <value>僅在該魚種的游動餌存量達到指定數量時使用游動餌（1-3）</value>
     </data>
     <data name="DelayBeforeCancel" xml:space="preserve">
         <value>取消這次釣魚前的延遲（毫秒）</value>
@@ -1408,7 +1408,7 @@
         <value>啟用重新拋竿時的取消動畫</value>
     </data>
     <data name="EnableRecastCancelHelp" xml:space="preserve">
-        <value>魚已提鉤時無效，僅在失敗／取消後重新拋竿時有效</value>
+        <value>已提鉤釣到魚時無效，僅在釣魚失敗或取消後重新拋竿時有效</value>
     </data>
     <data name="TurnCollectOff" xml:space="preserve">
         <value>若自動收藏品採集也已停用，則關閉收藏品採集</value>
@@ -1477,7 +1477,7 @@
         <value>提鉤的特定條件</value>
     </data>
     <data name="Status_NoHookEnabled" xml:space="preserve">
-        <value>略過咬鉤 - 未啟用適用於此咬鉤的提鉤</value>
+        <value>略過咬鉤 - 未啟用此咬鉤強度的提鉤設定</value>
     </data>
     <data name="Status_PrizeCatchRequired" xml:space="preserve">
         <value>略過咬鉤 - 提鉤需要大魚獵手，但其未生效</value>
