@@ -221,7 +221,7 @@ public abstract class BaseActionCast
                 if (ImGui.Button(@" X "))
                     ImGui.CloseCurrentPopup();
                 ImGui.SameLine();
-                ImGui.TextColored(ImGuiColors.DalamudYellow, @$"GP - {GetName()}");
+                ImGui.TextColored(ImGuiColors.DalamudYellow, Loc.F("GP - {0}", GetName()));
 
                 if (ImGui.IsItemHovered())
                     ImGui.SetTooltip(

@@ -490,7 +490,7 @@ public class TabFishingPresets : BaseTab
                     }
                     else
                     {
-                        Notify.Error("Invalid import data");
+                        Notify.Error(Loc.T("Invalid import data"));
                     }
                 }
             }
@@ -624,7 +624,7 @@ public class TabFishingPresets : BaseTab
                         _basePreset.Folders.Add(folder);
 
                         Service.Save();
-                        Notify.Success($"Folder imported with {folder.PresetIds.Count} presets");
+                        Notify.Success(Loc.F("Folder imported with {0} presets", folder.PresetIds.Count));
 
                         _tempImportFolder = null;
                         _selectedPresetsForImport.Clear();

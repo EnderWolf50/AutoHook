@@ -144,7 +144,7 @@ public partial class FishingManager
             if (Service.BaitManager.ChangeSwimbait((uint)slotIndex) == BaitManager.ChangeBaitReturn.Success)
             {
                 Service.PrintDebug($"[Swimbait] Using swimbait slot {slotIndex} (fish ID: {fishId})");
-                Service.Status = $"Using swimbait: {MultiString.GetItemName((int)fishId)}";
+                Service.Status = Loc.F("Using swimbait: {0}", MultiString.GetItemName((int)fishId));
                 return true;
             }
         }

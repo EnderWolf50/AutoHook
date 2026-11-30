@@ -13,6 +13,7 @@
 
 - `AutoHook/IPC/AutoHookIPC.cs` (`b55fc06`): adds `[EzIPC]` to `SetPresetAutogig`, registering it as the IPC endpoint `AutoHook.SetPresetAutogig`. Why: Not recorded.
 - `AutoHook/IPC/AutoHookIPC.cs` (`b55fc06`): adds the `[EzIPC]` endpoint `AutoHook.DeleteSelectedAutogigPreset`, which removes the selected AutoGig preset and clears the selection, leaving normal fishing presets untouched. Why: Not recorded.
+- Traditional Chinese (Taiwan) interface: `AutoHook/Resources/Localization/UIStrings.zh-TW.resx` translates every `UIStrings` key except the unused `EditMe`; `AutoHook/Loc.cs` with the embedded catalog `AutoHook/Localization/zh-TW.json` covers the literals outside the resx (status line, chat messages, notifications, preset generator, community tab, debug tab, changelog window). The Language selector in Settings gains `tw`, which `AutoHook.cs` and `Ui/TabSettings.cs` map to `zh-TW`; the catalog follows Dalamud's language (`tw`), as `Loc.cs` does in every plugin. `CommandHelp` is now built when read, so command help follows the selected culture. The manifest `Punchline` and `Description` are hard-coded in Chinese. Game terms come from the Taiwan client data; the inventory is `docs/zh-TW-inventory.tsv`.
 
 ## Build and package
 
@@ -48,6 +49,7 @@ Pending in the Taiwan client:
 - Mooching.
 - Collectable handling.
 - The AutoGig IPC endpoints, and any IPC consumer such as GatherBuddyReborn.
+- Traditional Chinese interface: with Dalamud's language set to `tw` and `tw` chosen in AutoHook's Language selector, the windows, status line, chat messages, notifications, command help and changelog show Traditional Chinese; after switching Dalamud to English and AutoHook to `en`, they show English again.
 
 ## Rebase policy
 

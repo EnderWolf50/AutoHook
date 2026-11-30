@@ -92,7 +92,7 @@ public class TabSettings : BaseTab
                 Service.Save();
             }
 
-            ImGui.Text("Hello, you're cute!");
+            ImGui.Text(Loc.T("Hello, you're cute!"));
         });
     }
 
@@ -192,15 +192,16 @@ public class TabSettings : BaseTab
             @"ja",
             @"ko",
             @"ru",
-            @"zh"
+            @"zh",
+            @"tw"
         };
         var currentLanguage = languages.IndexOf(Service.Configuration.CurrentLanguage);
 
-        if (!ImGui.Combo("Language###currentLanguage", ref currentLanguage, languages.ToArray(), languages.Count))
+        if (!ImGui.Combo(Loc.T("Language###currentLanguage"), ref currentLanguage, languages.ToArray(), languages.Count))
             return;
 
         Service.Configuration.CurrentLanguage = languages[currentLanguage];
-        UIStrings.Culture = new CultureInfo(Service.Configuration.CurrentLanguage);
+        UIStrings.Culture = new CultureInfo(Service.Configuration.CurrentLanguage == "tw" ? "zh-TW" : Service.Configuration.CurrentLanguage);
         Service.Save();
         //Service.Chat.Print("Saved");
     }

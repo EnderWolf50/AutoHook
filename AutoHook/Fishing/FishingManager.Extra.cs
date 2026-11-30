@@ -42,11 +42,11 @@ public partial class FishingManager
                     Service.Save();
                     Presets.SelectedPreset = preset;
                     Service.PrintChat(
-                        @$"[Extra] Spectral Current Active: Swapping preset to {extraCfg.PresetToSwapSpectralCurrentGain}");
+                        Loc.F("[Extra] Spectral Current Active: Swapping preset to {0}", extraCfg.PresetToSwapSpectralCurrentGain));
                     Service.Save();
                 }
                 else
-                    Service.PrintChat(@$"Preset {extraCfg.PresetToSwapSpectralCurrentGain} not found.");
+                    Service.PrintChat(Loc.F("Preset {0} not found.", extraCfg.PresetToSwapSpectralCurrentGain));
             }
 
             // Check if the bait was already swapped
@@ -58,7 +58,7 @@ public partial class FishingManager
                 if (result == BaitManager.ChangeBaitReturn.Success)
                 {
                     Service.PrintChat(
-                        @$"[Extra] Spectral Current Active: Swapping bait to {extraCfg.BaitToSwapSpectralCurrentGain.Name}");
+                        Loc.F("[Extra] Spectral Current Active: Swapping bait to {0}", extraCfg.BaitToSwapSpectralCurrentGain.Name));
                     Service.Save();
                 }
             }
@@ -88,11 +88,11 @@ public partial class FishingManager
                     Service.Save();
                     Presets.SelectedPreset = preset;
                     Service.PrintChat(
-                        @$"[Extra] Spectral Current Ended: Swapping preset to {extraCfg.PresetToSwapIntuitionLost}");
+                        Loc.F("[Extra] Spectral Current Ended: Swapping preset to {0}", extraCfg.PresetToSwapIntuitionLost));
                     Service.Save();
                 }
                 else
-                    Service.PrintChat(@$"Preset {extraCfg.SwapPresetSpectralCurrentLost} not found.");
+                    Service.PrintChat(Loc.F("Preset {0} not found.", extraCfg.SwapPresetSpectralCurrentLost));
             }
 
             // Check if the bait was already swapped
@@ -105,7 +105,7 @@ public partial class FishingManager
                 if (result == BaitManager.ChangeBaitReturn.Success)
                 {
                     Service.PrintChat(
-                        @$"[Extra] Spectral Current Ended: Swapping bait to {extraCfg.BaitToSwapSpectralCurrentLost.Name}");
+                        Loc.F("[Extra] Spectral Current Ended: Swapping bait to {0}", extraCfg.BaitToSwapSpectralCurrentLost.Name));
                     Service.Save();
                 }
             }
@@ -154,12 +154,12 @@ public partial class FishingManager
                 Service.Save();
                 Presets.SelectedPreset = preset;
                 Service.PrintChat(
-                    @$"[Extra] Intuition Active - Swapping preset to {extraCfg.PresetToSwapIntuitionGain}");
+                    Loc.F("[Extra] Intuition Active - Swapping preset to {0}", extraCfg.PresetToSwapIntuitionGain));
                 Service.Save();
             }
             else
                 Service.PrintChat(
-                    @$"[Extra] Intuition Active - Preset {extraCfg.PresetToSwapIntuitionGain} not found.");
+                    Loc.F("[Extra] Intuition Active - Preset {0} not found.", extraCfg.PresetToSwapIntuitionGain));
         }
 
         // Check if the bait was already swapped
@@ -172,7 +172,7 @@ public partial class FishingManager
             if (result == BaitManager.ChangeBaitReturn.Success)
             {
                 Service.PrintChat(
-                    @$"[Extra] Intuition Active - Swapping bait to {extraCfg.BaitToSwapIntuitionGain.Name}");
+                    Loc.F("[Extra] Intuition Active - Swapping bait to {0}", extraCfg.BaitToSwapIntuitionGain.Name));
                 Service.Save();
             }
         }
@@ -194,11 +194,11 @@ public partial class FishingManager
                 Service.Save();
                 // one try per catch
                 Presets.SelectedPreset = preset;
-                Service.PrintChat(@$"[Extra] Intuition Lost - Swapping preset to {extraCfg.PresetToSwapIntuitionLost}");
+                Service.PrintChat(Loc.F("[Extra] Intuition Lost - Swapping preset to {0}", extraCfg.PresetToSwapIntuitionLost));
                 Service.Save();
             }
             else
-                Service.PrintChat(@$"[Extra] Intuition Lost - Preset {extraCfg.PresetToSwapIntuitionLost} not found.");
+                Service.PrintChat(Loc.F("[Extra] Intuition Lost - Preset {0} not found.", extraCfg.PresetToSwapIntuitionLost));
         }
 
         // Check if the bait was already swapped
@@ -211,7 +211,7 @@ public partial class FishingManager
             if (result == BaitManager.ChangeBaitReturn.Success)
             {
                 Service.PrintChat(
-                    @$"[Extra] Intuition Lost - Swapping bait to {extraCfg.BaitToSwapIntuitionLost.Name}");
+                    Loc.F("[Extra] Intuition Lost - Swapping bait to {0}", extraCfg.BaitToSwapIntuitionLost.Name));
                 Service.Save();
             }
         }
@@ -245,11 +245,11 @@ public partial class FishingManager
                 Service.Save();
                 Presets.SelectedPreset = preset;
                 Service.PrintChat(
-                    @$"[Extra] Angler's Stack - Swapping preset to {extraCfg.PresetToSwapAnglersArt}");
+                    Loc.F("[Extra] Angler's Stack - Swapping preset to {0}", extraCfg.PresetToSwapAnglersArt));
                 Service.Save();
             }
             else
-                Service.PrintChat(@$"[Extra] Anglers Stack - Preset {extraCfg.PresetToSwapAnglersArt} not found.");
+                Service.PrintChat(Loc.F("[Extra] Anglers Stack - Preset {0} not found.", extraCfg.PresetToSwapAnglersArt));
         }
 
         if (extraCfg.SwapBaitAnglersArt && !_lastStep.HasFlag(FishingSteps.BaitSwapped))
@@ -259,7 +259,7 @@ public partial class FishingManager
             if (result == BaitManager.ChangeBaitReturn.Success)
             {
                 Service.PrintChat(
-                    @$"[Extra] Angler's Stack - Swapping bait to {extraCfg.BaitToSwapAnglersArt.Name}");
+                    Loc.F("[Extra] Angler's Stack - Swapping bait to {0}", extraCfg.BaitToSwapAnglersArt.Name));
                 Service.Save();
             }
         }
@@ -292,16 +292,16 @@ public partial class FishingManager
                 {
                     Service.Save();
                     Presets.SelectedPreset = preset;
-                    Service.PrintChat(@$"[Extra] Swimbait Filled: Swapping preset to {extraCfg.PresetToSwapSwimbaitFills}");
+                    Service.PrintChat(Loc.F("[Extra] Swimbait Filled: Swapping preset to {0}", extraCfg.PresetToSwapSwimbaitFills));
                     Service.Save();
                 }
                 else
-                    Service.PrintChat(@$"[Extra] Swimbait Filled: Preset {extraCfg.PresetToSwapSwimbaitFills} not found.");
+                    Service.PrintChat(Loc.F("[Extra] Swimbait Filled: Preset {0} not found.", extraCfg.PresetToSwapSwimbaitFills));
             }
             else if (extraCfg.SwimbaitFillsAction == SwimbaitAction.Stop)
             {
                 _lastStep = FishingSteps.None;
-                Service.PrintChat(@$"[Extra] Swimbait Filled: Stopping fishing");
+                Service.PrintChat(Loc.T("[Extra] Swimbait Filled: Stopping fishing"));
             }
         }
 
@@ -319,16 +319,16 @@ public partial class FishingManager
                 {
                     Service.Save();
                     Presets.SelectedPreset = preset;
-                    Service.PrintChat(@$"[Extra] Swimbait Ran Out: Swapping preset to {extraCfg.PresetToSwapSwimbaitRunsOut}");
+                    Service.PrintChat(Loc.F("[Extra] Swimbait Ran Out: Swapping preset to {0}", extraCfg.PresetToSwapSwimbaitRunsOut));
                     Service.Save();
                 }
                 else
-                    Service.PrintChat(@$"[Extra] Swimbait Ran Out: Preset {extraCfg.PresetToSwapSwimbaitRunsOut} not found.");
+                    Service.PrintChat(Loc.F("[Extra] Swimbait Ran Out: Preset {0} not found.", extraCfg.PresetToSwapSwimbaitRunsOut));
             }
             else if (extraCfg.SwimbaitRunsOutAction == SwimbaitAction.Stop)
             {
                 _lastStep = FishingSteps.None;
-                Service.PrintChat(@$"[Extra] Swimbait Ran Out: Stopping fishing");
+                Service.PrintChat(Loc.T("[Extra] Swimbait Ran Out: Stopping fishing"));
             }
         }
 

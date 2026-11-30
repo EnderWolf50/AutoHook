@@ -127,19 +127,19 @@ public unsafe class BaitManager
     {
         if (bait.Id == Current)
         {
-            Service.PrintChat($"Bait \"{bait.Name}\" is already equipped.");
+            Service.PrintChat(Loc.F("Bait \"{0}\" is already equipped.", bait.Name));
             return ChangeBaitReturn.AlreadyEquipped;
         }
 
         if (bait.Id == 0 || GameRes.Baits.All(b => b.Id != bait.Id))
         {
-            Service.PrintChat($"Bait \"{bait.Name}\" is not a valid bait.");
+            Service.PrintChat(Loc.F("Bait \"{0}\" is not a valid bait.", bait.Name));
             return ChangeBaitReturn.InvalidBait;
         }
 
         if (PlayerRes.HasItem((uint)bait.Id) <= 0)
         {
-            Service.PrintChat($"Bait \"{bait.Name}\" is not in your inventory.");
+            Service.PrintChat(Loc.F("Bait \"{0}\" is not in your inventory.", bait.Name));
             return ChangeBaitReturn.NotInInventory;
         }
 

@@ -8,7 +8,7 @@ namespace AutoHook.Ui;
 
 internal class TabAutoGig : BaseTab
 {
-    public override string TabName => "Spearfishing Presets";
+    public override string TabName => Loc.T("Spearfishing Presets");
     public override bool Enabled => true;
 
     public override OpenWindow Type => OpenWindow.AutoGig;

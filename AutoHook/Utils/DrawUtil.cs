@@ -203,7 +203,7 @@ public static class DrawUtil
     {
         ImGui.SetNextItemWidth(220 * ImGuiHelpers.GlobalScale);
 
-        if (ImGui.BeginCombo("###search", selectedItem ?? "Error"))
+        if (ImGui.BeginCombo("###search", selectedItem ?? Loc.T("Error")))
         {
             ImGui.SetNextItemWidth(190 * ImGuiHelpers.GlobalScale);
 
@@ -215,7 +215,7 @@ public static class DrawUtil
             {
                 foreach (var (item, index) in itemList.WithIndex())
                 {
-                    var itemName = getItemName(item) ?? $"Error, Try renaming";
+                    var itemName = getItemName(item) ?? Loc.T("Error, Try renaming");
 
                     if (_filterText.Length != 0 && !itemName.ToLower().Contains(_filterText.ToLower()))
                         continue;
@@ -259,7 +259,7 @@ public static class DrawUtil
                 foreach (var item in presetList.PresetList)
                 {
                     using var id = ImRaii.PushId(item.UniqueId.ToString());
-                    var itemName = item.PresetName ?? $"Error, Try renaming";
+                    var itemName = item.PresetName ?? Loc.T("Error, Try renaming");
 
                     if (_filterText.Length != 0 && !itemName.ToLower().Contains(_filterText.ToLower()))
                         continue;

@@ -1,0 +1,1563 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+    <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+    <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+    <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+    <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+    <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+    <data name="DrawHeader_Testing" xml:space="preserve">
+        <value>測試中</value>
+    </data>
+    <data name="DefaultSubTab" xml:space="preserve">
+        <value>預設</value>
+    </data>
+    <data name="DrawImportExport_Cancel" xml:space="preserve">
+        <value>取消</value>
+    </data>
+    <data name="ImportPresetFromClipboard" xml:space="preserve">
+        <value>從剪貼簿匯入預設。</value>
+    </data>
+    <data name="Import" xml:space="preserve">
+        <value>匯入</value>
+    </data>
+    <data name="PresetName" xml:space="preserve">
+        <value>預設名稱</value>
+    </data>
+    <data name="ImportThisPreset" xml:space="preserve">
+        <value>要匯入此預設嗎？</value>
+    </data>
+    <data name="AutoMooch" xml:space="preserve">
+        <value>自動以小釣大</value>
+    </data>
+    <data name="AddLastCatch" xml:space="preserve">
+        <value>加入最後釣到的魚：</value>
+    </data>
+    <data name="ExportPresetToClipboard" xml:space="preserve">
+        <value>將預設匯出至剪貼簿。</value>
+    </data>
+    <data name="PresetExportedToTheClipboard" xml:space="preserve">
+        <value>預設已匯出至剪貼簿</value>
+    </data>
+    <data name="APresetWithTheSameNameAlreadyExists" xml:space="preserve">
+        <value>已有相同名稱的預設</value>
+    </data>
+    <data name="PresetAlreadyExist" xml:space="preserve">
+        <value>已有相同名稱的預設</value>
+    </data>
+    <data name="CurrentBaitMooch" xml:space="preserve">
+        <value>目前的釣餌／以小釣大：</value>
+    </data>
+    <data name="AddCurrentBaitMooch" xml:space="preserve">
+        <value>加入目前的釣餌／以小釣大</value>
+    </data>
+    <data name="TabPresets_DrawHeader_IsEnabledByDefault" xml:space="preserve">
+        <value>在加入新的釣餌／以小釣大時預設為啟用</value>
+    </data>
+    <data name="TabPresets_DrawHeader_CorrectlyEditTheBaitMoochName" xml:space="preserve">
+        <value>「所有釣餌」與「所有以小釣大」的優先順序最低</value>
+    </data>
+    <data name="NewBaitMooch" xml:space="preserve">
+        <value>新的釣餌／以小釣大</value>
+    </data>
+    <data name="Add" xml:space="preserve">
+        <value>加入</value>
+    </data>
+    <data name="HoldShiftToDelete" xml:space="preserve">
+        <value>按住 SHIFT 以刪除。</value>
+    </data>
+    <data name="Close" xml:space="preserve">
+        <value>關閉</value>
+    </data>
+    <data name="RightClickToRename" xml:space="preserve">
+        <value>按右鍵重新命名</value>
+    </data>
+    <data name="EnterToConfirm" xml:space="preserve">
+        <value>編輯預設名稱（按 Enter 確認）</value>
+    </data>
+    <data name="HookPresets" xml:space="preserve">
+        <value>提鉤預設</value>
+    </data>
+    <data name="AddNewPreset" xml:space="preserve">
+        <value>新增預設</value>
+    </data>
+    <data name="TabPresets_DrawHeader_TabDescription" xml:space="preserve">
+        <value>你可以在此依目前的釣餌或以小釣大自訂要使用的提鉤。
+若未指定釣餌／以小釣大，將改用全域預設。</value>
+    </data>
+    <data name="TabPresets_DrawHeader_NewTabDescription" xml:space="preserve">
+        <value>你可以在此依目前的釣餌或以小釣大自訂要使用的提鉤。
+若未指定釣餌／以小釣大，將改用全域預設。</value>
+    </data>
+    <data name="NewPreset" xml:space="preserve">
+        <value>新預設</value>
+    </data>
+    <data name="TabNameCustomPresets" xml:space="preserve">
+        <value>自訂預設</value>
+    </data>
+    <data name="TabNameGPConfig" xml:space="preserve">
+        <value>GP 設定</value>
+    </data>
+    <data name="TabGPConfig_TabDescription" xml:space="preserve">
+        <value>你可以在此自訂自動施放功能所使用的技能與道具的 GP 門檻。</value>
+    </data>
+    <data name="GP" xml:space="preserve">
+        <value>GP</value>
+    </data>
+    <data name="Above" xml:space="preserve">
+        <value>高於</value>
+    </data>
+    <data name="Below" xml:space="preserve">
+        <value>低於</value>
+    </data>
+    <data name="WillBeUsedWhenYourGPIsEqualOr" xml:space="preserve">
+        <value>將在你的 GP 等於或</value>
+    </data>
+    <data name="None" xml:space="preserve">
+        <value>無</value>
+    </data>
+    <data name="TabnameGeneral" xml:space="preserve">
+        <value>一般</value>
+    </data>
+    <data name="DrawHeader_GeneralSettings" xml:space="preserve">
+        <value>基本設定</value>
+    </data>
+    <data name="DrawHeader_CheckChangelog" xml:space="preserve">
+        <value>請在下方的更新日誌查看新的變更</value>
+    </data>
+    <data name="DrawHeader_ClickToReportAnIssue" xml:space="preserve">
+        <value>按此回報問題或提出建議</value>
+    </data>
+    <data name="Changelog" xml:space="preserve">
+        <value>更新日誌</value>
+    </data>
+    <data name="HookWeakExclamation" xml:space="preserve">
+        <value>弱咬鉤時提鉤 (!)</value>
+    </data>
+    <data name="HookStrongExclamation" xml:space="preserve">
+        <value>強咬鉤時提鉤 (!!)</value>
+    </data>
+    <data name="HookLegendaryExclamation" xml:space="preserve">
+        <value>傳說咬鉤時提鉤 (!!!)</value>
+    </data>
+    <data name="HookWillBeUsedIfPatienceIsNotUp" xml:space="preserve">
+        <value>耐心未生效時將使用「提鉤」</value>
+    </data>
+    <data name="PrecisionHookset" xml:space="preserve">
+        <value>精準提鉤</value>
+    </data>
+    <data name="PowerfulHookset" xml:space="preserve">
+        <value>強力提鉤</value>
+    </data>
+    <data name="MoochBaitName" xml:space="preserve">
+        <value>以小釣大／釣餌名稱</value>
+    </data>
+    <data name="BaitAlreadyExists" xml:space="preserve">
+        <value>釣餌已存在</value>
+    </data>
+    <data name="MaxWait" xml:space="preserve">
+        <value>最長等待</value>
+    </data>
+    <data name="HelpMarkerMaxWaitTimer" xml:space="preserve">
+        <value>經過設定的時間後將不會提鉤
+例：若最長等待設為 10，而魚在 12 秒後咬鉤，將忽略該魚</value>
+    </data>
+    <data name="TimeoutHelpText" xml:space="preserve">
+        <value>設為零 (0) 以停用。
+到達時間限制時使用提鉤以取消這次釣魚。</value>
+    </data>
+    <data name="DoesntHaveAffectUnderChum" xml:space="preserve">
+        <value>撒餌生效時無作用</value>
+    </data>
+    <data name="MinWait" xml:space="preserve">
+        <value>最短等待</value>
+    </data>
+    <data name="Min" xml:space="preserve">
+        <value>最短</value>
+    </data>
+    <data name="Max" xml:space="preserve">
+        <value>最長</value>
+    </data>
+    <data name="HelpMarkerMinWaitTimer" xml:space="preserve">
+        <value>在經過最短時間前不會提鉤。
+例：若最短等待設為 14，而魚在 8 秒後咬鉤，將忽略該魚</value>
+    </data>
+    <data name="StopFishingAfter" xml:space="preserve">
+        <value>在以下條件後停止釣魚...</value>
+    </data>
+    <data name="StopFishing" xml:space="preserve">
+        <value>停止釣魚</value>
+    </data>
+    <data name="AfterBeingCaught" xml:space="preserve">
+        <value>在被釣到後...</value>
+    </data>
+    <data name="AfterBeingCaughtDescription" xml:space="preserve">
+        <value>- 若此設定為釣餌：釣到 X 條魚後停止釣魚
+- 若此設定為魚：該魚被釣到 X 次後停止釣魚</value>
+    </data>
+    <data name="TimeS" xml:space="preserve">
+        <value>次</value>
+    </data>
+    <data name="SurfaceSlapIdenticalCast" xml:space="preserve">
+        <value>拍擊水面與專一垂釣</value>
+    </data>
+    <data name="OverridesIdenticalCast" xml:space="preserve">
+        <value>覆蓋專一垂釣</value>
+    </data>
+    <data name="OverridesSurfaceSlap" xml:space="preserve">
+        <value>覆蓋拍擊水面</value>
+    </data>
+    <data name="UseSurfaceSlap" xml:space="preserve">
+        <value>使用拍擊水面</value>
+    </data>
+    <data name="UseIdenticalCast" xml:space="preserve">
+        <value>使用專一垂釣</value>
+    </data>
+    <data name="UseMoochII" xml:space="preserve">
+        <value>使用以小釣大II</value>
+    </data>
+    <data name="OnlyUseWhenFisherSIntutionIsActive" xml:space="preserve">
+        <value>僅在漁師之識生效時使用</value>
+    </data>
+    <data name="AutoMoochPresetDescription" xml:space="preserve">
+        <value>- 若此為釣餌（例：萬能擬餌），此釣餌釣到的所有魚都會以小釣大
+- 若此為魚／以小釣大（例：海港鯡），釣到時會以小釣大
+- 若停用此選項，即使在一般分頁啟用了自動以小釣大，也不會以小釣大</value>
+    </data>
+    <data name="AutoMoochPresetHelpMarker" xml:space="preserve">
+        <value>此選項的優先順序高於自動拋竿</value>
+    </data>
+    <data name="FisherSIntuitionSettings" xml:space="preserve">
+        <value>漁師之識設定</value>
+    </data>
+    <data name="FisherSIntuitionSettingsHelpMarker" xml:space="preserve">
+        <value>偵測到漁師之識時啟用自訂提鉤</value>
+    </data>
+    <data name="SpectralCurrentSettings" xml:space="preserve">
+        <value>幻海流設定</value>
+    </data>
+    <data name="HoldShiftBothDHTH" xml:space="preserve">
+        <value>按住 SHIFT 可同時選擇雙重與三重提鉤（不建議）</value>
+    </data>
+    <data name="UseDoubleHookIfGp400" xml:space="preserve">
+        <value>使用雙重提鉤（若 GP &gt; 400）</value>
+    </data>
+    <data name="UseTripleHookIfGp700" xml:space="preserve">
+        <value>使用三重提鉤（若 GP &gt; 700）</value>
+    </data>
+    <data name="UseWhenPatienceIsActiveNotRecommended" xml:space="preserve">
+        <value>在耐心生效時使用（不建議）</value>
+    </data>
+    <data name="DHTHPatienceHelpMarker" xml:space="preserve">
+        <value>重要！！！
+
+若停用，耐心生效時將改用精準／強力提鉤。</value>
+    </data>
+    <data name="LetTheFishEscape" xml:space="preserve">
+        <value>GP 低於需求時讓魚逃走</value>
+    </data>
+    <data name="OnlyUseWhenIdenticalCastIsActive" xml:space="preserve">
+        <value>僅在專一垂釣生效時使用</value>
+    </data>
+    <data name="DoubleTripleHookSettings" xml:space="preserve">
+        <value>雙重／三重提鉤設定</value>
+    </data>
+    <data name="EnabledConfigArrow" xml:space="preserve">
+        <value>已啟用的設定 -&gt;</value>
+    </data>
+    <data name="EnabledConfigArrowhelpMarker" xml:space="preserve">
+        <value>重要！！！
+
+若停用，將不會提鉤。</value>
+    </data>
+    <data name="ChumTimer" xml:space="preserve">
+        <value>撒餌計時</value>
+    </data>
+    <data name="EnableChumTimers" xml:space="preserve">
+        <value>啟用撒餌計時</value>
+    </data>
+    <data name="EnableChumTimersHelpMarker" xml:space="preserve">
+        <value>與上方選項相同，但僅在撒餌生效時</value>
+    </data>
+    <data name="Enable" xml:space="preserve">
+        <value>啟用</value>
+    </data>
+    <data name="TabNameAutoGig" xml:space="preserve">
+        <value>AutoGig</value>
+    </data>
+    <data name="TabAutoGigDescription" xml:space="preserve">
+        <value>這是實驗性功能，可能會刺不中魚。若經常刺不中，請嘗試將刺魚視窗的縮放比例調整為其他數值</value>
+    </data>
+    <data name="EnableAutoGig" xml:space="preserve">
+        <value>啟用 AutoGig</value>
+    </data>
+    <data name="HideOverlayDuringSpearfishing" xml:space="preserve">
+        <value>刺魚時隱藏覆蓋層</value>
+    </data>
+    <data name="AutoGigHideOverlayHelpMarker" xml:space="preserve">
+        <value>僅在停用 AutoGig 選項時才會隱藏</value>
+    </data>
+    <data name="DrawFishHitbox" xml:space="preserve">
+        <value>繪製魚的判定範圍</value>
+    </data>
+    <data name="DrawFishHitboxHelpMarker" xml:space="preserve">
+        <value>判定範圍僅適用於所選大小與速度的魚</value>
+    </data>
+    <data name="DrawGigHitbox" xml:space="preserve">
+        <value>繪製刺魚判定範圍</value>
+    </data>
+    <data name="SelectTheSizeAndSpeed" xml:space="preserve">
+        <value>選擇你想要的魚的大小與速度（Gatherbuddy 的刺魚覆蓋層很有幫助）</value>
+    </data>
+    <data name="Size" xml:space="preserve">
+        <value>大小</value>
+    </data>
+    <data name="Speed" xml:space="preserve">
+        <value>速度</value>
+    </data>
+    <data name="AutoCastCordialPriority" xml:space="preserve">
+        <value>變更優先順序：輕型強心劑 &gt; 強心劑 &gt; 高級強心劑</value>
+    </data>
+    <data name="AutoCastCordialPriorityHelpMarker" xml:space="preserve">
+        <value>若沒有強心劑，將改用高級強心劑</value>
+    </data>
+    <data name="AutoCastUseCordial" xml:space="preserve">
+        <value>使用強心劑（優先使用高級強心劑）</value>
+    </data>
+    <data name="AutoCastUseCordialHelpMarker" xml:space="preserve">
+        <value>若沒有高級強心劑，將改用強心劑</value>
+    </data>
+    <data name="AutoCastUseFishEyes" xml:space="preserve">
+        <value>使用魚眼</value>
+    </data>
+    <data name="CancelsCurrentMooch" xml:space="preserve">
+        <value>取消目前的以小釣大</value>
+    </data>
+    <data name="AutoCastUseChum" xml:space="preserve">
+        <value>使用撒餌</value>
+    </data>
+    <data name="AutoCastExtraOptionPrizeCatch" xml:space="preserve">
+        <value>僅在以小釣大II 無法使用時使用 - 請閱讀 &gt;&gt;&gt;</value>
+    </data>
+    <data name="ExtraOptionPrizeCatchHelpMarker" xml:space="preserve">
+        <value>&gt;請確認已啟用「使用以小釣大II」，否則不會生效&lt;
+若只想以小釣大，這可以為你節省 100 GP</value>
+    </data>
+    <data name="Test" xml:space="preserve">
+        <value>.</value>
+    </data>
+    <data name="Enable_AutoHook" xml:space="preserve">
+        <value>啟用 AutoHook</value>
+    </data>
+    <data name="Plugin_Enabled" xml:space="preserve">
+        <value>插件已啟用</value>
+    </data>
+    <data name="Plugin_Disabled" xml:space="preserve">
+        <value>插件已停用</value>
+    </data>
+    <data name="Plugin_Name_Settings" xml:space="preserve">
+        <value>{0} 設定</value>
+    </data>
+    <data name="PluginUi_Draw_Enables_Disables" xml:space="preserve">
+        <value>為你啟用／停用插件</value>
+    </data>
+    <data name="Using_Chum_Timer" xml:space="preserve">
+        <value>使用撒餌計時</value>
+    </data>
+    <data name="Disables_AutoHook" xml:space="preserve">
+        <value>停用 AutoHook</value>
+    </data>
+    <data name="AutoHook_Disabled" xml:space="preserve">
+        <value>AutoHook 已停用</value>
+    </data>
+    <data name="AutoHook_Enabled" xml:space="preserve">
+        <value>AutoHook 已啟用</value>
+    </data>
+    <data name="Enables_AutoHook" xml:space="preserve">
+        <value>啟用 AutoHook</value>
+    </data>
+    <data name="Opens_Config_Window" xml:space="preserve">
+        <value>開啟設定視窗</value>
+    </data>
+    <data name="TabAutoCasts_When_Stack_Equals" xml:space="preserve">
+        <value>當階數 =</value>
+    </data>
+    <data name="Use_Prize_Catch" xml:space="preserve">
+        <value>使用大魚獵手</value>
+    </data>
+    <data name="Use_Prize_Catch_HelpText" xml:space="preserve">
+        <value>取消目前的以小釣大。大魚獵手生效時不會使用耐心與熟練漁技</value>
+    </data>
+    <data name="Toggles_AutoHook_On_Off" xml:space="preserve">
+        <value>切換 AutoHook 開／關</value>
+    </data>
+    <data name="Triple_Hook" xml:space="preserve">
+        <value>三重提鉤</value>
+    </data>
+    <data name="Watered_Cordial" xml:space="preserve">
+        <value>輕型強心劑</value>
+    </data>
+    <data name="Cordial" xml:space="preserve">
+        <value>強心劑</value>
+    </data>
+    <data name="HQ_Cordial" xml:space="preserve">
+        <value>優質強心劑</value>
+    </data>
+    <data name="HQ_Watered_Cordial" xml:space="preserve">
+        <value>優質輕型強心劑</value>
+    </data>
+    <data name="Double_Hook" xml:space="preserve">
+        <value>雙重提鉤</value>
+    </data>
+    <data name="Patience_II" xml:space="preserve">
+        <value>耐心II</value>
+    </data>
+    <data name="Hi_Cordial" xml:space="preserve">
+        <value>高級強心劑</value>
+    </data>
+    <data name="Patience_I" xml:space="preserve">
+        <value>耐心</value>
+    </data>
+    <data name="Prize_Catch" xml:space="preserve">
+        <value>大魚獵手</value>
+    </data>
+    <data name="Surface_Slap" xml:space="preserve">
+        <value>拍擊水面</value>
+    </data>
+    <data name="Surface_Slap_Options" xml:space="preserve">
+        <value>拍擊水面選項</value>
+    </data>
+    <data name="Identical_Cast_Options" xml:space="preserve">
+        <value>專一垂釣選項</value>
+    </data>
+    <data name="Identical_Cast" xml:space="preserve">
+        <value>專一垂釣</value>
+    </data>
+    <data name="Fish_Eyes" xml:space="preserve">
+        <value>魚眼</value>
+    </data>
+    <data name="Chum" xml:space="preserve">
+        <value>撒餌</value>
+    </data>
+    <data name="Thaliaks_Favor" xml:space="preserve">
+        <value>沙利亞克的恩寵</value>
+    </data>
+    <data name="MakeShift_Bait" xml:space="preserve">
+        <value>熟練漁技</value>
+    </data>
+    <data name="BaitName_Default" xml:space="preserve">
+        <value>預設</value>
+    </data>
+    <data name="DecompressString_Invalid_Import" xml:space="preserve">
+        <value>這不是有效的匯入資料。</value>
+    </data>
+    <data name="New_Preset" xml:space="preserve">
+        <value>新預設</value>
+    </data>
+    <data name="Auto_Casts" xml:space="preserve">
+        <value>自動施放</value>
+    </data>
+    <data name="TabAutoCasts_DrawAutoCast_HelpText" xml:space="preserve">
+        <value>咬鉤後將使用拋竿（捕魚人技能）
+
+重要！！！
+若未啟用自動以小釣大（全域或自訂預設），將正常拋竿，你會失去以小釣大的機會（若可用）</value>
+    </data>
+    <data name="Global_Auto_Cast_Line" xml:space="preserve">
+        <value>全域自動拋竿</value>
+    </data>
+    <data name="Use_Thaliaks_Favor" xml:space="preserve">
+        <value>使用沙利亞克的恩寵</value>
+    </data>
+    <data name="Use_Natures_Bounty" xml:space="preserve">
+        <value>使用嘉惠</value>
+    </data>
+    <data name="Enable_AutoGig" xml:space="preserve">
+        <value>啟用 AutoGig</value>
+    </data>
+    <data name="Hitbox" xml:space="preserve">
+        <value>判定範圍</value>
+    </data>
+    <data name="GigHitbox" xml:space="preserve">
+        <value>刺魚判定範圍</value>
+    </data>
+    <data name="Use_Makeshift_Bait" xml:space="preserve">
+        <value>使用熟練漁技</value>
+    </data>
+    <data name="TabAutoCasts_DrawMakeShiftBait_HelpText" xml:space="preserve">
+        <value>這可能與自動沙利亞克的恩寵衝突</value>
+    </data>
+    <data name="TabAutoCasts_DrawExtraOptionsThaliaksFavor_" xml:space="preserve">
+        <value>當階數 =</value>
+    </data>
+    <data name="TabAutoCasts_DrawThaliaksFavor_HelpText" xml:space="preserve">
+        <value>這可能與自動熟練漁技衝突</value>
+    </data>
+    <data name="Use_Patience_I_II" xml:space="preserve">
+        <value>使用耐心／耐心II</value>
+    </data>
+    <data name="TabAutoCasts_DrawPatience_HelpText" xml:space="preserve">
+        <value>當你目前的 GP 等於（或高於）技能消耗 +20 時將使用耐心／耐心II（例：耐心為 220，耐心II 為 580），這有助於避免沒有 GP 可用於提鉤</value>
+    </data>
+    <data name="TabAutoCasts_DrawExtraOptionsPatience" xml:space="preserve">
+        <value>在熟練漁技生效時使用</value>
+    </data>
+    <data name="Enable_Auto_Casts" xml:space="preserve">
+        <value>啟用自動施放</value>
+    </data>
+    <data name="Dont_Cancel_Mooch" xml:space="preserve">
+        <value>不取消以小釣大</value>
+    </data>
+    <data name="TabAutoCasts_DrawHeader_HelpText" xml:space="preserve">
+        <value>不會使用會取消以小釣大的技能（例：撒餌、魚眼、大魚獵手等）</value>
+    </data>
+    <data name="TabAutoCasts_DrawExtraOptionsAutoMooch_Extra_Only_Active" xml:space="preserve">
+        <value>僅在漁師之識生效時使用</value>
+    </data>
+    <data name="Use_Mooch_II" xml:space="preserve">
+        <value>使用以小釣大II</value>
+    </data>
+    <data name="Global_Auto_Mooch" xml:space="preserve">
+        <value>全域自動以小釣大</value>
+    </data>
+    <data name="TabAutoCasts_DrawHeader_Guide_Collectables" xml:space="preserve">
+        <value>指南：如何自動接受收藏品</value>
+    </data>
+    <data name="AutoMooch_HelpText" xml:space="preserve">
+        <value>所有魚都以小釣大！此選項的優先順序高於「自動拋竿」
+
+若只想對特定的魚自動以小釣大並忽略其他魚，請停用此選項並使用「釣到的魚」分頁。</value>
+    </data>
+    <data name="Support_me_on_Ko_fi" xml:space="preserve">
+        <value>在 Ko-fi 上支持我</value>
+    </data>
+    <data name="Complete" xml:space="preserve">
+        <value>已完成</value>
+    </data>
+    <data name="Incomplete" xml:space="preserve">
+        <value>未達成</value>
+    </data>
+    <data name="AutoHook" xml:space="preserve">
+        <value>AutoHook</value>
+    </data>
+    <data name="PluginUi_Language" xml:space="preserve">
+        <value>語言</value>
+    </data>
+    <data name="TabGeneral_DrawHeader_Localization_Help" xml:space="preserve">
+        <value>協助插件在地化（Crowdin）</value>
+    </data>
+    <data name="Add_new_bait" xml:space="preserve">
+        <value>加入新的釣餌</value>
+    </data>
+    <data name="Add_new_mooch" xml:space="preserve">
+        <value>加入新的以小釣大</value>
+    </data>
+    <data name="Presets_Hook" xml:space="preserve">
+        <value>提鉤</value>
+    </data>
+    <data name="Mooch" xml:space="preserve">
+        <value>以小釣大</value>
+    </data>
+    <data name="AutoCastLine_Auto_Cast_Line" xml:space="preserve">
+        <value>自動拋竿</value>
+    </data>
+    <data name="AutoMooch_HelpText_old" xml:space="preserve">
+        <value>此選項的優先順序高於自動拋竿</value>
+    </data>
+    <data name="Normal_Hook" xml:space="preserve">
+        <value>普通提鉤</value>
+    </data>
+    <data name="GlobalPreset" xml:space="preserve">
+        <value>全域預設</value>
+    </data>
+    <data name="Bait" xml:space="preserve">
+        <value>釣餌</value>
+    </data>
+    <data name="All_Baits" xml:space="preserve">
+        <value>所有釣餌</value>
+    </data>
+    <data name="All_Mooches" xml:space="preserve">
+        <value>所有以小釣大</value>
+    </data>
+    <data name="AutoPatience_Patience" xml:space="preserve">
+        <value>耐心</value>
+    </data>
+    <data name="Fish" xml:space="preserve">
+        <value>魚</value>
+    </data>
+    <data name="FishCaught" xml:space="preserve">
+        <value>釣到的魚</value>
+    </data>
+    <data name="Add_new_fish" xml:space="preserve">
+        <value>加入新的魚</value>
+    </data>
+    <data name="Cast_Line" xml:space="preserve">
+        <value>拋竿</value>
+    </data>
+    <data name="Mooch_II" xml:space="preserve">
+        <value>以小釣大II</value>
+    </data>
+    <data name="Never_Mooch" xml:space="preserve">
+        <value>永不以小釣大</value>
+    </data>
+    <data name="Mooch_Setting" xml:space="preserve">
+        <value>以小釣大設定</value>
+    </data>
+    <data name="Swap_Preset" xml:space="preserve">
+        <value>切換預設</value>
+    </data>
+    <data name="Swap_Bait" xml:space="preserve">
+        <value>切換釣餌</value>
+    </data>
+    <data name="IdenticalCast_HelpText" xml:space="preserve">
+        <value>若停用，將失去以小釣大的機會</value>
+    </data>
+    <data name="Always_Mooch" xml:space="preserve">
+        <value>總是以小釣大</value>
+    </data>
+    <data name="Caught_Counter" xml:space="preserve">
+        <value>釣魚數：</value>
+    </data>
+    <data name="Hooked_Counter" xml:space="preserve">
+        <value>提鉤數：</value>
+    </data>
+    <data name="Enabled" xml:space="preserve">
+        <value>已啟用</value>
+    </data>
+    <data name="StopFishing_After_hooking" xml:space="preserve">
+        <value>提鉤後...</value>
+    </data>
+    <data name="Hooking_Limited_Reached_Chat_Message" xml:space="preserve">
+        <value>已達提鉤上限（{0}）。停止釣魚。</value>
+    </data>
+    <data name="Caught_Limited_Reached_Chat_Message" xml:space="preserve">
+        <value>已達釣魚數上限（{0}）。停止釣魚。</value>
+    </data>
+    <data name="Stop_Casting" xml:space="preserve">
+        <value>停止拋竿</value>
+    </data>
+    <data name="Auto_Cast_Stopped" xml:space="preserve">
+        <value>將停止自動施放，但不會中斷釣魚</value>
+    </data>
+    <data name="Quit_Fishing" xml:space="preserve">
+        <value>中斷釣魚</value>
+    </data>
+    <data name="Quit_Action_HelpText" xml:space="preserve">
+        <value>將使用中斷技能並完全停止釣魚</value>
+    </data>
+    <data name="Tab_Description" xml:space="preserve">
+        <value>說明</value>
+    </data>
+    <data name="TabDefaultPreset_Description" xml:space="preserve">
+        <value>未偵測到自訂的釣餌／以小釣大／魚／自動施放時，會使用預設設定。你可以在此設定所有釣餌與以小釣大使用的提鉤行為，除非已建立自訂預設。
+指南請查看「指南」分頁。</value>
+    </data>
+    <data name="TabGlobalPreset_Description" xml:space="preserve">
+        <value>找不到自訂的提鉤／釣到的魚／自動施放設定時，會使用全域預設。你可以在此設定所有釣餌與以小釣大使用的全域行為，除非已建立自訂預設</value>
+    </data>
+    <data name="Old_Preset_Warning" xml:space="preserve">
+        <value>這是舊版的匯入資料，部分設定可能遺失。</value>
+    </data>
+    <data name="Show_Chat_Logs" xml:space="preserve">
+        <value>顯示聊天訊息</value>
+    </data>
+    <data name="Show_Current_Status_Header" xml:space="preserve">
+        <value>顯示目前狀態標題</value>
+    </data>
+    <data name="DrawConfigs_Max_" xml:space="preserve">
+        <value>最長</value>
+    </data>
+    <data name="DrawConfigs_Min_" xml:space="preserve">
+        <value>最短</value>
+    </data>
+    <data name="Delay_Between_Casts" xml:space="preserve">
+        <value>拋竿間隔（毫秒）：</value>
+    </data>
+    <data name="Show_Debug_Console" xml:space="preserve">
+        <value>顯示除錯主控台</value>
+    </data>
+    <data name="Show_Chat_Logs_HelpText" xml:space="preserve">
+        <value>在聊天中顯示「已切換預設」等訊息</value>
+    </data>
+    <data name="TabName_Config_Guides" xml:space="preserve">
+        <value>設定／指南</value>
+    </data>
+    <data name="Open_Console" xml:space="preserve">
+        <value>開啟主控台</value>
+    </data>
+    <data name="SubAuto_Disabled" xml:space="preserve">
+        <value>自動施放已停用</value>
+    </data>
+    <data name="AllActionsDisabled" xml:space="preserve">
+        <value>所有技能皆已停用</value>
+    </data>
+    <data name="SubExtra_Disabled" xml:space="preserve">
+        <value>額外選項已停用</value>
+    </data>
+    <data name="Default_AutoCast_Being_Used" xml:space="preserve">
+        <value>改用 [預設] 的自動施放</value>
+    </data>
+    <data name="Global_AutoCast_Being_Used" xml:space="preserve">
+        <value>改用 [全域] 的自動施放</value>
+    </data>
+    <data name="GlobalActionsBeingUsed" xml:space="preserve">
+        <value>改用全域預設的自動技能</value>
+    </data>
+    <data name="Custom_AutoCast_Being_Used" xml:space="preserve">
+        <value>改用自訂預設 [{0}] 的自動施放</value>
+    </data>
+    <data name="Default_Extra_Being_Used" xml:space="preserve">
+        <value>改用 [預設] 的額外設定</value>
+    </data>
+    <data name="Global_Extra_Being_Used" xml:space="preserve">
+        <value>改用 [全域] 的額外設定</value>
+    </data>
+    <data name="Custom_Extra_Being_Used" xml:space="preserve">
+        <value>改用自訂預設 [{0}] 的額外設定</value>
+    </data>
+    <data name="Auto_Cast_Alert_Manual_Hook" xml:space="preserve">
+        <value>重要！若手動提鉤，將不會使用自動施放。</value>
+    </data>
+    <data name="Acton_Alert_Manual_Hook" xml:space="preserve">
+        <value>重要！若手動提鉤，將不會使用技能。</value>
+    </data>
+    <data name="Food_Buff" xml:space="preserve">
+        <value>食物效果</value>
+    </data>
+    <data name="Only_When_Patience_Active" xml:space="preserve">
+        <value>僅在耐心生效時使用</value>
+    </data>
+    <data name="Stop_After_Caught" xml:space="preserve">
+        <value>釣到後停止</value>
+    </data>
+    <data name="Search_Hint" xml:space="preserve">
+        <value>搜尋...</value>
+    </data>
+    <data name="Extra" xml:space="preserve">
+        <value>額外</value>
+    </data>
+    <data name="ExtraOptions" xml:space="preserve">
+        <value>額外選項</value>
+    </data>
+    <data name="NeverReleaseHelptext" xml:space="preserve">
+        <value>即使在自動施放分頁啟用了「放生所有魚」，也不會放生這條魚</value>
+    </data>
+    <data name="NeverRelease" xml:space="preserve">
+        <value>永不放生</value>
+    </data>
+    <data name="ReleaseAllFish" xml:space="preserve">
+        <value>放生所有魚</value>
+    </data>
+    <data name="ReleaseAllFishHelpText" xml:space="preserve">
+        <value>若不想放生特定的魚，請將其加入預設並選擇「永不放生」</value>
+    </data>
+    <data name="Enable_Extra_Configs" xml:space="preserve">
+        <value>啟用額外設定</value>
+    </data>
+    <data name="When_gaining_fishers_intuition" xml:space="preserve">
+        <value>獲得漁師之識時...</value>
+    </data>
+    <data name="When_losing_fishers_intuition" xml:space="preserve">
+        <value>失去漁師之識時...</value>
+    </data>
+    <data name="Draw_Configs" xml:space="preserve">
+        <value>設定</value>
+    </data>
+    <data name="Draw_Guides" xml:space="preserve">
+        <value>指南</value>
+    </data>
+    <data name="Delay_when_hooking" xml:space="preserve">
+        <value>提鉤前延遲（毫秒）</value>
+    </data>
+    <data name="Preset_not_found" xml:space="preserve">
+        <value>預設不存在</value>
+    </data>
+    <data name="Set_preset_command" xml:space="preserve">
+        <value>以聊天指令設定自訂預設 -&gt; /ahpreset presetName</value>
+    </data>
+    <data name="Set_agpreset_command" xml:space="preserve">
+        <value>以聊天指令設定 Autogig 預設 -&gt; /agpreset presetName</value>
+    </data>
+    <data name="Starts_AutoHook" xml:space="preserve">
+        <value>以選擇的預設開始拋竿</value>
+    </data>
+    <data name="Preset_set_to_" xml:space="preserve">
+        <value>預設已設為：</value>
+    </data>
+    <data name="Gig_preset_set_to_" xml:space="preserve">
+        <value>刺魚預設已設為：</value>
+    </data>
+    <data name="When_gaining_spectral_current" xml:space="preserve">
+        <value>幻海流出現時...</value>
+    </data>
+    <data name="When_losing_spectral_current" xml:space="preserve">
+        <value>幻海流結束時...</value>
+    </data>
+    <data name="UseWhenIntuitionTimeIsEqualOrGreaterThan" xml:space="preserve">
+        <value>在漁師之識的剩餘時間超過（秒）時使用</value>
+    </data>
+    <data name="OnlyUseWhenActiveSurfaceSlap" xml:space="preserve">
+        <value>僅在拍擊水面生效時使用</value>
+    </data>
+    <data name="OnlyUseWhenNOTActiveSurfaceSlap" xml:space="preserve">
+        <value>僅在拍擊水面未生效時使用</value>
+    </data>
+    <data name="OnlyHookWhenActiveSurfaceSlap" xml:space="preserve">
+        <value>僅在拍擊水面生效時提鉤</value>
+    </data>
+    <data name="OnlyHookWhenNOTActiveSurfaceSlap" xml:space="preserve">
+        <value>僅在拍擊水面未生效時提鉤</value>
+    </data>
+    <data name="OnlyUseWhenActiveIdentical" xml:space="preserve">
+        <value>僅在專一垂釣生效時使用</value>
+    </data>
+    <data name="OnlyUseWhenNOTActiveIdentical" xml:space="preserve">
+        <value>僅在專一垂釣未生效時使用</value>
+    </data>
+    <data name="OnlyHookWhenActiveIdentical" xml:space="preserve">
+        <value>僅在專一垂釣生效時提鉤</value>
+    </data>
+    <data name="OnlyHookWhenNOTActiveIdentical" xml:space="preserve">
+        <value>僅在專一垂釣未生效時提鉤</value>
+    </data>
+    <data name="Collect" xml:space="preserve">
+        <value>收藏品採集</value>
+    </data>
+    <data name="CollectHelpText" xml:space="preserve">
+        <value>開始釣魚時將啟動收藏品採集</value>
+    </data>
+    <data name="RefreshWhenTimeIsLessThanOrEqual" xml:space="preserve">
+        <value>在效果剩餘時間小於或等於以下數值時重新施放</value>
+    </data>
+    <data name="Allow_Gp_Overcap" xml:space="preserve">
+        <value>專一垂釣生效時允許 GP 溢出</value>
+    </data>
+    <data name="Use_Cordials_First" xml:space="preserve">
+        <value>在沙利亞克的恩寵之前使用強心劑</value>
+    </data>
+    <data name="ThaliaksCordialOffCd" xml:space="preserve">
+        <value>僅在強心劑冷卻中時使用</value>
+    </data>
+    <data name="Use_Cordials_First_Help" xml:space="preserve">
+        <value>僅在啟用強心劑時適用</value>
+    </data>
+    <data name="Show_Presets_As_Sidebar" xml:space="preserve">
+        <value>將預設選單顯示為側邊欄</value>
+    </data>
+    <data name="Hide_Tab_Description" xml:space="preserve">
+        <value>隱藏分頁說明</value>
+    </data>
+    <data name="Ignore_When_Intuition" xml:space="preserve">
+        <value>漁師之識生效時忽略魚的設定</value>
+    </data>
+    <data name="Reset_the_counter" xml:space="preserve">
+        <value>重設計數器</value>
+    </data>
+    <data name="Reset_counter_after_swapping_presets" xml:space="preserve">
+        <value>切換預設後重設提鉤／魚的計數器</value>
+    </data>
+    <data name="Only_use_when_Cordial_is_available" xml:space="preserve">
+        <value>僅在強心劑可用時使用</value>
+    </data>
+    <data name="Only_use_when_the_fish_is_caught" xml:space="preserve">
+        <value>僅在釣到該魚時使用</value>
+    </data>
+    <data name="UIUseCurrentBait" xml:space="preserve">
+        <value>選擇遊戲中目前選擇的釣餌</value>
+    </data>
+    <data name="AutoCastEndTime" xml:space="preserve">
+        <value>允許自動施放的結束時間</value>
+    </data>
+    <data name="AutoCastStartTime" xml:space="preserve">
+        <value>允許自動施放的開始時間</value>
+    </data>
+    <data name="AutoCastOnlyAtSpecificTimes" xml:space="preserve">
+        <value>僅在特定時間使用技能（艾奧傑亞時間）</value>
+    </data>
+    <data name="Quit_Fishing_On_IntuitionLost" xml:space="preserve">
+        <value>失去漁師之識時中斷釣魚</value>
+    </data>
+    <data name="Stop_Fishing_On_IntuitionLost" xml:space="preserve">
+        <value>失去漁師之識時停止釣魚</value>
+    </data>
+    <data name="Auto_Cast_Sort_Notice" xml:space="preserve">
+        <value>技能會由上而下使用。按箭頭按鈕可重新排序。</value>
+    </data>
+    <data name="Current_Selected_Preset" xml:space="preserve">
+        <value>目前選擇的預設：</value>
+    </data>
+    <data name="AutoCastOnlyUnderFishEyes" xml:space="preserve">
+        <value>僅在魚眼生效時使用。</value>
+    </data>
+    <data name="HookType" xml:space="preserve">
+        <value>提鉤類型</value>
+    </data>
+    <data name="HookingTimer" xml:space="preserve">
+        <value>提鉤計時</value>
+    </data>
+    <data name="EnableHookingTimer" xml:space="preserve">
+        <value>使用提鉤計時</value>
+    </data>
+    <data name="EnableChumTimer" xml:space="preserve">
+        <value>使用撒餌計時</value>
+    </data>
+    <data name="HookingTimerHelpText" xml:space="preserve">
+        <value>僅在咬鉤發生於最短與最長數值之間時才會提鉤</value>
+    </data>
+    <data name="UseDoubleHook" xml:space="preserve">
+        <value>使用雙重提鉤</value>
+    </data>
+    <data name="UseTripleHook" xml:space="preserve">
+        <value>使用三重提鉤</value>
+    </data>
+    <data name="StopAfterHooking" xml:space="preserve">
+        <value>在提鉤後停止...</value>
+    </data>
+    <data name="Timeout" xml:space="preserve">
+        <value>逾時</value>
+    </data>
+    <data name="Chum Timeout" xml:space="preserve">
+        <value>撒餌逾時</value>
+    </data>
+    <data name="TimeoutOption" xml:space="preserve">
+        <value>經過指定時間後將取消這次釣魚</value>
+    </data>
+    <data name="Hook" xml:space="preserve">
+        <value>提鉤</value>
+    </data>
+    <data name="Hooking" xml:space="preserve">
+        <value>提鉤</value>
+    </data>
+    <data name="HookingTabHelpText" xml:space="preserve">
+        <value>使用釣餌釣魚或以小釣大時的提鉤設定</value>
+    </data>
+    <data name="BaitTabHelpText" xml:space="preserve">
+        <value>使用釣餌釣魚時的提鉤設定</value>
+    </data>
+    <data name="MoochTabHelpText" xml:space="preserve">
+        <value>以小釣大時的提鉤設定</value>
+    </data>
+    <data name="RequiredStatusSettingHelpText" xml:space="preserve">
+        <value>若停用，將改用預設的提鉤</value>
+    </data>
+    <data name="AntiAfkOption" xml:space="preserve">
+        <value>釣魚時防止閒置</value>
+    </data>
+    <data name="AutoStartFishing" xml:space="preserve">
+        <value>未釣魚時自動拋竿</value>
+    </data>
+    <data name="AutoStartFishingHelpText" xml:space="preserve">
+        <value>未釣魚時自動拋竿。若你一直開著 AutoHook，請停用此選項。</value>
+    </data>
+    <data name="SwapTreeNodeButtons" xml:space="preserve">
+        <value>將樹狀節點換成按鈕</value>
+    </data>
+    <data name="LetFishEscapeHelpText" xml:space="preserve">
+        <value>若停用，GP 低於需求時將使用普通提鉤</value>
+    </data>
+    <data name="UseConfigRequiredStatus" xml:space="preserve">
+        <value>在 {0} 生效時使用此設定</value>
+    </data>
+    <data name="NormalPatienceHookset" xml:space="preserve">
+        <value>普通提鉤／耐心提鉤</value>
+    </data>
+    <data name="AutoCastOnlyUnderFishEyesHelpText" xml:space="preserve">
+        <value>若啟用時間篩選，在時段內將忽略此項</value>
+    </data>
+    <data name="Configure" xml:space="preserve">
+        <value>設定</value>
+    </data>
+    <data name="Type_1" xml:space="preserve">
+        <value>類型1</value>
+    </data>
+    <data name="Type_2" xml:space="preserve">
+        <value>類型2</value>
+    </data>
+    <data name="CordialOutsideTimeWindow" xml:space="preserve">
+        <value>在指定的自動施放時段外使用強心劑</value>
+    </data>
+    <data name="SpecificTimeWindowHelpText" xml:space="preserve">
+        <value>受影響的技能：自動拋竿、自動以小釣大／以小釣大II、強心劑（選用）、魚眼、熟練漁技、耐心／耐心II</value>
+    </data>
+    <data name="CordialOutsideTimeWindowHelpText" xml:space="preserve">
+        <value>預設情況下，強心劑不會在時段外使用（若已啟用）。此選項會覆蓋該行為</value>
+    </data>
+    <data name="TimeLimit" xml:space="preserve">
+        <value>時間限制</value>
+    </data>
+    <data name="ChumTimeLimit" xml:space="preserve">
+        <value>撒餌時間限制</value>
+    </data>
+    <data name="SetZeroToIgnore" xml:space="preserve">
+        <value>設為零 (0) 以忽略最短或最長計時</value>
+    </data>
+    <data name="AboutTab" xml:space="preserve">
+        <value>關於</value>
+    </data>
+    <data name="UseNaturesBounty" xml:space="preserve">
+        <value>使用嘉惠</value>
+    </data>
+    <data name="Settings" xml:space="preserve">
+        <value>設定</value>
+    </data>
+    <data name="SettingsTab" xml:space="preserve">
+        <value>設定</value>
+    </data>
+    <data name="EnableActions" xml:space="preserve">
+        <value>啟用技能</value>
+    </data>
+    <data name="DontHideExtraAutoCast" xml:space="preserve">
+        <value>停用時不隱藏額外／自動施放選項</value>
+    </data>
+    <data name="IgnoreMooch" xml:space="preserve">
+        <value>忽略以小釣大</value>
+    </data>
+    <data name="IgnoreMoochHelpText" xml:space="preserve">
+        <value>若停用，即使停用了自動以小釣大選項，也不會取消以小釣大</value>
+    </data>
+    <data name="NeverMoochHelpText" xml:space="preserve">
+        <value>若啟用，技能也會取消這條魚的以小釣大</value>
+    </data>
+    <data name="OnlyWhenMakeshiftOrPatience" xml:space="preserve">
+        <value>僅在熟練漁技或耐心生效時使用</value>
+    </data>
+    <data name="IgnoreMoochFishEyes" xml:space="preserve">
+        <value>將使用魚眼並取消以小釣大。</value>
+    </data>
+    <data name="StartActions" xml:space="preserve">
+        <value>開始技能</value>
+    </data>
+    <data name="StartActionHelpText" xml:space="preserve">
+        <value>開始使用你的自動施放！你也可以在「額外」分頁設定開始釣魚時要切換的釣餌
+
+你也可以使用指令 /ahstart 開始。試著用它做一個巨集吧！</value>
+    </data>
+    <data name="ForceBaitSwap" xml:space="preserve">
+        <value>使用「開始技能」時強制切換釣餌</value>
+    </data>
+    <data name="SelectBaitStartFishing" xml:space="preserve">
+        <value>選擇開始釣魚時使用的釣餌：</value>
+    </data>
+    <data name="BaitPresetPriorityWarning" xml:space="preserve">
+        <value>此處的釣餌與預設切換優先於「釣到的魚」的切換</value>
+    </data>
+    <data name="WhenAnglersAt" xml:space="preserve">
+        <value>當漁師之計的階數達到...</value>
+    </data>
+    <data name="StacksOrMore" xml:space="preserve">
+        <value>階以上</value>
+    </data>
+    <data name="StopQuitFishing" xml:space="preserve">
+        <value>停止／中斷釣魚</value>
+    </data>
+    <data name="AnglersArt" xml:space="preserve">
+        <value>漁師之計</value>
+    </data>
+    <data name="CatchEverything" xml:space="preserve">
+        <value>全部刺取</value>
+    </data>
+    <data name="IgnoresPresets" xml:space="preserve">
+        <value>忽略預設</value>
+    </data>
+    <data name="CatchAllNotice" xml:space="preserve">
+        <value>已啟用全部刺取。刺魚時將忽略下方設定..</value>
+    </data>
+    <data name="CatchAllNaturesBountyHelpText" xml:space="preserve">
+        <value>僅在啟用全部刺取時</value>
+    </data>
+    <data name="CatchAllGigWindow" xml:space="preserve">
+        <value>已啟用全部刺取。將忽略預設。</value>
+    </data>
+    <data name="Intuition" xml:space="preserve">
+        <value>漁師之識</value>
+    </data>
+    <data name="DelaySettings" xml:space="preserve">
+        <value>延遲設定</value>
+    </data>
+    <data name="GeneratePreset" xml:space="preserve">
+        <value>產生預設</value>
+    </data>
+    <data name="OnlyWhenMoochNotAvailable" xml:space="preserve">
+        <value>僅在無法以小釣大時</value>
+    </data>
+    <data name="AutoCastExtraOptionMakeshiftBait" xml:space="preserve">
+        <value>僅在以小釣大II 冷卻中時使用</value>
+    </data>
+    <data name="AutoCastExtraOptionPatience" xml:space="preserve">
+        <value>僅在以小釣大II 冷卻中時使用</value>
+    </data>
+    <data name="Fish_Hitbox_Offset" xml:space="preserve">
+        <value>魚判定範圍偏移</value>
+    </data>
+    <data name="OffsetLR" xml:space="preserve">
+        <value>偏移（左-&gt;右）</value>
+    </data>
+    <data name="OffsetRL" xml:space="preserve">
+        <value>偏移（右-&gt;左）</value>
+    </data>
+    <data name="OffsetLRHelpText" xml:space="preserve">
+        <value>從左往右游的魚的判定範圍偏移</value>
+    </data>
+    <data name="OffsetRLHelpText" xml:space="preserve">
+        <value>從右往左游的魚的判定範圍偏移</value>
+    </data>
+    <data name="FishHitboxHelpText" xml:space="preserve">
+        <value>若覺得太常刺不中，請調整判定範圍</value>
+    </data>
+    <data name="NBBeforeFish" xml:space="preserve">
+        <value>在魚出現前使用嘉惠</value>
+    </data>
+    <data name="NBBeforeFishHelpText" xml:space="preserve">
+        <value>若目標魚沒有出現，可能會浪費 GP</value>
+    </data>
+    <data name="AutoCordialPandoras" xml:space="preserve">
+        <value>自動強心劑可在 Pandora's Box 插件中找到</value>
+    </data>
+    <data name="LureStacks" xml:space="preserve">
+        <value>誘餌階數：</value>
+    </data>
+    <data name="UseLures" xml:space="preserve">
+        <value>使用誘餌</value>
+    </data>
+    <data name="BigGameFishing" xml:space="preserve">
+        <value>大魚的知識</value>
+    </data>
+    <data name="AmbitiousLure" xml:space="preserve">
+        <value>雄心之餌</value>
+    </data>
+    <data name="ModestLure" xml:space="preserve">
+        <value>謙遜之餌</value>
+    </data>
+    <data name="AutoLures_Target_Fish" xml:space="preserve">
+        <value>目標魚：</value>
+    </data>
+    <data name="AnyTarget" xml:space="preserve">
+        <value>任何小型／大型／特殊</value>
+    </data>
+    <data name="OnlySpecial" xml:space="preserve">
+        <value>僅特殊</value>
+    </data>
+    <data name="SpecialFishExemple" xml:space="preserve">
+        <value>特殊魚是指使用誘餌時會出現特殊對話的魚，例如：</value>
+    </data>
+    <data name="NotSpecial" xml:space="preserve">
+        <value>僅小型／大型</value>
+    </data>
+    <data name="MaxAttempts" xml:space="preserve">
+        <value>最多嘗試次數</value>
+    </data>
+    <data name="CancelAttempt" xml:space="preserve">
+        <value>若達到階數上限仍未成功，則取消提鉤</value>
+    </data>
+    <data name="LureType" xml:space="preserve">
+        <value>誘餌類型：</value>
+    </data>
+    <data name="OnlyCastLarge" xml:space="preserve">
+        <value>僅在耐心／大魚獵手生效時使用</value>
+    </data>
+    <data name="SparefulHand" xml:space="preserve">
+        <value>熟練妙招</value>
+    </data>
+    <data name="SparefulHand_Settings" xml:space="preserve">
+        <value>熟練妙招設定</value>
+    </data>
+    <data name="SparefulHand_HelpText" xml:space="preserve">
+        <value>達到 GP 門檻時自動使用熟練妙招</value>
+    </data>
+    <data name="OnlyUseIfSwimbaitCountLessThan" xml:space="preserve">
+        <value>僅在游動餌數量少於以下數值時使用：</value>
+    </data>
+    <data name="OnlyUseIfSwimbaitCountLessThanHelpText" xml:space="preserve">
+        <value>僅在目前的魚儲存的游動餌少於此數量時使用熟練妙招（0-3）</value>
+    </data>
+    <data name="Swap_Preset_After_Swimbait" xml:space="preserve">
+        <value>游動餌後切換預設：</value>
+    </data>
+    <data name="WhenSwimbaitFills" xml:space="preserve">
+        <value>游動餌已滿時</value>
+    </data>
+    <data name="WhenSwimbaitIsOut" xml:space="preserve">
+        <value>游動餌用完時</value>
+    </data>
+    <data name="SwimbaitSettings" xml:space="preserve">
+        <value>游動餌設定</value>
+    </data>
+    <data name="UseSwimbait" xml:space="preserve">
+        <value>使用儲存的游動餌</value>
+    </data>
+    <data name="EnableUsingSwimbait" xml:space="preserve">
+        <value>啟用從游動餌使用這條魚</value>
+    </data>
+    <data name="UseSwimbaitHelpText" xml:space="preserve">
+        <value>啟用後，將從游動餌使用這條魚，而不是對目前的魚以小釣大。使用這條魚的以小釣大提鉤設定。</value>
+    </data>
+    <data name="OnlyUseWhenSwimbaitCount" xml:space="preserve">
+        <value>僅在這條魚的游動餌數量至少為以下數值時使用：</value>
+    </data>
+    <data name="OnlyUseWhenSwimbaitCountHelpText" xml:space="preserve">
+        <value>僅在儲存數量至少為此數值時才從游動餌使用這條魚（1-3）</value>
+    </data>
+    <data name="OnlyUseWhenNoMoochAvailable" xml:space="preserve">
+        <value>僅在無法進行一般的以小釣大時使用</value>
+    </data>
+    <data name="OnlyUseWhenNoMoochAvailableHelpText" xml:space="preserve">
+        <value>僅在目前的魚無法以小釣大時使用游動餌（例：已啟用永不以小釣大或無法以小釣大）</value>
+    </data>
+    <data name="EnableUsingSwimbaitGlobal" xml:space="preserve">
+        <value>啟用使用儲存的游動餌</value>
+    </data>
+    <data name="UseSwimbaitHelpTextGlobal" xml:space="preserve">
+        <value>啟用後，將使用儲存的游動餌，而不是對目前的魚以小釣大。使用游動餌中那條魚的以小釣大提鉤設定。</value>
+    </data>
+    <data name="OnlyUseWhenSwimbaitCountGlobal" xml:space="preserve">
+        <value>僅在游動餌數量至少為以下數值時使用：</value>
+    </data>
+    <data name="OnlyUseWhenSwimbaitCountHelpTextGlobal" xml:space="preserve">
+        <value>僅在游動餌中的魚儲存數量至少為此數值時使用游動餌（1-3）</value>
+    </data>
+    <data name="DelayBeforeCancel" xml:space="preserve">
+        <value>取消這次釣魚前的延遲（毫秒）</value>
+    </data>
+    <data name="DelayBeforeCancelInfo" xml:space="preserve">
+        <value>發生不想要的咬鉤且未提鉤時，將延遲使用歇竿技能</value>
+    </data>
+    <data name="SwitchFishBait" xml:space="preserve">
+        <value>切換釣魚的釣餌（依名稱或 ID）</value>
+    </data>
+    <data name="Disabled" xml:space="preserve">
+        <value>已停用</value>
+    </data>
+    <data name="PresetCopied" xml:space="preserve">
+        <value>預設已複製到剪貼簿</value>
+    </data>
+    <data name="RightClickOptions" xml:space="preserve">
+        <value>按右鍵開啟選項</value>
+    </data>
+    <data name="PresetImported" xml:space="preserve">
+        <value>預設已匯入</value>
+    </data>
+    <data name="Delete" xml:space="preserve">
+        <value>刪除</value>
+    </data>
+    <data name="CommunityPresets" xml:space="preserve">
+        <value>社群預設</value>
+    </data>
+    <data name="PresetGen" xml:space="preserve">
+        <value>預設產生</value>
+    </data>
+    <data name="PresetGenerator" xml:space="preserve">
+        <value>預設產生器</value>
+    </data>
+    <data name="FishingPresets" xml:space="preserve">
+        <value>釣魚預設</value>
+    </data>
+    <data name="NewAccountWarning" xml:space="preserve">
+        <value>新帳號可能需要等待一段時間才能編輯 wiki</value>
+    </data>
+    <data name="Fishing" xml:space="preserve">
+        <value>釣魚</value>
+    </data>
+    <data name="Spearfishing" xml:space="preserve">
+        <value>刺魚</value>
+    </data>
+    <data name="ClickOpenWiki" xml:space="preserve">
+        <value>按此開啟 wiki 頁面</value>
+    </data>
+    <data name="CommunityDescription" xml:space="preserve">
+        <value>此分頁用於社群預設。你可以從 wiki 取得預設，或分享你自己的預設。</value>
+    </data>
+    <data name="UseIcActive" xml:space="preserve">
+        <value>在專一垂釣生效時使用</value>
+    </data>
+    <data name="UseSlapActive" xml:space="preserve">
+        <value>在拍擊水面生效時使用</value>
+    </data>
+    <data name="CantFishHere" xml:space="preserve">
+        <value>無法在此釣魚</value>
+    </data>
+    <data name="Deselect" xml:space="preserve">
+        <value>取消選擇</value>
+    </data>
+    <data name="SetActive" xml:space="preserve">
+        <value>設為使用中</value>
+    </data>
+    <data name="Rename" xml:space="preserve">
+        <value>重新命名</value>
+    </data>
+    <data name="GlobalPresetHelpText" xml:space="preserve">
+        <value>若未選擇預設，將使用全域預設</value>
+    </data>
+    <data name="AlreadySwapped" xml:space="preserve">
+        <value>（已切換）</value>
+    </data>
+    <data name="AnimationCanceling" xml:space="preserve">
+        <value>取消動畫</value>
+    </data>
+    <data name="EnableRecastCancel" xml:space="preserve">
+        <value>啟用重新拋竿時的取消動畫</value>
+    </data>
+    <data name="EnableRecastCancelHelp" xml:space="preserve">
+        <value>魚已提鉤時無效，僅在失敗／取消後重新拋竿時有效</value>
+    </data>
+    <data name="TurnCollectOff" xml:space="preserve">
+        <value>若自動收藏品採集也已停用，則關閉收藏品採集</value>
+    </data>
+    <data name="TurnCollectOffHelp" xml:space="preserve">
+        <value>取消動畫需要在拋竿前開啟收藏品採集，此選項可確保釣魚時收藏品採集保持關閉</value>
+    </data>
+    <data name="EnableChumCancel" xml:space="preserve">
+        <value>啟用撒餌的取消動畫</value>
+    </data>
+    <data name="ChumCancelHelp" xml:space="preserve">
+        <value>實驗性功能且不穩定（可能是 Ping 的關係）。將啟動「打撈」技能</value>
+    </data>
+    <data name="TurnCollectOffWithoutAnimCancel" xml:space="preserve">
+        <value>自動收藏品採集停用時關閉收藏品採集</value>
+    </data>
+    <data name="TurnCollectOffWithoutAnimCancelHelp" xml:space="preserve">
+        <value>若自動收藏品採集已停用，則無論取消動畫設定為何，都會自動關閉收藏品採集</value>
+    </data>
+    <data name="FishCaughtHelp" xml:space="preserve">
+        <value>釣到魚時的選項</value>
+    </data>
+    <data name="ExtraOptionsHelp" xml:space="preserve">
+        <value>只是額外的選項</value>
+    </data>
+    <data name="AutoCastsHelp" xml:space="preserve">
+        <value>自動施放技能的選項</value>
+    </data>
+    <data name="GetWikiPresets" xml:space="preserve">
+        <value>取得 Wiki 預設</value>
+    </data>
+    <data name="ClickToToggle" xml:space="preserve">
+        <value>按一下以切換開／關</value>
+    </data>
+    <data name="PluginEnabledHelp" xml:space="preserve">
+        <value>你也可以按魚的圖示來切換插件開／關</value>
+    </data>
+    <data name="MakeACopy" xml:space="preserve">
+        <value>建立副本</value>
+    </data>
+    <data name="StatusNoPreset" xml:space="preserve">
+        <value>沒有使用中的預設，將改用全域預設</value>
+    </data>
+    <data name="LureSSActive" xml:space="preserve">
+        <value>僅在拍擊水面生效時使用誘餌</value>
+    </data>
+    <data name="LureSSNotActive" xml:space="preserve">
+        <value>僅在拍擊水面未生效時使用誘餌</value>
+    </data>
+    <data name="LureICActive" xml:space="preserve">
+        <value>僅在專一垂釣生效時使用誘餌</value>
+    </data>
+    <data name="LureICNotActive" xml:space="preserve">
+        <value>僅在專一垂釣未生效時使用誘餌</value>
+    </data>
+    <data name="Prize_Catch_Options" xml:space="preserve">
+        <value>大魚獵手選項</value>
+    </data>
+    <data name="Prize_Catch_Required" xml:space="preserve">
+        <value>僅在大魚獵手生效時提鉤</value>
+    </data>
+    <data name="Conditions" xml:space="preserve">
+        <value>條件</value>
+    </data>
+    <data name="Conditions_HelpText" xml:space="preserve">
+        <value>提鉤的特定條件</value>
+    </data>
+    <data name="Status_NoHookEnabled" xml:space="preserve">
+        <value>略過咬鉤 - 未啟用適用於此咬鉤的提鉤</value>
+    </data>
+    <data name="Status_PrizeCatchRequired" xml:space="preserve">
+        <value>略過咬鉤 - 提鉤需要大魚獵手，但其未生效</value>
+    </data>
+    <data name="Status_IdenticalCastRequired" xml:space="preserve">
+        <value>略過咬鉤 - 提鉤需要專一垂釣，但其未生效</value>
+    </data>
+    <data name="Status_IdenticalCastNotRequired" xml:space="preserve">
+        <value>略過咬鉤 - 專一垂釣生效中，但提鉤需要其未生效</value>
+    </data>
+    <data name="Status_SurfaceSlapRequired" xml:space="preserve">
+        <value>略過咬鉤 - 提鉤需要拍擊水面，但其未生效</value>
+    </data>
+    <data name="Status_SurfaceSlapNotRequired" xml:space="preserve">
+        <value>略過咬鉤 - 拍擊水面生效中，但提鉤需要其未生效</value>
+    </data>
+    <data name="PrizeCatchNotActive" xml:space="preserve">
+        <value>僅在大魚獵手未生效時提鉤</value>
+    </data>
+    <data name="Status_PrizeCatchNotRequired" xml:space="preserve">
+        <value>略過咬鉤 - 大魚獵手生效中，但提鉤需要其未生效</value>
+    </data>
+    <data name="StellarHookset" xml:space="preserve">
+        <value>華麗提鉤</value>
+    </data>
+    <data name="FolderMostBeEmpty" xml:space="preserve">
+        <value>資料夾必須為空才能刪除</value>
+    </data>
+    <data name="FolderExported" xml:space="preserve">
+        <value>資料夾已匯出至剪貼簿</value>
+    </data>
+    <data name="ExportFolderClipboard" xml:space="preserve">
+        <value>將資料夾匯出至剪貼簿</value>
+    </data>
+    <data name="EnterNewFolderName" xml:space="preserve">
+        <value>輸入資料夾的新名稱：</value>
+    </data>
+    <data name="RenameFolder" xml:space="preserve">
+        <value>重新命名資料夾</value>
+    </data>
+    <data name="CreateNewFolder" xml:space="preserve">
+        <value>建立新資料夾</value>
+    </data>
+    <data name="Create" xml:space="preserve">
+        <value>建立</value>
+    </data>
+    <data name="FolderNameHint" xml:space="preserve">
+        <value>輸入新資料夾的名稱：</value>
+    </data>
+    <data name="NoPresetsSelected" xml:space="preserve">
+        <value>未選擇要匯入的預設</value>
+    </data>
+    <data name="RenamePreset" xml:space="preserve">
+        <value>重新命名預設</value>
+    </data>
+    <data name="ImportFolderAndPresets" xml:space="preserve">
+        <value>要匯入此資料夾及其預設嗎？</value>
+    </data>
+    <data name="Presets_" xml:space="preserve">
+        <value>預設：</value>
+    </data>
+    <data name="FolderName" xml:space="preserve">
+        <value>資料夾名稱</value>
+    </data>
+    <data name="ImportPresetOrFolder" xml:space="preserve">
+        <value>從剪貼簿匯入預設或資料夾</value>
+    </data>
+    <data name="CreateFolder" xml:space="preserve">
+        <value>建立資料夾</value>
+    </data>
+    <data name="Moving_" xml:space="preserve">
+        <value>移動中：</value>
+    </data>
+    <data name="MovingFolder_" xml:space="preserve">
+        <value>正在移動資料夾：</value>
+    </data>
+    <data name="Reset_Counter_Bait_Swap" xml:space="preserve">
+        <value>切換釣餌後重設計數器</value>
+    </data>
+    <data name="GPlabel" xml:space="preserve">
+        <value>GP</value>
+    </data>
+</root>

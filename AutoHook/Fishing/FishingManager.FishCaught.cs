@@ -65,12 +65,12 @@ public partial class FishingManager
                 _lastStep |= FishingSteps.PresetSwapped;
 
                 if (preset == null)
-                    Service.PrintChat(@$"Preset {lastCatchCfg.PresetToSwap} not found.");
+                    Service.PrintChat(Loc.F("Preset {0} not found.", lastCatchCfg.PresetToSwap));
                 else
                 {
                     Service.Save();
                     Presets.SelectedPreset = preset;
-                    Service.PrintChat(@$"[Fish Caught] Swapping current preset to {lastCatchCfg.PresetToSwap}");
+                    Service.PrintChat(Loc.F("[Fish Caught] Swapping current preset to {0}", lastCatchCfg.PresetToSwap));
                     Service.Save();
                 }
             }
@@ -87,7 +87,7 @@ public partial class FishingManager
                 _lastStep |= FishingSteps.BaitSwapped;
                 if (result == BaitManager.ChangeBaitReturn.Success)
                 {
-                    Service.PrintChat(@$"[Fish Caught] Swapping bait to {lastCatchCfg.BaitToSwap.Name}");
+                    Service.PrintChat(Loc.F("[Fish Caught] Swapping bait to {0}", lastCatchCfg.BaitToSwap.Name));
                     Service.Save();
                 }
                 if (lastCatchCfg.SwapBaitResetCount) FishingHelper.ToBeRemoved.Add(guid);

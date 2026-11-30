@@ -25,7 +25,7 @@ public class AutoHook : IDalamudPlugin
     private const string CmdBait = "/bait";
     private const string CmdAgPreset = "/agpreset";
 
-    private static readonly Dictionary<string, string> CommandHelp = new()
+    private static Dictionary<string, string> CommandHelp => new()
     {
         { CmdAhOff, UIStrings.Disables_AutoHook },
         { CmdAhOn, UIStrings.Enables_AutoHook },
@@ -51,6 +51,7 @@ public class AutoHook : IDalamudPlugin
     {
         ECommonsMain.Init(pluginInterface, this, Module.DalamudReflector, Module.ObjectFunctions);
         Service.Initialize(pluginInterface);
+        Loc.Init(pluginInterface);
         PunishLibMain.Init(pluginInterface, "AutoHook",
             new AboutPlugin() { Developer = "InitialDet", Sponsor = "https://ko-fi.com/initialdet" });
         Plugin = this;
@@ -65,7 +66,7 @@ public class AutoHook : IDalamudPlugin
         GameRes.Initialize();
 
         Service.Configuration = Configuration.Load();
-        UIStrings.Culture = new CultureInfo(Service.Configuration.CurrentLanguage);
+        UIStrings.Culture = new CultureInfo(Service.Configuration.CurrentLanguage == "tw" ? "zh-TW" : Service.Configuration.CurrentLanguage);
         _pluginUi = new PluginUi();
         _autoGig = new AutoGig();
 
@@ -184,6 +185,7 @@ public class AutoHook : IDalamudPlugin
         }
 
         ECommonsMain.Dispose();
+        Loc.Dispose();
     }
 
     private static void OnOpenConfigUi() => _pluginUi.Toggle();

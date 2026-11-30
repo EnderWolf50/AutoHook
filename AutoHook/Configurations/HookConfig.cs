@@ -146,11 +146,11 @@ public class HookConfig : BaseOption
 
                 if (hookset.LetFishEscapeTripleHook && PlayerRes.GetCurrentGp() < 700)
                 {
-                    Service.Status = "Not enough GP to use Triple Hook, Letting fish escape is enabled";
+                    Service.Status = Loc.T("Not enough GP to use Triple Hook, Letting fish escape is enabled");
                     return HookType.None;
                 }
 
-                Service.Status = $"(Triple Hook) {Service.Status}";
+                Service.Status = Loc.F("(Triple Hook) {0}", Service.Status);
             }
 
             // Double Hook
@@ -162,11 +162,11 @@ public class HookConfig : BaseOption
 
                 if (hookset.LetFishEscapeDoubleHook && PlayerRes.GetCurrentGp() < 400)
                 {
-                    Service.Status = "Not enough GP to use Double Hook, Letting fish escape is enabled";
+                    Service.Status = Loc.T("Not enough GP to use Double Hook, Letting fish escape is enabled");
                     return HookType.None;
                 }
 
-                Service.Status = $"(Triple Hook) {Service.Status}";
+                Service.Status = Loc.F("(Triple Hook) {0}", Service.Status);
             }
 
             // Normal - Patience
@@ -175,7 +175,7 @@ public class HookConfig : BaseOption
                 if (CheckHookCondition(hook.ph, timePassed))
                     return IsHookAvailable(hook.ph) ? hook.ph.HooksetType : HookType.Normal;
 
-                Service.Status = $"(Normal/Patience Hook) {Service.Status}";
+                Service.Status = Loc.F("(Normal/Patience Hook) {0}", Service.Status);
             }
             else if (Service.Status == "")
                 Service.Status = UIStrings.Status_NoHookEnabled;
@@ -206,7 +206,7 @@ public class HookConfig : BaseOption
     {
         if (!PlayerRes.ActionTypeAvailable((uint)hookType.HooksetType))
         {
-            Service.Status = $"Not available. Normal hook will be used instead";
+            Service.Status = Loc.T("Not available. Normal hook will be used instead");
             return false;
         }
 
@@ -286,14 +286,14 @@ public class HookConfig : BaseOption
         if (minimumTime > 0 && timePassed < minimumTime)
         {
             Service.Status =
-                $"Skipping bite - Minimum time has not been met - Current: {timePassed} < Min: {minimumTime}";
+                Loc.F("Skipping bite - Minimum time has not been met - Current: {0} < Min: {1}", timePassed, minimumTime);
             return false;
         }
 
         if (maximumTime > 0 && timePassed > maximumTime)
         {
             Service.Status =
-                $"Skipping bite - Maximum time has been exceeded - Current: {timePassed} > Max: {maximumTime}";
+                Loc.F("Skipping bite - Maximum time has been exceeded - Current: {0} > Max: {1}", timePassed, maximumTime);
             return false;
         }
 

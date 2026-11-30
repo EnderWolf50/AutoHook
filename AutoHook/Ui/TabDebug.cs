@@ -45,16 +45,16 @@ public class TabDebug : BaseTab
         DefaultConfiguration = { TimeLimitMS = 10000 }
     };
 
-    public override string TabName => "Debug";
+    public override string TabName => Loc.T("Debug");
     public override bool Enabled => true;
 
     private static RepairStatus repairStauts = RepairStatus.Idle;
 
     public override void DrawHeader()
     {
-        DrawUtil.TextV($"Theres no debug here its just random stuff i add to see what happens");
+        DrawUtil.TextV(Loc.T("Theres no debug here its just random stuff i add to see what happens"));
 
-        DrawUtil.TextV($"AutoRepair Status: {repairStauts}");
+        DrawUtil.TextV(Loc.F("AutoRepair Status: {0}", repairStauts));
     }
 
     enum RepairStatus
@@ -71,41 +71,41 @@ public class TabDebug : BaseTab
     {
         try
         {
-            if (ImGui.Selectable($"Revert Plugin Version: {Service.Configuration.Version}"))
+            if (ImGui.Selectable(Loc.F("Revert Plugin Version: {0}", Service.Configuration.Version)))
                 Service.Configuration.Version = 4;
 
             if (Player.Available)
             {
-                ImGui.Text($"Fish Caught: {FishCaught}");
-                ImGui.Text($"Current Bait: {Service.BaitManager.Current}");
-                ImGui.Text($"Current Swimbait: {Service.BaitManager.CurrentSwimBait}");
-                ImGui.Text($"Current BaitSwimbait: {Service.BaitManager.CurrentBaitSwimBait}");
-                ImGui.Text($"Current2: {*(uint*)Service.BaitManager.Address}/{Service.BaitManager.GetCurrentBaitMoochId(Service.LastCatch?.Id, false)}");
-                ImGui.Text($"Is Mooching (Swimbait): {Service.BaitManager.IsMooching()}");
-                ImGui.Text($"Last Catch: {Service.LastCatch?.Name ?? "None"} (ID: {Service.LastCatch?.Id ?? -1})");
-                ImGui.Text($"Current Swimbait: {string.Join(", ", Service.BaitManager.SwimbaitIds)}");
+                ImGui.Text(Loc.F("Fish Caught: {0}", FishCaught));
+                ImGui.Text(Loc.F("Current Bait: {0}", Service.BaitManager.Current));
+                ImGui.Text(Loc.F("Current Swimbait: {0}", Service.BaitManager.CurrentSwimBait));
+                ImGui.Text(Loc.F("Current BaitSwimbait: {0}", Service.BaitManager.CurrentBaitSwimBait));
+                ImGui.Text(Loc.F("Current2: {0}/{1}", *(uint*)Service.BaitManager.Address, Service.BaitManager.GetCurrentBaitMoochId(Service.LastCatch?.Id, false)));
+                ImGui.Text(Loc.F("Is Mooching (Swimbait): {0}", Service.BaitManager.IsMooching()));
+                ImGui.Text(Loc.F("Last Catch: {0} (ID: {1})", Service.LastCatch?.Name ?? Loc.T("None"), Service.LastCatch?.Id ?? -1));
+                ImGui.Text(Loc.F("Current Swimbait: {0}", string.Join(", ", Service.BaitManager.SwimbaitIds)));
             }
 
-            if (ImGui.Selectable($" {Service.Configuration.HookPresets.Folders.Count} Folders"))
+            if (ImGui.Selectable(Loc.F(" {0} Folders", Service.Configuration.HookPresets.Folders.Count)))
             {
                 Service.Configuration.HookPresets.Folders.Clear();
                 Service.Configuration.Save();
             }
 
-            if (ImGui.CollapsingHeader("Testing buttons (scary)", ImGuiTreeNodeFlags.DefaultOpen))
+            if (ImGui.CollapsingHeader(Loc.T("Testing buttons (scary)"), ImGuiTreeNodeFlags.DefaultOpen))
             {
-                if (ImGui.Button("Try repair"))
+                if (ImGui.Button(Loc.T("Try repair")))
                 {
                     repairStauts = RepairStatus.Repairing;
                     _taskManager.Enqueue(ProcessRepair, "Repair");
                 }
 
-                if (ImGui.Button("Scan Offsets"))
+                if (ImGui.Button(Loc.T("Scan Offsets")))
                 {
                     Checkoffsets();
                 }
 
-                if (ImGui.Button("Export fish ids"))
+                if (ImGui.Button(Loc.T("Export fish ids")))
                 {
                     var fishList = GameRes.Fishes;
 
@@ -113,27 +113,27 @@ public class TabDebug : BaseTab
                     ImGui.SetClipboardText(allKeys);
                 }
 
-                if (ImGui.Button("Fix Global Preset"))
+                if (ImGui.Button(Loc.T("Fix Global Preset")))
                 {
                     Service.Configuration.HookPresets.DefaultPreset.PresetName = Service.GlobalPresetName;
                 }
             }
 
-            ImGui.InputInt("Swimbait Id", ref _swimbaitId);
+            ImGui.InputInt(Loc.T("Swimbait Id"), ref _swimbaitId);
 
-            if (ImGui.Button("Swap Swimbait"))
+            if (ImGui.Button(Loc.T("Swap Swimbait")))
             {
                 Service.BaitManager.ChangeBait((uint)_swimbaitId);
             }
 
-            if (ImGui.Button($"copy mooches"))
+            if (ImGui.Button(Loc.T("copy mooches")))
                 ImGui.SetClipboardText(string.Join("\n", FindRows<FishingBaitParameter>(x => x.Unknown0 != 0 && GetRow<Item>(x.Unknown0)?.ItemUICategory.RowId != 33).Select(x => $"[{x.Unknown0}] {GetRow<Item>(x.Unknown0)?.Singular}")));
 
-            if (ImGui.CollapsingHeader("Get Wiki presets", ImGuiTreeNodeFlags.DefaultOpen))
+            if (ImGui.CollapsingHeader(Loc.T("Get Wiki presets"), ImGuiTreeNodeFlags.DefaultOpen))
             {
                 using (ImRaii.Group())
                 {
-                    if (ImGui.Button($"Get Wiki info (cd: {EzThrottler.GetRemainingTime("WikiUpdate")})"))
+                    if (ImGui.Button(Loc.F("Get Wiki info (cd: {0})", EzThrottler.GetRemainingTime("WikiUpdate"))))
                     {
                         _ = WikiPresets.ListWikiPages();
                     }
@@ -142,7 +142,7 @@ public class TabDebug : BaseTab
 
                     foreach (var preset in WikiPresets.Presets)
                     {
-                        ImGui.TextWrapped($"Preset: {preset.Key}, Qtd: {preset.Value.Count}");
+                        ImGui.TextWrapped(Loc.F("Preset: {0}, Qtd: {1}", preset.Key, preset.Value.Count));
                         foreach (var item in preset.Value)
                             ImGui.TextWrapped($"-> {item.PresetName}");
                         DrawUtil.SpacingSeparator();

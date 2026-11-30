@@ -26,19 +26,19 @@ public class PresetCreator
     {
         ImGui.PushTextWrapPos();
         ImGui.TextColored(ImGuiColors.DalamudYellow,
-            "!!! Experimental Feature !!! \nThis is not optimized at the moment and its just a starting point\nJoin the discord and leave a suggestion on how to improve");
+            Loc.T("!!! Experimental Feature !!! \nThis is not optimized at the moment and its just a starting point\nJoin the discord and leave a suggestion on how to improve"));
         ImGui.PopTextWrapPos();
 
-        DrawUtil.TextV("Selected the target fish");
+        DrawUtil.TextV(Loc.T("Selected the target fish"));
         DrawUtil.DrawComboSelector(
             GameRes.ImportedFishes.Where(f => !f.IsSpearFish).ToList(),
             item => item.Name,
             _selectedTargetFish?.Name ?? UIStrings.None,
             SetSelectedFish);
 
-        DrawUtil.TextV("Preset Name: ");
+        DrawUtil.TextV(Loc.T("Preset Name: "));
         ImGui.SetNextItemWidth(220 * ImGuiHelpers.GlobalScale);
-        if (ImGui.InputTextWithHint("###input", $"Auto - {_selectedTargetFish?.Name ?? "Preset Name"}",
+        if (ImGui.InputTextWithHint("###input", $"Auto - {_selectedTargetFish?.Name ?? Loc.T("Preset Name")}",
                 ref _newPresetName, 64, ImGuiInputTextFlags.AutoSelectAll))
         {
         }
@@ -74,7 +74,7 @@ public class PresetCreator
 
             DrawUtil.SpacingSeparator();
             ImGui.TextWrapped(
-                $"Initial Bait: {MultiString.GetItemName(_selectedTargetFish.InitialBait)}");
+                Loc.F("Initial Bait: {0}", MultiString.GetItemName(_selectedTargetFish.InitialBait)));
 
             if (_selectedTargetFish.Mooches.Count > 0)
             {
@@ -85,16 +85,16 @@ public class PresetCreator
                 }
 
                 DrawUtil.TextV(
-                    $"Mooch order: {string.Join(" > ", _presetMoochList.Select(fish => $"{fish.Name} {GetBiteType(fish.BiteType)}"))}");
+                    Loc.F("Mooch order: {0}", string.Join(" > ", _presetMoochList.Select(fish => $"{fish.Name} {GetBiteType(fish.BiteType)}"))));
             }
 
-            DrawUtil.Checkbox("Include fish hooking timers", ref _includeTimers,
-                "The values are based on the info available on TeamCraft and are not 100% accurate");
+            DrawUtil.Checkbox(Loc.T("Include fish hooking timers"), ref _includeTimers,
+                Loc.T("The values are based on the info available on TeamCraft and are not 100% accurate"));
 
             if (_selectedTargetFish.Predators.Count > 0)
             {
-                DrawUtil.Checkbox("Include intuition preparation in the same preset > READ", ref _includeIntPrep,
-                    "Even more experimental, works well with 1 fish requirement but 2 or more idk about that (will be improved)");
+                DrawUtil.Checkbox(Loc.T("Include intuition preparation in the same preset > READ"), ref _includeIntPrep,
+                    Loc.T("Even more experimental, works well with 1 fish requirement but 2 or more idk about that (will be improved)"));
 
                 if (_presetPrepList.Count == 0)
                 {
@@ -109,13 +109,13 @@ public class PresetCreator
 
                 if (_includeIntPrep)
                 {
-                    DrawUtil.TextV($"Intuition Prep:\n{string.Join("\n", _presetPrepList.Select(fish
-                        => $"{fish.Item2}x {fish.Item1.Name} {GetBiteType(fish.Item1.BiteType)} ({MultiString.GetItemName(fish.Item1.InitialBait)})"))}");
+                    DrawUtil.TextV(Loc.F("Intuition Prep:\n{0}", string.Join("\n", _presetPrepList.Select(fish
+                        => $"{fish.Item2}x {fish.Item1.Name} {GetBiteType(fish.Item1.BiteType)} ({MultiString.GetItemName(fish.Item1.InitialBait)})"))));
                 }
             }
 
-            DrawUtil.Checkbox("Setup Auto Casting for Fish Eyes", ref _fishEyes,
-                "This is a simple setup, useful for catching old expansions big fishes");
+            DrawUtil.Checkbox(Loc.T("Setup Auto Casting for Fish Eyes"), ref _fishEyes,
+                Loc.T("This is a simple setup, useful for catching old expansions big fishes"));
 
             if (_fishEyes)
             {
@@ -125,9 +125,9 @@ public class PresetCreator
                 if (_presetMoochList.Count > 0)
                 {
                     ImGui.TextColored(ImGuiColors.DalamudYellow,
-                        "Since this fish requires mooching, its recommended to start with 10 Anglers Art for Makeshift Bait.");
+                        Loc.T("Since this fish requires mooching, its recommended to start with 10 Anglers Art for Makeshift Bait."));
 
-                    DrawUtil.Checkbox("Create a Anglers Art stacking preset (versatile lure)",
+                    DrawUtil.Checkbox(Loc.T("Create a Anglers Art stacking preset (versatile lure)"),
                         ref _createAnglersPreset);
                 }
 
@@ -136,10 +136,10 @@ public class PresetCreator
             }
 
             if (GameRes.MoochableFish.Any(f => f.Id == _selectedTargetFish.ItemId))
-                DrawUtil.Checkbox("Create Spareful Hand Prep preset", ref _sparefulHandPrep,
-                    "Generates a preset that catches 3 fish, stores them to swimbait, catches a 4th fish, and stops");
+                DrawUtil.Checkbox(Loc.T("Create Spareful Hand Prep preset"), ref _sparefulHandPrep,
+                    Loc.T("Generates a preset that catches 3 fish, stores them to swimbait, catches a 4th fish, and stops"));
 
-            if (ImGui.Button("Create Preset and Close"))
+            if (ImGui.Button(Loc.T("Create Preset and Close")))
             {
                 GeneratePreset(_presetMoochList, _presetPrepList);
             }
@@ -417,7 +417,7 @@ public class PresetCreator
             BiteType.Weak => "(!)",
             BiteType.Strong => "(!!)",
             BiteType.Legendary => "(!!!)",
-            _ => "Error",
+            _ => Loc.T("Error"),
         };
 
     private void SetupSparefulHandPrep(CustomPresetConfig newPreset)

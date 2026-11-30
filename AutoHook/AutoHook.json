@@ -1,8 +1,8 @@
 {
     "Author": "Det",
     "Name": "AutoHook",
-    "Punchline": "Makes fishing less (or more) boring",
-    "Description": "It hooks the fish for you, can you believe it?",
+    "Punchline": "讓釣魚不那麼（或更加）無聊",
+    "Description": "它會幫你提鉤，你能相信嗎？",
     "InternalName": "AutoHook",
     "RepoUrl": "https://github.com/PunishXIV/AutoHook",
     "MinimumDalamudVersion": "13.0.0.0",

@@ -41,7 +41,7 @@ public class PluginUi : Window, IDisposable
         {
             Click = (m) => { OpenBrowser(@"https://ko-fi.com/initialdet"); },
             Icon = FontAwesomeIcon.Heart,
-            ShowTooltip = () => ImGui.SetTooltip("Support AutoHook"),
+            ShowTooltip = () => ImGui.SetTooltip(Loc.T("Support AutoHook")),
         });
     }
 
@@ -185,7 +185,7 @@ public class PluginUi : Window, IDisposable
                 using (var leftChild = ImRaii.Child($"###AhLeft", regionSize with { Y = topLeftSideHeight },
                            false, ImGuiWindowFlags.NoDecoration))
                 {
-                    if (ImGui.Selectable($"Start Actions"))
+                    if (ImGui.Selectable(Loc.T("Start Actions")))
                         AutoHook.Plugin.HookManager.StartFishing();
 
                     using (var c = ImRaii.Child("logo", new(0, 125f.Scale())))
@@ -299,17 +299,17 @@ public class PluginUi : Window, IDisposable
                         var hasBait = preset != null && preset.HasBaitOrMooch(baitId);
                         var presetName =
                             hasBait ? _presets.SelectedPreset?.PresetName : _presets.DefaultPreset.PresetName;
-                        Service.Status = $"Equipped Bait: {baitName} - Preset \'{presetName}\' will be used.";
+                        Service.Status = Loc.F("Equipped Bait: {0} - Preset '{1}' will be used.", baitName, presetName);
 
-                        ImGui.TextColored(ImGuiColors.DalamudViolet, $"Equipped Bait:");
+                        ImGui.TextColored(ImGuiColors.DalamudViolet, Loc.T("Equipped Bait:"));
                         ImGui.SameLine(0, 3);
                         ImGui.TextColored(ImGuiColors.ParsedGold, $"\'{baitName}\'");
                         ImGui.SameLine(0, 3);
-                        ImGui.TextColored(ImGuiColors.DalamudViolet, $"- Preset");
+                        ImGui.TextColored(ImGuiColors.DalamudViolet, Loc.T("- Preset"));
                         ImGui.SameLine(0, 3);
                         ImGui.TextColored(ImGuiColors.ParsedGold, $"\'{presetName}\'");
                         ImGui.SameLine(0, 3);
-                        ImGui.TextColored(ImGuiColors.DalamudViolet, $"will be used.");
+                        ImGui.TextColored(ImGuiColors.DalamudViolet, Loc.T("will be used."));
                     }
                 }
                 catch (Exception e)
@@ -350,7 +350,7 @@ public class PluginUi : Window, IDisposable
                     ImGui.EndTabItem();
                 }
 #if DEBUG
-                if (ImGui.BeginTabItem("Debug"))
+                if (ImGui.BeginTabItem(Loc.T("Debug")))
                 {
                     debug.DrawHeader();
                     debug.Draw();
@@ -416,17 +416,17 @@ public class PluginUi : Window, IDisposable
                 //First value is the current Version
                 foreach (var mainChange in changes[0].Main)
                 {
-                    ImGui.TextWrapped($"- {mainChange}");
+                    ImGui.TextWrapped($"- {LocChange(mainChange)}");
                 }
 
                 ImGui.Spacing();
 
                 if (changes[0].Minor.Count > 0)
                 {
-                    ImGui.TextWrapped("Minor Changes");
+                    ImGui.TextWrapped(Loc.T("Minor Changes"));
                     foreach (var minorChange in changes[0].Minor)
                     {
-                        ImGui.TextWrapped($"- {minorChange}");
+                        ImGui.TextWrapped($"- {LocChange(minorChange)}");
                     }
                 }
 
@@ -440,15 +440,15 @@ public class PluginUi : Window, IDisposable
                             continue;
 
                         foreach (var mainChange in changes[i].Main)
-                            ImGui.TextWrapped($"- {mainChange}");
+                            ImGui.TextWrapped($"- {LocChange(mainChange)}");
 
                         if (changes[i].Minor.Count > 0)
                         {
                             ImGui.Spacing();
-                            ImGui.TextWrapped("Minor Changes");
+                            ImGui.TextWrapped(Loc.T("Minor Changes"));
 
                             foreach (var minorChange in changes[i].Minor)
-                                ImGui.TextWrapped($"- {minorChange}");
+                                ImGui.TextWrapped($"- {LocChange(minorChange)}");
                         }
 
                         ImGui.TreePop();
@@ -460,11 +460,19 @@ public class PluginUi : Window, IDisposable
         ImGui.End();
     }
 
+    private static string LocChange(string change)
+    {
+        var lines = change.Split('\n');
+        for (var i = 0; i < lines.Length; i++)
+            lines[i] = Loc.T(i < lines.Length - 1 ? lines[i] + "\n" : lines[i]);
+        return string.Concat(lines);
+    }
+
     private static unsafe void TestButtons()
     {
         try
         {
-            if (ImGui.Button("Check"))
+            if (ImGui.Button(Loc.T("Check")))
             {
             }
         }

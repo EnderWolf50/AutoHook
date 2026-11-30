@@ -13,6 +13,7 @@
         </None>
 		<EmbeddedResource Include="Assets\Fishy.png" />
 		<EmbeddedResource Include="Assets\Fishy_g.png" />
+		<EmbeddedResource Include="Localization\zh-TW.json" />
     </ItemGroup>
 
     <PropertyGroup Condition="'$([System.Runtime.InteropServices.RuntimeInformation]::IsOSPlatform($([System.Runtime.InteropServices.OSPlatform]::Linux)))'">

@@ -71,12 +71,12 @@ public class TabCommunity : BaseTab
 
     private void DrawHeaderList(string tab, List<BasePresetConfig> list)
     {
-        if (ImGui.CollapsingHeader($"{tab}, Total: {list.Count}"))
+        if (ImGui.CollapsingHeader(Loc.F("{0}, Total: {1}", tab, list.Count)))
         {
             ImGui.Indent();
 
             // Import-all with confirmation (and folder creation for fishing presets)
-            if (ImGui.Button($"Import all###{tab}"))
+            if (ImGui.Button(Loc.F("Import all###{0}", tab)))
             {
                 if (!_importAllFolderNames.ContainsKey(tab))
                     _importAllFolderNames[tab] = tab;
@@ -88,7 +88,7 @@ public class TabCommunity : BaseTab
             {
                 var isFishing = list.Count > 0 && list[0] is CustomPresetConfig;
 
-                ImGui.TextWrapped($"Import {list.Count} preset(s) from '{tab}'?");
+                ImGui.TextWrapped(Loc.F("Import {0} preset(s) from '{1}'?", list.Count, tab));
 
                 if (isFishing)
                 {
@@ -140,11 +140,11 @@ public class TabCommunity : BaseTab
 
                             _fishingPreset.Folders.Add(newFolder);
                             Service.Save();
-                            Notify.Success($"Imported {imported} preset(s) into folder '{folderName}'{(skipped > 0 ? $", skipped {skipped} duplicate(s)" : string.Empty)}.");
+                            Notify.Success(Loc.F("Imported {0} preset(s) into folder '{1}'{2}.", imported, folderName, skipped > 0 ? Loc.F(", skipped {0} duplicate(s)", skipped) : string.Empty));
                         }
                         else
                         {
-                            Notify.Info("No new presets to import.");
+                            Notify.Info(Loc.T("No new presets to import."));
                         }
 
                         ImGui.CloseCurrentPopup();
@@ -170,9 +170,9 @@ public class TabCommunity : BaseTab
                         }
 
                         if (imported > 0)
-                            Notify.Success($"Imported {imported} preset(s){(skipped > 0 ? $", skipped {skipped} duplicate(s)" : string.Empty)}.");
+                            Notify.Success(Loc.F("Imported {0} preset(s){1}.", imported, skipped > 0 ? Loc.F(", skipped {0} duplicate(s)", skipped) : string.Empty));
                         else
-                            Notify.Info("No new presets to import.");
+                            Notify.Info(Loc.T("No new presets to import."));
 
                         ImGui.CloseCurrentPopup();
                     }
@@ -250,9 +250,9 @@ public class TabCommunity : BaseTab
         }
 
         if (imported > 0)
-            Notify.Success($"Imported {imported} preset(s){(skipped > 0 ? $", skipped {skipped} duplicate(s)" : string.Empty)}.");
+            Notify.Success(Loc.F("Imported {0} preset(s){1}.", imported, skipped > 0 ? Loc.F(", skipped {0} duplicate(s)", skipped) : string.Empty));
         else
-            Notify.Info("No new presets to import.");
+            Notify.Info(Loc.T("No new presets to import."));
     }
 
     public static void ImportPreset(BasePresetConfig preset)

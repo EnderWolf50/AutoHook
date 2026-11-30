@@ -112,10 +112,10 @@ internal class AutoGig : Window, IDisposable
         if (!checkForNullAddon && (_addon == null || _addon->Base.WindowNode == null))
         {
             if (_addon == null)
-                Svc.Chat.PrintError($"AutoHook has detected a null addon whilst spearfishing. Please let us know in the Discord this happened.");
+                Svc.Chat.PrintError(Loc.T("AutoHook has detected a null addon whilst spearfishing. Please let us know in the Discord this happened."));
 
             if (_addon->Base.WindowNode == null)
-                Svc.Chat.PrintError($"AutoHook has detected a null window whilst spearfishing. Please let us know in the Discord this happened.");
+                Svc.Chat.PrintError(Loc.T("AutoHook has detected a null window whilst spearfishing. Please let us know in the Discord this happened."));
 
             checkForNullAddon = true;
             return;

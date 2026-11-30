@@ -90,7 +90,7 @@ public partial class FishingManager : IDisposable
     {
         if (!PlayerRes.IsCastAvailable())
         {
-            Service.PrintChat(@"[AutoHook] You can't cast right now.");
+            Service.PrintChat(Loc.T("[AutoHook] You can't cast right now."));
             return;
         }
 
@@ -102,7 +102,7 @@ public partial class FishingManager : IDisposable
             if (result == BaitManager.ChangeBaitReturn.Success)
             {
                 Service.PrintChat(
-                    @$"[AutoHook] Starting with bait: {MultiString.GetItemName(extraCfg.ForcedBaitId)}");
+                    Loc.F("[AutoHook] Starting with bait: {0}", MultiString.GetItemName(extraCfg.ForcedBaitId)));
                 Service.Save();
             }
         }
@@ -141,8 +141,8 @@ public partial class FishingManager : IDisposable
             var hookCfgName = GetPresetName();
 
             string message = !selected.Enabled
-                ? @$"No hooking option found. Make sure to add/enable your bait/mooch settings"
-                : @$"Hooking with: {hookCfgName} {buffStatus}";
+                ? Loc.T("No hooking option found. Make sure to add/enable your bait/mooch settings")
+                : Loc.F("Hooking with: {0} {1}", hookCfgName, buffStatus);
 
             Service.Status = message;
             Service.PrintDebug(@$"[HookManager] {message}");
@@ -166,7 +166,7 @@ public partial class FishingManager : IDisposable
             ? @$"{customHook.BaitFish.Name} ({Presets.SelectedPreset?.PresetName})"
             : globalHook?.Enabled ?? false
                 ? @$"{(isMooching ? UIStrings.All_Mooches : UIStrings.All_Baits)} ({Presets.DefaultPreset.PresetName})"
-                : @"None";
+                : Loc.T("None");
 
         return presetName;
     }
@@ -335,7 +335,7 @@ public partial class FishingManager : IDisposable
             _lastStep.HasFlag(FishingSteps.Reeling))
             return;
 
-        Service.Status = @$"Timeout reached - using Rest";
+        Service.Status = Loc.T("Timeout reached - using Rest");
         PlayerRes.CastActionDelayed(IDs.Actions.Rest, ActionType.Action, UIStrings.Hook);
         _lastStep = FishingSteps.TimeOut;
     }
@@ -381,7 +381,7 @@ public partial class FishingManager : IDisposable
         Service.TaskManager.EnqueueDelay(delay);
         Service.TaskManager.Enqueue(() =>
             PlayerRes.CastActionDelayed((uint)hook, ActionType.Action, @$"{hook}"));
-        Service.Status = (@$"Using {hook} hook. (Bite: {bite})");
+        Service.Status = (Loc.F("Using {0} hook. (Bite: {1})", hook, bite));
     }
 
     private void OnCatch(uint fishId, uint amount)
@@ -451,7 +451,7 @@ public partial class FishingManager : IDisposable
                 return;
 
             _lastStep |= extra.AnglerStopFishingStep;
-            Service.PrintChat(@$"[Extra] Angler's Stack Reached: Stopping fishing");
+            Service.PrintChat(Loc.T("[Extra] Angler's Stack Reached: Stopping fishing"));
         }
     }
 
