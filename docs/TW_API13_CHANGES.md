@@ -2,17 +2,17 @@
 
 ## Lineage
 
-- Upstream: <https://github.com/PunishXIV/AutoHook> (remote `origin`, default branch `main`).
+- Upstream: <https://github.com/PunishXIV/AutoHook> (remote `upstream`, default branch `main`). The fork is remote `origin`.
 - Base: `081cab5559ea58aa9d0c68c334999a44ab0fa9c1` ("Merge pull request #84 from Deathbeyond87/IPC-getters", tag `v5.0.0.23`, 2025-12-03). At this commit `AutoHook/AutoHook.csproj` uses `Dalamud.NET.Sdk/13.1.0` (.NET 9 through the SDK), `Version` `5.0.0.11`, and ECommons `3.0.1.26`; `AutoHook/AutoHook.json` sets `MinimumDalamudVersion` `13.0.0.0`.
 - Evidence: the next upstream commit moving `Dalamud.NET.Sdk` is `b2766c9adef2f3ced9662bba7325d5a21cbaa585` ("api14", 2025-12-18), whose first parent is the base. It moves the SDK from `13.1.0` to `14.0.0` and advances `PunishLib`.
 - Submodule: `PunishLib` pinned at `72b5be8f8b49164283dc094623b3a830cad026c2`, unmodified.
 - Other remotes compared: none.
-- Local commits on `api13`: none.
+- Local commits on `api13`: `b55fc06` (the changes below) and the record commits.
 
 ## Changes
 
-- `AutoHook/IPC/AutoHookIPC.cs` (uncommitted): adds `[EzIPC]` to `SetPresetAutogig`, registering it as the IPC endpoint `AutoHook.SetPresetAutogig`. Why: Not recorded.
-- `AutoHook/IPC/AutoHookIPC.cs` (uncommitted): adds the `[EzIPC]` endpoint `AutoHook.DeleteSelectedAutogigPreset`, which removes the selected AutoGig preset and clears the selection, leaving normal fishing presets untouched. Why: Not recorded.
+- `AutoHook/IPC/AutoHookIPC.cs` (`b55fc06`): adds `[EzIPC]` to `SetPresetAutogig`, registering it as the IPC endpoint `AutoHook.SetPresetAutogig`. Why: Not recorded.
+- `AutoHook/IPC/AutoHookIPC.cs` (`b55fc06`): adds the `[EzIPC]` endpoint `AutoHook.DeleteSelectedAutogigPreset`, which removes the selected AutoGig preset and clears the selection, leaving normal fishing presets untouched. Why: Not recorded.
 
 ## Build and package
 
