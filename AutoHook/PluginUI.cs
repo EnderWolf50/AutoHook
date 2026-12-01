@@ -122,7 +122,7 @@ public class PluginUi : Window, IDisposable
             }
             else
             {
-                ImGui.TextColored(ImGuiColors.DalamudViolet, Service.Status);
+                ImGui.TextColored(ImGuiColors.DalamudViolet, Service.DisplayStatus);
             }
         }
 
@@ -318,7 +318,7 @@ public class PluginUi : Window, IDisposable
                 }
             }
             else
-                ImGui.TextColored(ImGuiColors.DalamudViolet, Service.Status);
+                ImGui.TextColored(ImGuiColors.DalamudViolet, Service.DisplayStatus);
         });
 
         ImGui.Separator();

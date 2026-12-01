@@ -381,7 +381,7 @@ public partial class FishingManager : IDisposable
         Service.TaskManager.EnqueueDelay(delay);
         Service.TaskManager.Enqueue(() =>
             PlayerRes.CastActionDelayed((uint)hook, ActionType.Action, @$"{hook}"));
-        Service.Status = (Loc.F("Using {0} hook. (Bite: {1})", hook, bite));
+        Service.SetHookStatus(hook.Value, bite);
     }
 
     private void OnCatch(uint fishId, uint amount)

@@ -21,7 +21,30 @@ internal static class TwText
         return Tw ? $"{text}###{Saved(name)}" : text;
     }
 
-    // A stored preset name as drawn: built-in and generated English names/prefixes show translated under zh-TW only.
+    public static string HookName(HookType value) => value switch
+    {
+        HookType.None => Loc.T("None"),
+        HookType.Normal => Loc.T("Normal"),
+        HookType.Precision => Loc.T("Precision"),
+        HookType.Powerful => Loc.T("Powerful"),
+        HookType.Double => Loc.T("Double"),
+        HookType.Triple => Loc.T("Triple"),
+        HookType.Stellar => Loc.T("Stellar"),
+        HookType.Unknown => Loc.T("Unknown"),
+        _ => value.ToString(),
+    };
+
+    public static string BiteName(BiteType value) => value switch
+    {
+        BiteType.Unknown => Loc.T("Unknown"),
+        BiteType.Weak => Loc.T("Weak"),
+        BiteType.Strong => Loc.T("Strong"),
+        BiteType.Legendary => Loc.T("Legendary"),
+        BiteType.None => Loc.T("None"),
+        _ => value.ToString(),
+    };
+
+    // Translate selected preset labels under zh-TW. Automatically generated names are command arguments.
     public static string PresetName(string? presetName)
     {
         if (presetName is null)
@@ -36,8 +59,6 @@ internal static class TwText
             return Loc.F("[Old Version] {0}", PresetName(presetName["[Old Version] ".Length..]));
         if (presetName.StartsWith("anon_", StringComparison.Ordinal))
             return Loc.F("anon_{0}", PresetName(presetName["anon_".Length..]));
-        if (presetName.StartsWith("Auto - ", StringComparison.Ordinal))
-            return Loc.F("Auto - {0}", PresetName(presetName["Auto - ".Length..]));
         if (presetName.StartsWith("Copy_", StringComparison.Ordinal))
             return Loc.F("Copy_{0}", PresetName(presetName["Copy_".Length..]));
         return presetName;

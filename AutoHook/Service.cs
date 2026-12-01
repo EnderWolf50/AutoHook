@@ -20,15 +20,32 @@ public class Service
     public static SeTugType TugType { get; set; } = null!;
     public static ClientLanguage Language { get; set; }
 
+    private const string HookStatusTemplate = "Using {0} hook. (Bite: {1})";
+
     public static string _status = @"";
+    private static (HookType Hook, BiteType Bite)? _hookStatus;
 
     public static BaitFishClass LastCatch { get; set; } = new(@"-", -1);
 
     public static string Status
     {
         get => _status;
-        set => _status = value;
+        set
+        {
+            _status = value;
+            _hookStatus = null;
+        }
     }
+
+    internal static void SetHookStatus(HookType hook, BiteType bite)
+    {
+        Status = string.Format(HookStatusTemplate, hook, bite);
+        _hookStatus = (hook, bite);
+    }
+
+    internal static string DisplayStatus => _hookStatus is { } status
+        ? Loc.F(HookStatusTemplate, TwText.HookName(status.Hook), TwText.BiteName(status.Bite))
+        : Status;
 
     public static readonly TaskManager TaskManager = new()
     {

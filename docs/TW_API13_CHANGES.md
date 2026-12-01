@@ -11,6 +11,8 @@
 
 ## Changes
 
+- Automatically named presets display their stored `Auto - ` names in the preset list and command confirmation. The preset creator keeps the `Auto - ` prefix in its name hint. The fishing status translates hook and bite names at draw time.
+
 - `AutoHook/IPC/AutoHookIPC.cs` (`b55fc06`): adds `[EzIPC]` to `SetPresetAutogig`, registering it as the IPC endpoint `AutoHook.SetPresetAutogig`. Why: Not recorded.
 - `AutoHook/IPC/AutoHookIPC.cs` (`b55fc06`): adds the `[EzIPC]` endpoint `AutoHook.DeleteSelectedAutogigPreset`, which removes the selected AutoGig preset and clears the selection, leaving normal fishing presets untouched. Why: Not recorded.
 - Traditional Chinese (Taiwan) interface: `AutoHook/Resources/Localization/UIStrings.zh-TW.resx` translates every `UIStrings` key except the unused `EditMe`; `AutoHook/Loc.cs` with the embedded catalog `AutoHook/Localization/zh-TW.json` covers the literals outside the resx (status line, chat messages, notifications, preset generator, community tab, debug tab, changelog window). The Language selector in Settings gains `tw`, which `AutoHook.cs` and `Ui/TabSettings.cs` map to `zh-TW`; the catalog follows Dalamud's language (`tw`), as `Loc.cs` does in every plugin. `CommandHelp` is now built when read, so command help follows the selected culture. The manifest `Punchline` and `Description` are hard-coded in Chinese. Game terms come from the Taiwan client data; the inventory is `docs/zh-TW-inventory.tsv`.
@@ -41,6 +43,8 @@ This build supersedes the earlier `latest.zip` SHA-256 `9c619ecd…`, which no l
 Deployed on 2026-11-27 to `<deployRoot>/AutoHook`, every file verified by SHA-256 against the Release output, with the package subfolder excluded. The package directory `AutoHook/bin/Release/AutoHook` was excluded so no nested duplicate appears; an earlier deploy copied 18 files and found no extra or nested files at the destination. `<deployRoot>` is the machine's plugin collection folder, recorded in the home repo's gitignored `.local/dalamud.json`.
 
 ## Runtime verification
+
+- Pending in-game check: Under `tw` and English, generate an `Auto - ` preset, copy its displayed name into `/ahpreset`, and confirm it selects that preset. With `tw`, catch fish with different hook and bite types and check that the status uses Taiwan action names and Chinese bite labels. With English, check that the original enum labels appear.
 
 Confirmed in game: none. A build and a verified manifest do not prove game behavior.
 
