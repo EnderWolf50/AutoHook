@@ -1259,6 +1259,7 @@ f85d5c2e60	AutoHook/Utils/DrawUtil.cs	250	internal-id	-
 db81217a6f	AutoHook/Utils/DrawUtil.cs	278	preserve	-				
 0940bdb4be	AutoHook/Utils/DrawUtil.cs	294	internal-id	-	PresetRenameName			
 1827b81a0c	AutoHook/Utils/DrawUtil.cs	302	internal-id	-	PresetRenameName			
+8170a454fe	AutoHook/Utils/DrawUtil.cs	305	preserve	-	Rename			default preset name typed into the rename box and saved as the preset name: stays English (upstream)
 4bc3487ddc	AutoHook/Utils/DrawUtil.cs	333	preserve	-	{0} {1}			
 da320624dd	AutoHook/Utils/DrawUtil.cs	371	internal-id	-	import_new_preset			
 b41726c9f6	AutoHook/Utils/DrawUtil.cs	377	preserve	-	import_new_preset			

@@ -302,7 +302,7 @@ public static class DrawUtil
         if (ImGui.BeginPopup(@$"PresetRenameName"))
         {
             ImGui.Text(UIStrings.EnterToConfirm);
-            var name = selectedPreset.PresetName ?? UIStrings.Rename;
+            var name = selectedPreset.PresetName ?? "Rename";
             if (ImGui.InputText(TwText.Label(nameof(UIStrings.PresetName)), ref name, 64,
                     ImGuiInputTextFlags.AutoSelectAll | ImGuiInputTextFlags.EnterReturnsTrue))
             {
