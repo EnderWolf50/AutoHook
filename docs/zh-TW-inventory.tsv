@@ -1313,8 +1313,6 @@ c382054129	AutoHook/Utils/TwText.cs	31	translate	P1	Triple	Triple Hook=三重提
 6c18525dd8	AutoHook/Utils/TwText.cs	41	translate	P1	Strong	!Strong=強：高負荷#Addon:4250:0;!Strong=高#Addon:16346:0	重竿	
 8098c7866c	AutoHook/Utils/TwText.cs	42	translate	P1	Legendary		魚王竿	
 ee86fa29bc	AutoHook/Utils/TwText.cs	43	translate	P1	None		無	
-f8611b575e	AutoHook/Utils/TwText.cs	56	parser	-	Old Preset			
-cca7f00f80	AutoHook/Utils/TwText.cs	57	translate	P1	Old Preset	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	舊預設組	
 4e6bdebaa5	AutoHook/Utils/WikiPresets.cs	10	preserve	-	https://github.com/PunishXIV/AutoHook/wiki			
 894896e646	AutoHook/Utils/WikiPresets.cs	11	preserve	-	https://raw.githubusercontent.com/wiki/PunishXIV/AutoHook			
 60498634d8	AutoHook/Utils/WikiPresets.cs	14	parser	-	```\\s*(AH\\s*[\\s\\S]*?)\\s*```			

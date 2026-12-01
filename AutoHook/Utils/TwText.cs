@@ -51,10 +51,6 @@ internal static class TwText
             return string.Empty;
         if (!Tw)
             return presetName;
-        if (presetName == Service.GlobalPresetName)
-            return UIStrings.GlobalPreset;
-        if (presetName == "Old Preset")
-            return Loc.T("Old Preset");
         return presetName;
     }
 }
