@@ -1363,7 +1363,7 @@
         <value>釣魚預設組</value>
     </data>
     <data name="NewAccountWarning" xml:space="preserve">
-        <value>新帳號可能需要等待一段時間才能編輯維基</value>
+        <value>新帳號可能需要等待一段時間才能編輯 Wiki</value>
     </data>
     <data name="Fishing" xml:space="preserve">
         <value>釣魚</value>
@@ -1372,10 +1372,10 @@
         <value>刺魚</value>
     </data>
     <data name="ClickOpenWiki" xml:space="preserve">
-        <value>按此開啟維基頁面</value>
+        <value>按此開啟 Wiki 頁面</value>
     </data>
     <data name="CommunityDescription" xml:space="preserve">
-        <value>此分頁用於社群預設組。你可以從維基取得預設組，或分享你自己的預設組。</value>
+        <value>此分頁用於社群預設組。你可以從 Wiki 取得預設組，或分享你自己的預設組。</value>
     </data>
     <data name="UseIcActive" xml:space="preserve">
         <value>在專一垂釣生效時使用</value>
@@ -1438,7 +1438,7 @@
         <value>自動施放技能的選項</value>
     </data>
     <data name="GetWikiPresets" xml:space="preserve">
-        <value>取得維基預設組</value>
+        <value>取得 Wiki 預設組</value>
     </data>
     <data name="ClickToToggle" xml:space="preserve">
         <value>按一下以切換開／關</value>

@@ -917,11 +917,11 @@ cb15f305be	AutoHook/Resources/Localization/UIStrings.resx	1356	translate	P1	Righ
 63f44abb7a	AutoHook/Resources/Localization/UIStrings.resx	1368	translate	P1	Preset Gen	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設組產生器	
 32ebc5aebc	AutoHook/Resources/Localization/UIStrings.resx	1371	translate	P1	Preset Generator	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設組產生器	
 634c17614e	AutoHook/Resources/Localization/UIStrings.resx	1374	translate	P1	Fishing Presets	!Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;!Presets=預設解析度#Addon:4028:0;!Presets=預設技能組#Addon:5514:0;Presets=預設#Lobby:200:3	釣魚預設組	
-723ad8e4a8	AutoHook/Resources/Localization/UIStrings.resx	1377	translate	P1	New accounts might need to wait a bit before being able to edit the wiki		新帳號可能需要等待一段時間才能編輯維基	
+723ad8e4a8	AutoHook/Resources/Localization/UIStrings.resx	1377	translate	P1	New accounts might need to wait a bit before being able to edit the wiki		新帳號可能需要等待一段時間才能編輯 Wiki	
 14755be4e1	AutoHook/Resources/Localization/UIStrings.resx	1380	translate	P1	Fishing	!Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0	釣魚	
 8905b73301	AutoHook/Resources/Localization/UIStrings.resx	1383	translate	P1	Spearfishing	spearfishing=刺魚#glossary	刺魚	glossary: spearfishing=刺魚
-03f8b9097f	AutoHook/Resources/Localization/UIStrings.resx	1386	translate	P1	Click here to open the wiki page		按此開啟維基頁面	
-3463c6ce5a	AutoHook/Resources/Localization/UIStrings.resx	1389	translate	P1	This tab is for community presets. You can get presets from the wiki or share your own.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Presets=預設#Lobby:200:3	此分頁用於社群預設組。你可以從維基取得預設組，或分享你自己的預設組。	
+03f8b9097f	AutoHook/Resources/Localization/UIStrings.resx	1386	translate	P1	Click here to open the wiki page		按此開啟 Wiki 頁面	
+3463c6ce5a	AutoHook/Resources/Localization/UIStrings.resx	1389	translate	P1	This tab is for community presets. You can get presets from the wiki or share your own.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Presets=預設#Lobby:200:3	此分頁用於社群預設組。你可以從 Wiki 取得預設組，或分享你自己的預設組。	
 4d62fa98fe	AutoHook/Resources/Localization/UIStrings.resx	1392	translate	P1	Use when Identical Cast is active	Identical Cast=專一垂釣#Action:4596:0	在專一垂釣生效時使用	
 0e1fb413e1	AutoHook/Resources/Localization/UIStrings.resx	1395	translate	P1	Use when Surface Slap is active	Surface Slap=拍擊水面#Action:4595:0	在拍擊水面生效時使用	
 e3a2bceebd	AutoHook/Resources/Localization/UIStrings.resx	1398	translate	P1	Can't fish here		無法在此釣魚	
@@ -942,7 +942,7 @@ b3208fe7e6	AutoHook/Resources/Localization/UIStrings.resx	1440	translate	P1	Auto
 65840fc343	AutoHook/Resources/Localization/UIStrings.resx	1443	translate	P1	Options for when you catch a fish		釣到魚時的選項	
 0fb1e97547	AutoHook/Resources/Localization/UIStrings.resx	1446	translate	P1	Just extra options		只是額外的選項	
 1cf014234e	AutoHook/Resources/Localization/UIStrings.resx	1449	translate	P1	Options for auto casting actions		自動施放技能的選項	
-5e6a03330c	AutoHook/Resources/Localization/UIStrings.resx	1452	translate	P1	Get Wiki Presets	!Presets=預設解析度#Addon:4028:0;!Presets=預設技能組#Addon:5514:0;Presets=預設#Lobby:200:3	取得維基預設組	
+5e6a03330c	AutoHook/Resources/Localization/UIStrings.resx	1452	translate	P1	Get Wiki Presets	!Presets=預設解析度#Addon:4028:0;!Presets=預設技能組#Addon:5514:0;Presets=預設#Lobby:200:3	取得 Wiki 預設組	
 f943bac23c	AutoHook/Resources/Localization/UIStrings.resx	1455	translate	P1	Click to toggle on/off		按一下以切換開／關	
 58c9758bca	AutoHook/Resources/Localization/UIStrings.resx	1458	translate	P1	You can also click the fish image to toggle the plugin on/off	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;plugin=插件#glossary	你也可以按魚的圖示來切換插件開／關	
 7bc854c710	AutoHook/Resources/Localization/UIStrings.resx	1461	translate	P1	Make a Copy		建立副本	
@@ -1148,8 +1148,8 @@ a9f3506281	AutoHook/Ui/TabDebug.cs	122	translate	P2	Swimbait Id	Swimbait=游動�
 cc652f3312	AutoHook/Ui/TabDebug.cs	129	translate	P2	copy mooches	Mooch=以小釣大#Action:297:0	複製以小釣大	
 c9722e83f2	AutoHook/Ui/TabDebug.cs	130	preserve	-	\n			
 f30f80e209	AutoHook/Ui/TabDebug.cs	130	preserve	-	[{0}] {1}			
-5099a24abf	AutoHook/Ui/TabDebug.cs	132	translate	P2	Get Wiki presets	Presets=預設#Lobby:200:3	取得維基預設組	
-9723410e4d	AutoHook/Ui/TabDebug.cs	136	translate	P2	Get Wiki info (cd: {0})		取得維基資訊（冷卻：{0}）	
+5099a24abf	AutoHook/Ui/TabDebug.cs	132	translate	P2	Get Wiki presets	Presets=預設#Lobby:200:3	取得 Wiki 預設組	
+9723410e4d	AutoHook/Ui/TabDebug.cs	136	translate	P2	Get Wiki info (cd: {0})		取得 Wiki 資訊（冷卻：{0}）	
 d3ce3328d3	AutoHook/Ui/TabDebug.cs	136	preserve	-	WikiUpdate			
 339a4aea72	AutoHook/Ui/TabDebug.cs	145	translate	P2	Preset: {0}, Qtd: {1}	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設組：{0}，數量：{1}	
 629d6f8442	AutoHook/Ui/TabDebug.cs	147	preserve	-	-> {0}			
