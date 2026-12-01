@@ -1309,9 +1309,9 @@ c382054129	AutoHook/Utils/TwText.cs	31	translate	P1	Triple	Triple Hook=三重提
 9cdf6e6be6	AutoHook/Utils/TwText.cs	32	translate	P1	Stellar	Stellar Hook=華麗提鉤#Action:41278:0	華麗提鉤	
 9dd596a79c	AutoHook/Utils/TwText.cs	33	translate	P1	Unknown		不明	
 5e0c45a23e	AutoHook/Utils/TwText.cs	39	translate	P1	Unknown		不明	
-0335f39077	AutoHook/Utils/TwText.cs	40	translate	P1	Weak	!Weak=弱：標準#Addon:4251:0;!Weak=低#Addon:16347:0	弱	
-6c18525dd8	AutoHook/Utils/TwText.cs	41	translate	P1	Strong	!Strong=強：高負荷#Addon:4250:0;!Strong=高#Addon:16346:0	強	
-8098c7866c	AutoHook/Utils/TwText.cs	42	translate	P1	Legendary		傳奇	
+0335f39077	AutoHook/Utils/TwText.cs	40	translate	P1	Weak	!Weak=弱：標準#Addon:4251:0;!Weak=低#Addon:16347:0	輕竿	
+6c18525dd8	AutoHook/Utils/TwText.cs	41	translate	P1	Strong	!Strong=強：高負荷#Addon:4250:0;!Strong=高#Addon:16346:0	重竿	
+8098c7866c	AutoHook/Utils/TwText.cs	42	translate	P1	Legendary		魚王竿	
 ee86fa29bc	AutoHook/Utils/TwText.cs	43	translate	P1	None		無	
 f8611b575e	AutoHook/Utils/TwText.cs	56	parser	-	Old Preset			
 cca7f00f80	AutoHook/Utils/TwText.cs	57	translate	P1	Old Preset	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	舊預設組	
