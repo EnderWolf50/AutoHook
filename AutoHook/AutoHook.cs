@@ -70,6 +70,7 @@ public class AutoHook : IDalamudPlugin
         Svc.PluginInterface.LanguageChanged += OnDalamudLanguageChanged;
         _pluginUi = new PluginUi();
         _autoGig = new AutoGig();
+        RegisterCommands();
 
         HookManager = new FishingManager();
         AutoHookIpc = new AutoHookIPC();
@@ -79,12 +80,13 @@ public class AutoHook : IDalamudPlugin
 #endif
     }
 
-    // The language AutoHook shows: the one picked in its Language setting, else Dalamud's.
-    internal static string EffectiveLanguage => Service.Configuration.LanguageChosen == true
-        ? Service.Configuration.CurrentLanguage
-        : Svc.PluginInterface.UiLanguage;
+    // The language AutoHook shows: the one picked in its Language setting; until one is picked, tw when Dalamud's
+    // language is tw, else the stored language as upstream.
+    internal static string EffectiveLanguage => Service.Configuration.LanguageChosen != true && Svc.PluginInterface.UiLanguage == "tw"
+        ? "tw"
+        : Service.Configuration.CurrentLanguage;
 
-    // Sets the resx culture and the catalog, then re-registers the commands so their help follows.
+    // Sets the resx culture and the catalog, then re-registers the commands (once the constructor has) so their help follows.
     internal static void ApplyLanguage()
     {
         var language = EffectiveLanguage;
@@ -100,7 +102,8 @@ public class AutoHook : IDalamudPlugin
 
         UIStrings.Culture = culture;
         Loc.SetLanguage(language);
-        Plugin?.RegisterCommands();
+        if (Plugin?._commandsRegistered == true)
+            Plugin.RegisterCommands();
     }
 
     private static void OnDalamudLanguageChanged(string language)
@@ -109,16 +112,21 @@ public class AutoHook : IDalamudPlugin
             ApplyLanguage();
     }
 
+    private bool _commandsRegistered;
+
     private void RegisterCommands()
     {
         foreach (var (command, help) in CommandHelp)
         {
-            Svc.Commands.RemoveHandler(command);
+            if (_commandsRegistered)
+                Svc.Commands.RemoveHandler(command);
             Svc.Commands.AddHandler(command, new CommandInfo(OnCommand)
             {
                 HelpMessage = help
             });
         }
+
+        _commandsRegistered = true;
     }
 
     private void OnCommand(string command, string args)

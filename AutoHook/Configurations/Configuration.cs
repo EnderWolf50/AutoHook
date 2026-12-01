@@ -14,7 +14,7 @@ public class Configuration : IPluginConfiguration
     public int Version { get; set; } = 5;
     public string CurrentLanguage { get; set; } = @"en";
 
-    // True once the player picks a language in AutoHook; until then AutoHook follows Dalamud's language.
+    // True once the player picks a language in AutoHook; until then a Dalamud language of tw overrides CurrentLanguage.
     // Null in a config saved before this setting existed: Load decides from CurrentLanguage.
     public bool? LanguageChosen { get; set; }
 
@@ -150,7 +150,7 @@ public class Configuration : IPluginConfiguration
         {
             if (Svc.PluginInterface.GetPluginConfig() is Configuration config)
             {
-                // A stored "en" is the old default, indistinguishable from a deliberate pick, so it follows Dalamud.
+                // A stored "en" is the old default, indistinguishable from a deliberate pick, so Dalamud's tw still applies.
                 config.LanguageChosen ??= config.CurrentLanguage != @"en";
                 config.Initiate();
                 config.UpdateVersion();

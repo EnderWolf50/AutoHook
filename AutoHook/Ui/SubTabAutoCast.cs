@@ -101,7 +101,7 @@ public class SubTabAutoCast
         DrawUtil.Checkbox(UIStrings.TurnCollectOffWithoutAnimCancel, ref acCfg.TurnCollectOffWithoutAnimCancel,
             UIStrings.TurnCollectOffWithoutAnimCancelHelp);
 
-        DrawUtil.DrawCheckboxTree(UIStrings.AutoCastOnlyAtSpecificTimes, ref acCfg.OnlyCastDuringSpecificTime, () =>
+        DrawUtil.DrawCheckboxTree(TwText.Label(nameof(UIStrings.AutoCastOnlyAtSpecificTimes)), ref acCfg.OnlyCastDuringSpecificTime, () =>
         {
             var startTime = acCfg.StartTime.ToString(@"HH:mm");
             var endTime = acCfg.EndTime.ToString(@"HH:mm");

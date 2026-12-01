@@ -193,12 +193,12 @@
         <value>新增預設組</value>
     </data>
     <data name="TabPresets_DrawHeader_TabDescription" xml:space="preserve">
-        <value>你可以在此依目前的釣餌或以小釣大自訂要使用的提鉤。
-若未指定釣餌／以小釣大，將改用全域預設組。</value>
+        <value>你可以在此依目前使用的釣餌或以小釣大用魚，自訂要使用的提鉤。
+若未指定釣餌或以小釣大用魚，將改用全域預設組。</value>
     </data>
     <data name="TabPresets_DrawHeader_NewTabDescription" xml:space="preserve">
-        <value>你可以在此依目前的釣餌或以小釣大自訂要使用的提鉤。
-若未指定釣餌／以小釣大，將改用全域預設組。</value>
+        <value>你可以在此依目前使用的釣餌或以小釣大用魚，自訂要使用的提鉤。
+若未指定釣餌或以小釣大用魚，將改用全域預設組。</value>
     </data>
     <data name="NewPreset" xml:space="preserve">
         <value>新預設組</value>
@@ -760,8 +760,8 @@
         <value>說明</value>
     </data>
     <data name="TabDefaultPreset_Description" xml:space="preserve">
-        <value>未偵測到自訂的釣餌／以小釣大／魚／自動施放時，會使用預設的預設組。你可以在此設定所有釣餌與以小釣大用魚的提鉤行為，除非已建立自訂預設組。
-指南請查看「指南」分頁。</value>
+        <value>未偵測到自訂的釣餌／以小釣大用魚／魚／自動施放設定時，會使用預設的預設組。你可以在此設定提鉤行為，供所有釣餌與以小釣大用魚使用，除非已建立自訂預設組。
+請查看「指南」分頁。</value>
     </data>
     <data name="TabGlobalPreset_Description" xml:space="preserve">
         <value>找不到自訂的提鉤／釣到的魚／自動施放設定時，會使用全域預設組。你可以在此設定所有釣餌與以小釣大用魚的共同行為，除非已建立自訂預設組</value>
@@ -1282,7 +1282,7 @@
         <value>僅在目前這種魚的游動餌存量少於指定數量時使用熟練妙招（0-3）</value>
     </data>
     <data name="Swap_Preset_After_Swimbait" xml:space="preserve">
-        <value>游動餌後切換預設組：</value>
+        <value>使用游動餌後切換預設組：</value>
     </data>
     <data name="WhenSwimbaitFills" xml:space="preserve">
         <value>游動餌已滿時</value>
@@ -1354,7 +1354,7 @@
         <value>社群預設組</value>
     </data>
     <data name="PresetGen" xml:space="preserve">
-        <value>預設組產生</value>
+        <value>預設組產生器</value>
     </data>
     <data name="PresetGenerator" xml:space="preserve">
         <value>預設組產生器</value>

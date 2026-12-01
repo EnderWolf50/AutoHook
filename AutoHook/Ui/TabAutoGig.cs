@@ -19,7 +19,7 @@ internal class TabAutoGig : BaseTab
     {
         DrawTabDescription(UIStrings.TabAutoGigDescription);
 
-        DrawUtil.DrawCheckboxTree(UIStrings.EnableAutoGig, ref _gigCfg.AutoGigEnabled, () =>
+        DrawUtil.DrawCheckboxTree(TwText.Label(nameof(UIStrings.EnableAutoGig)), ref _gigCfg.AutoGigEnabled, () =>
         {
             if (_gigCfg is { AutoGigEnabled: true, AutoGigHideOverlay: true })
             {

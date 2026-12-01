@@ -47,7 +47,7 @@ public class BaseGig(int itemId) : BaseOption
 
         DrawUtil.Checkbox(UIStrings.UseNaturesBounty, ref UseNaturesBounty);
 
-        DrawUtil.DrawTreeNodeEx(UIStrings.Fish_Hitbox_Offset, () =>
+        DrawUtil.DrawTreeNodeEx(TwText.Label(nameof(UIStrings.Fish_Hitbox_Offset)), () =>
         {
             if (DrawUtil.EditFloatField(UIStrings.OffsetLR, ref LeftOffset,
                     UIStrings.OffsetLRHelpText, true))

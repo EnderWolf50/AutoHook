@@ -108,8 +108,8 @@ public class AutoLures : BaseActionCast
         DrawUtil.Checkbox(UIStrings.CancelAttempt, ref CancelAttempt);
         DrawUtil.Checkbox(UIStrings.OnlyCastLarge, ref OnlyCastLarge);
 
-        DrawUtil.DrawTreeNodeEx(UIStrings.Surface_Slap_Options, DrawSurfaceSwap);
-        DrawUtil.DrawTreeNodeEx(UIStrings.Identical_Cast_Options, DrawIdenticalCast);
+        DrawUtil.DrawTreeNodeEx(TwText.Label(nameof(UIStrings.Surface_Slap_Options)), DrawSurfaceSwap);
+        DrawUtil.DrawTreeNodeEx(TwText.Label(nameof(UIStrings.Identical_Cast_Options)), DrawIdenticalCast);
     };
 
     public void TryCasting(bool lureSuccess)

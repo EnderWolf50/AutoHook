@@ -301,7 +301,7 @@ public static class DrawUtil
         {
             ImGui.Text(UIStrings.EnterToConfirm);
             var name = selectedPreset.PresetName ?? "Rename";
-            if (ImGui.InputText(UIStrings.PresetName, ref name, 64,
+            if (ImGui.InputText(TwText.Label(nameof(UIStrings.PresetName)), ref name, 64,
                     ImGuiInputTextFlags.AutoSelectAll | ImGuiInputTextFlags.EnterReturnsTrue))
             {
                 selectedPreset.RenamePreset(name);
@@ -328,7 +328,7 @@ public static class DrawUtil
             try
             {
                 Service.Save();
-                presetConfig.AddNewPreset(@$"{UIStrings.NewPreset} {DateTime.Now}");
+                presetConfig.AddNewPreset(@$"{TwText.Saved(nameof(UIStrings.NewPreset))} {DateTime.Now}");
                 Service.Save();
             }
             catch (Exception e)
@@ -383,7 +383,7 @@ public static class DrawUtil
                 else
                     ImGui.TextWrapped(UIStrings.ImportThisPreset);
 
-                if (ImGui.InputText(UIStrings.PresetName, ref name, 64, ImGuiInputTextFlags.AutoSelectAll))
+                if (ImGui.InputText(TwText.Label(nameof(UIStrings.PresetName)), ref name, 64, ImGuiInputTextFlags.AutoSelectAll))
                     _tempImport.RenamePreset(name);
 
                 if (ImGui.Button(UIStrings.Import))
@@ -433,7 +433,7 @@ public static class DrawUtil
                 else
                     ImGui.TextWrapped(UIStrings.ImportThisPreset);
 
-                if (ImGui.InputText(UIStrings.PresetName, ref name, 64, ImGuiInputTextFlags.AutoSelectAll))
+                if (ImGui.InputText(TwText.Label(nameof(UIStrings.PresetName)), ref name, 64, ImGuiInputTextFlags.AutoSelectAll))
                     _tempImport.RenamePreset(name);
 
                 if (ImGui.Button(UIStrings.Import))
@@ -476,10 +476,18 @@ public static class DrawUtil
 
     }
 
+    // A label of the form "text###id" (TwText.Label under zh-TW) gives its IDs the id part, so they do not follow
+    // the translation; any other label is upstream's and is used as it was.
+    public static string IdOf(string label)
+    {
+        var index = label.IndexOf("###", StringComparison.Ordinal);
+        return index < 0 ? label : label[(index + 3)..];
+    }
+
     public static void DrawCheckboxTree(string treeName, ref bool enable, Action action, string helpText = "")
     {
-        ImGui.PushID(treeName);
-        if (ImGui.Checkbox($"###checkbox{treeName}", ref enable))
+        ImGui.PushID(IdOf(treeName));
+        if (ImGui.Checkbox($"###checkbox{IdOf(treeName)}", ref enable))
         {
             if (enable) ImGui.SetNextItemOpen(true);
             Service.Save();
@@ -532,7 +540,7 @@ public static class DrawUtil
 
     public static void DrawTreeNodeEx(string treeName, Action action, string helpText = "")
     {
-        ImGui.PushID(treeName);
+        ImGui.PushID(IdOf(treeName));
 
         if (Service.Configuration.SwapToButtons)
         {
@@ -572,7 +580,8 @@ public static class DrawUtil
 
     public static void DrawButtonPopupType0(string popupName, Action action, string helpText = "")
     {
-        ImGui.PushID(popupName);
+        ImGui.PushID(IdOf(popupName));
+        var popupId = popupName.Contains("###", StringComparison.Ordinal) ? "###" + IdOf(popupName) : null;
 
         int indexOfId = popupName.IndexOf('#');
         if (indexOfId != -1)
@@ -580,17 +589,19 @@ public static class DrawUtil
             popupName = popupName[..indexOfId];
         }
 
+        popupId ??= popupName;
+
         TextV(popupName);
         ImGui.SameLine();
         if (ImGui.Button(UIStrings.Configure))
         {
-            ImGui.OpenPopup(popupName);
+            ImGui.OpenPopup(popupId);
         }
 
         if (ImGui.IsItemHovered() && helpText != string.Empty)
             ImGui.SetTooltip(helpText);
 
-        if (ImGui.BeginPopup(popupName, ImGuiWindowFlags.AlwaysAutoResize | ImGuiWindowFlags.Tooltip))
+        if (ImGui.BeginPopup(popupId, ImGuiWindowFlags.AlwaysAutoResize | ImGuiWindowFlags.Tooltip))
         {
             var windowPos = ImGui.GetWindowPos();
             var windowSize = ImGui.GetWindowSize();
@@ -606,7 +617,7 @@ public static class DrawUtil
 
     public static void DrawButtonPopupType1(string popupName, Action action, string helpText = "")
     {
-        ImGui.PushID(popupName);
+        ImGui.PushID(IdOf(popupName));
         if (ImGui.Button(popupName))
         {
             ImGui.OpenPopup(popupName);

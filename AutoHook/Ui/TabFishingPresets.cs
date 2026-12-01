@@ -48,7 +48,7 @@ public class TabFishingPresets : BaseTab
     {
         ImGui.PushID(@"PresetGen");
         ImGui.SetNextItemWidth(500);
-        if (ImGui.Begin(UIStrings.PresetGen, ref OpenPresetGen, ImGuiWindowFlags.AlwaysUseWindowPadding))
+        if (ImGui.Begin(TwText.Label(nameof(UIStrings.PresetGen)), ref OpenPresetGen, ImGuiWindowFlags.AlwaysUseWindowPadding))
             PresetCreator.DrawPresetGenerator();
 
         ImGui.End();
@@ -103,7 +103,7 @@ public class TabFishingPresets : BaseTab
 
                 DrawUtil.Info(UIStrings.GlobalPresetHelpText);
                 ImGui.SameLine(0, 4);
-                if (ImGui.Selectable(UIStrings.GlobalPreset,
+                if (ImGui.Selectable(TwText.Label(nameof(UIStrings.GlobalPreset)),
                         displayed?.PresetName == _basePreset.DefaultPreset.PresetName,
                         ImGuiSelectableFlags.AllowDoubleClick))
                 {

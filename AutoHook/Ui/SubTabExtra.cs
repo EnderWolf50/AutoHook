@@ -72,7 +72,7 @@ public class SubTabExtra
 
             DrawUtil.SpacingSeparator();
 
-            DrawUtil.DrawCheckboxTree(UIStrings.ForceBaitSwap, ref config.ForceBaitSwap,
+            DrawUtil.DrawCheckboxTree(TwText.Label(nameof(UIStrings.ForceBaitSwap)), ref config.ForceBaitSwap,
                 () =>
                 {
                     DrawUtil.TextV(UIStrings.SelectBaitStartFishing);
@@ -178,7 +178,7 @@ public class SubTabExtra
             Service.Save();
         }
 
-        DrawUtil.DrawCheckboxTree(UIStrings.StopQuitFishing, ref config.StopAfterAnglersArt,
+        DrawUtil.DrawCheckboxTree(TwText.Label(nameof(UIStrings.StopQuitFishing)), ref config.StopAfterAnglersArt,
             () =>
             {
                 if (ImGui.RadioButton(UIStrings.Stop_Casting, config.AnglerStopFishingStep == FishingSteps.None))
@@ -209,7 +209,7 @@ public class SubTabExtra
         ImGui.PushID(@$"{nameof(DrawPresetSwap)}");
 
         var text = presetName;
-        DrawUtil.DrawCheckboxTree(UIStrings.Swap_Preset, ref enable,
+        DrawUtil.DrawCheckboxTree(TwText.Label(nameof(UIStrings.Swap_Preset)), ref enable,
             () =>
             {
                 DrawUtil.DrawComboSelector(
@@ -229,7 +229,7 @@ public class SubTabExtra
         ImGui.PushID(@$"{nameof(DrawBaitSwap)}");
 
         var newBait = baitSwap;
-        DrawUtil.DrawCheckboxTree(UIStrings.Swap_Bait, ref enable,
+        DrawUtil.DrawCheckboxTree(TwText.Label(nameof(UIStrings.Swap_Bait)), ref enable,
             () =>
             {
                 DrawUtil.DrawComboSelector(

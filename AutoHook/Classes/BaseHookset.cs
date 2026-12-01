@@ -94,9 +94,9 @@ public class BaseHookset(uint requiredStatus)
         if (ImGui.TreeNodeEx(UIStrings.NormalPatienceHookset,
                 ImGuiTreeNodeFlags.FramePadding | ImGuiTreeNodeFlags.AllowItemOverlap))
         {
-            PatienceWeak.DrawOptions(UIStrings.HookWeakExclamation, true);
-            PatienceStrong.DrawOptions(UIStrings.HookStrongExclamation, true);
-            PatienceLegendary.DrawOptions(UIStrings.HookLegendaryExclamation, true);
+            PatienceWeak.DrawOptions(TwText.Label(nameof(UIStrings.HookWeakExclamation)), true);
+            PatienceStrong.DrawOptions(TwText.Label(nameof(UIStrings.HookStrongExclamation)), true);
+            PatienceLegendary.DrawOptions(TwText.Label(nameof(UIStrings.HookLegendaryExclamation)), true);
             ImGui.TreePop();
         }
     }
@@ -109,9 +109,9 @@ public class BaseHookset(uint requiredStatus)
             DrawUtil.Checkbox(UIStrings.UseDoubleHook, ref UseDoubleHook);
             DrawUtil.Checkbox(UIStrings.LetTheFishEscape, ref LetFishEscapeDoubleHook, UIStrings.LetFishEscapeHelpText);
             ImGui.Separator();
-            DoubleWeak.DrawOptions(UIStrings.HookWeakExclamation);
-            DoubleStrong.DrawOptions(UIStrings.HookStrongExclamation);
-            DoubleLegendary.DrawOptions(UIStrings.HookLegendaryExclamation);
+            DoubleWeak.DrawOptions(TwText.Label(nameof(UIStrings.HookWeakExclamation)));
+            DoubleStrong.DrawOptions(TwText.Label(nameof(UIStrings.HookStrongExclamation)));
+            DoubleLegendary.DrawOptions(TwText.Label(nameof(UIStrings.HookLegendaryExclamation)));
             ImGui.TreePop();
         }
     }
@@ -124,9 +124,9 @@ public class BaseHookset(uint requiredStatus)
             DrawUtil.Checkbox(UIStrings.UseTripleHook, ref UseTripleHook);
             DrawUtil.Checkbox(UIStrings.LetTheFishEscape, ref LetFishEscapeTripleHook, UIStrings.LetFishEscapeHelpText);
             ImGui.Separator();
-            TripleWeak.DrawOptions(UIStrings.HookWeakExclamation);
-            TripleStrong.DrawOptions(UIStrings.HookStrongExclamation);
-            TripleLegendary.DrawOptions(UIStrings.HookLegendaryExclamation);
+            TripleWeak.DrawOptions(TwText.Label(nameof(UIStrings.HookWeakExclamation)));
+            TripleStrong.DrawOptions(TwText.Label(nameof(UIStrings.HookStrongExclamation)));
+            TripleLegendary.DrawOptions(TwText.Label(nameof(UIStrings.HookLegendaryExclamation)));
             ImGui.TreePop();
         }
     }
@@ -197,7 +197,7 @@ public class BaseHookset(uint requiredStatus)
 
     private void DrawStopCondition()
     {
-        DrawUtil.DrawCheckboxTree(UIStrings.StopAfterHooking, ref StopAfterCaught,
+        DrawUtil.DrawCheckboxTree(TwText.Label(nameof(UIStrings.StopAfterHooking)), ref StopAfterCaught,
             () =>
             {
                 ImGui.SetNextItemWidth(100 * ImGuiHelpers.GlobalScale);

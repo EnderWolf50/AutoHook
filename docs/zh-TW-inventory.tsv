@@ -12,11 +12,13 @@ aff4618d15	AutoHook/AutoHook.cs	24	preserve	-	/ahbait
 5166bc5de4	AutoHook/AutoHook.cs	55	preserve	-	AutoHook			
 a9378520f2	AutoHook/AutoHook.cs	56	preserve	-	InitialDet			
 e072cc12fa	AutoHook/AutoHook.cs	56	preserve	-	https://ko-fi.com/initialdet			
-74f8767e4d	AutoHook/AutoHook.cs	94	parser	-	tw			
-fe5a5fcf27	AutoHook/AutoHook.cs	94	internal-id	-	zh-TW			
-1ecfdd0392	AutoHook/AutoHook.cs	181	preserve	-	{0} {1}			
-1ff194ebcd	AutoHook/AutoHook.cs	192	preserve	-	{0} - {1}			
-5aa546ba06	AutoHook/AutoHook.cs	198	preserve	-	{0} {1}			
+e11f99abbc	AutoHook/AutoHook.cs	85	parser	-	tw			
+ede0a05d83	AutoHook/AutoHook.cs	86	internal-id	-	tw			
+74f8767e4d	AutoHook/AutoHook.cs	96	parser	-	tw			
+fe5a5fcf27	AutoHook/AutoHook.cs	96	internal-id	-	zh-TW			
+1ecfdd0392	AutoHook/AutoHook.cs	189	preserve	-	{0} {1}			
+1ff194ebcd	AutoHook/AutoHook.cs	200	preserve	-	{0} - {1}			
+5aa546ba06	AutoHook/AutoHook.cs	206	preserve	-	{0} {1}			
 54745f6af7	AutoHook/AutoHook.json	4	hardcoded	P0	Makes fishing less (or more) boring		讓釣魚不那麼（或更加）無聊	
 8b2c7043b7	AutoHook/AutoHook.json	5	hardcoded	P0	It hooks the fish for you, can you believe it?	Hook=提鉤#Action:296:0	它會幫你提鉤，你能相信嗎？	
 e9c88a7421	AutoHook/Classes/AutoCasts/AutoBigGameFishing.cs	35	preserve	-				
@@ -445,8 +447,7 @@ a13eadb0bd	AutoHook/PluginUI.cs	193	preserve	-	AutoHook.Assets.Fishy{0}.png
 f1c31d1ab1	AutoHook/PluginUI.cs	195	internal-id	-				
 ea9111db71	AutoHook/PluginUI.cs	222	preserve	-	{0}			
 3c5d1497a0	AutoHook/PluginUI.cs	229	preserve	-	{0}			
-33b26812dc	AutoHook/PluginUI.cs	236	preserve	-	{0}			
-3370680fba	AutoHook/PluginUI.cs	241	preserve	-	{0}			
+33b26812dc	AutoHook/PluginUI.cs	241	preserve	-	{0}			
 13e3002186	AutoHook/PluginUI.cs	250	internal-id	-				
 71a32f5656	AutoHook/PluginUI.cs	253	preserve	-	AutoHook			
 9cbeb747a2	AutoHook/PluginUI.cs	278	internal-id	-				
@@ -456,25 +457,25 @@ e563a8f98d	AutoHook/PluginUI.cs	306	preserve	-	'{0}'
 877c00c54f	AutoHook/PluginUI.cs	308	translate	P1	- Preset	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	- 預設組	
 86070ce86c	AutoHook/PluginUI.cs	310	preserve	-	'{0}'			
 b3e0182e9c	AutoHook/PluginUI.cs	312	translate	P1	will be used.		將被使用。	
-4418e31dca	AutoHook/PluginUI.cs	331	internal-id	-	AutoHook			
-1516dc34ff	AutoHook/PluginUI.cs	337	preserve	-	{0}			
-814b2f41fc	AutoHook/PluginUI.cs	339	internal-id	-	{0}MainId			
-f333c61b9e	AutoHook/PluginUI.cs	349	preserve	-	AutoHook			
-794cbe97d6	AutoHook/PluginUI.cs	353	translate	P1	Debug		除錯	
-299e81514a	AutoHook/PluginUI.cs	382	preserve	-	Ko-fi			service name
-d695135766	AutoHook/PluginUI.cs	384	preserve	-	https://ko-fi.com/initialdet			
-c4d689ef82	AutoHook/PluginUI.cs	405	preserve	-	{0}			
-11ba94c27b	AutoHook/PluginUI.cs	412	preserve	-	{0}			
-92d666835c	AutoHook/PluginUI.cs	419	preserve	-	- {0}			
-c419801bb9	AutoHook/PluginUI.cs	426	translate	P1	Minor Changes		次要變更	
-adae2b9779	AutoHook/PluginUI.cs	429	preserve	-	- {0}			
-170ec9977d	AutoHook/PluginUI.cs	435	internal-id	-				
-3b63952537	AutoHook/PluginUI.cs	439	preserve	-	{0}			
-52eca333f7	AutoHook/PluginUI.cs	443	preserve	-	- {0}			
-f591e13503	AutoHook/PluginUI.cs	448	translate	P1	Minor Changes		次要變更	
-81b8da9bd8	AutoHook/PluginUI.cs	451	preserve	-	- {0}			
-2fe57a48c1	AutoHook/PluginUI.cs	467	internal-id	-	\n			line separator for changelog lookup
-9b533b80de	AutoHook/PluginUI.cs	475	translate	P2	Check		檢查	
+4418e31dca	AutoHook/PluginUI.cs	334	internal-id	-	AutoHook			
+1516dc34ff	AutoHook/PluginUI.cs	340	preserve	-	{0}			
+814b2f41fc	AutoHook/PluginUI.cs	342	internal-id	-	{0}MainId			
+f333c61b9e	AutoHook/PluginUI.cs	352	preserve	-	AutoHook			
+794cbe97d6	AutoHook/PluginUI.cs	356	translate	P1	Debug		除錯	
+299e81514a	AutoHook/PluginUI.cs	385	preserve	-	Ko-fi			service name
+d695135766	AutoHook/PluginUI.cs	387	preserve	-	https://ko-fi.com/initialdet			
+c4d689ef82	AutoHook/PluginUI.cs	408	preserve	-	{0}			
+11ba94c27b	AutoHook/PluginUI.cs	415	preserve	-	{0}			
+92d666835c	AutoHook/PluginUI.cs	422	preserve	-	- {0}			
+c419801bb9	AutoHook/PluginUI.cs	429	translate	P1	Minor Changes		次要變更	
+adae2b9779	AutoHook/PluginUI.cs	432	preserve	-	- {0}			
+170ec9977d	AutoHook/PluginUI.cs	438	internal-id	-				
+3b63952537	AutoHook/PluginUI.cs	442	preserve	-	{0}			
+52eca333f7	AutoHook/PluginUI.cs	446	preserve	-	- {0}			
+f591e13503	AutoHook/PluginUI.cs	451	translate	P1	Minor Changes		次要變更	
+81b8da9bd8	AutoHook/PluginUI.cs	454	preserve	-	- {0}			
+2fe57a48c1	AutoHook/PluginUI.cs	470	internal-id	-	\n			line separator for changelog lookup
+9b533b80de	AutoHook/PluginUI.cs	478	translate	P2	Check		檢查	
 00ff54ff7b	AutoHook/PresetCreator.cs	15	preserve	-				
 0ed1f42b01	AutoHook/PresetCreator.cs	29	translate	P1	!!! Experimental Feature !!! \nThis is not optimized at the moment and its just a starting point\nJoin the discord and leave a suggestion on how to improve	!Starting Point=返回開始地點#Addon:3784:0;!Leave a Suggestion=意見及建議#Addon:4526:0	!!! 實驗性功能 !!! \n目前尚未最佳化，只是一個起點\n歡迎加入 Discord 並提出改進建議	
 267edcddf2	AutoHook/PresetCreator.cs	32	translate	P1	Selected the target fish		選擇目標魚	
@@ -533,8 +534,8 @@ ed04d3478f	AutoHook/Resources/Localization/UIStrings.resx	187	translate	P1	Right
 e552917332	AutoHook/Resources/Localization/UIStrings.resx	190	translate	P1	Edit Preset name (press Enter to confirm)	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	編輯預設組名稱（按 Enter 確認）	
 4e0f464f7b	AutoHook/Resources/Localization/UIStrings.resx	193	translate	P1	Hook Presets	!Presets=預設解析度#Addon:4028:0;!Presets=預設技能組#Addon:5514:0;Hook=提鉤#Action:296:0;Presets=預設#Lobby:200:3	提鉤預設組	
 ee517c9150	AutoHook/Resources/Localization/UIStrings.resx	196	translate	P1	Add New Preset	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	新增預設組	
-48e0bce884	AutoHook/Resources/Localization/UIStrings.resx	199	translate	P1	Here you can customize which hook to use based on the current bait or mooch.\nIf a bait/mooch is not specified, the Global Preset will be used instead.	!Not Specified=不設限#Addon:14376:0;!Not Specified=無指定#Addon:102679:0;Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0;Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;bait=釣餌#glossary	你可以在此依目前的釣餌或以小釣大自訂要使用的提鉤。\n若未指定釣餌／以小釣大，將改用全域預設組。	glossary: bait=釣餌
-237463c6f1	AutoHook/Resources/Localization/UIStrings.resx	203	translate	P1	Here you can customize which hook to use based on the current bait or mooch.\nIf a bait/mooch is not specified, the Global Preset will be used instead.	!Not Specified=不設限#Addon:14376:0;!Not Specified=無指定#Addon:102679:0;Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0;Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;bait=釣餌#glossary	你可以在此依目前的釣餌或以小釣大自訂要使用的提鉤。\n若未指定釣餌／以小釣大，將改用全域預設組。	glossary: bait=釣餌
+48e0bce884	AutoHook/Resources/Localization/UIStrings.resx	199	translate	P1	Here you can customize which hook to use based on the current bait or mooch.\nIf a bait/mooch is not specified, the Global Preset will be used instead.	!Not Specified=不設限#Addon:14376:0;!Not Specified=無指定#Addon:102679:0;Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0;Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;bait=釣餌#glossary	你可以在此依目前使用的釣餌或以小釣大用魚，自訂要使用的提鉤。\n若未指定釣餌或以小釣大用魚，將改用全域預設組。	glossary: bait=釣餌
+237463c6f1	AutoHook/Resources/Localization/UIStrings.resx	203	translate	P1	Here you can customize which hook to use based on the current bait or mooch.\nIf a bait/mooch is not specified, the Global Preset will be used instead.	!Not Specified=不設限#Addon:14376:0;!Not Specified=無指定#Addon:102679:0;Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0;Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;bait=釣餌#glossary	你可以在此依目前使用的釣餌或以小釣大用魚，自訂要使用的提鉤。\n若未指定釣餌或以小釣大用魚，將改用全域預設組。	glossary: bait=釣餌
 89659e8a90	AutoHook/Resources/Localization/UIStrings.resx	207	translate	P1	New Preset	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	新預設組	
 c5116e9bf5	AutoHook/Resources/Localization/UIStrings.resx	210	translate	P1	Custom Presets	!Presets=預設解析度#Addon:4028:0;!Presets=預設技能組#Addon:5514:0;Presets=預設#Lobby:200:3	自訂預設組	
 0364b31966	AutoHook/Resources/Localization/UIStrings.resx	213	translate	P1	GP Config		GP 設定	
@@ -716,7 +717,7 @@ c58eb151f4	AutoHook/Resources/Localization/UIStrings.resx	716	translate	P1	Mooch
 9da765b8e8	AutoHook/Resources/Localization/UIStrings.resx	763	translate	P1	Quit Fishing	!Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;Quit=中斷#Action:299:0	中斷釣魚	
 ccc74a9d32	AutoHook/Resources/Localization/UIStrings.resx	766	translate	P1	Quit action will be used and completely stop fishing	Quit=中斷#Action:299:0	將使用中斷技能並完全停止釣魚	
 96e704da71	AutoHook/Resources/Localization/UIStrings.resx	769	translate	P1	Description		說明	
-de6c0770d4	AutoHook/Resources/Localization/UIStrings.resx	772	translate	P1	The default preset is used when no custom bait/mooch/fish/autocast is detected. Here you can set the hooking behavior that will be used for all baits and mooches unless a custom preset is created. \nCheck the Guide Tab for Guides.	!Guide=查看說明#Addon:14263:0;Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;Preset=預設#Addon:14686:0;bait=釣餌#glossary	未偵測到自訂的釣餌／以小釣大／魚／自動施放時，會使用預設的預設組。你可以在此設定所有釣餌與以小釣大用魚的提鉤行為，除非已建立自訂預設組。\n指南請查看「指南」分頁。	glossary: bait=釣餌
+de6c0770d4	AutoHook/Resources/Localization/UIStrings.resx	772	translate	P1	The default preset is used when no custom bait/mooch/fish/autocast is detected. Here you can set the hooking behavior that will be used for all baits and mooches unless a custom preset is created. \nCheck the Guide Tab for Guides.	!Guide=查看說明#Addon:14263:0;Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;Preset=預設#Addon:14686:0;bait=釣餌#glossary	未偵測到自訂的釣餌／以小釣大用魚／魚／自動施放設定時，會使用預設的預設組。你可以在此設定提鉤行為，供所有釣餌與以小釣大用魚使用，除非已建立自訂預設組。\n請查看「指南」分頁。	glossary: bait=釣餌
 d4aac73bbf	AutoHook/Resources/Localization/UIStrings.resx	776	translate	P1	The global preset is used when no custom hooking/fish caught/autocast is found. Here you can set the global behavior that will be used for all baits and mooches unless a custom preset is created	Fish Caught=釣到的魚#Addon:13613:0;Mooch=以小釣大#Action:297:0;Hook=提鉤#Action:296:0;Preset=預設#Addon:14686:0	找不到自訂的提鉤／釣到的魚／自動施放設定時，會使用全域預設組。你可以在此設定所有釣餌與以小釣大用魚的共同行為，除非已建立自訂預設組	glossary: bait=釣餌
 42474c25df	AutoHook/Resources/Localization/UIStrings.resx	779	translate	P1	This is an old import, some settings might be missing.		這是舊版的匯入資料，部分設定可能遺失。	
 e1ddb0787c	AutoHook/Resources/Localization/UIStrings.resx	782	translate	P1	Show Chat Logs	Chat=聊天#Addon:1212:0;!Logs=筆記#MainCommand:38:5;!Logs=手冊管理#MainCommandCategory:3:1	顯示聊天訊息	
@@ -889,7 +890,7 @@ eee6af1811	AutoHook/Resources/Localization/UIStrings.resx	1278	translate	P1	Only
 b3e922d9d2	AutoHook/Resources/Localization/UIStrings.resx	1287	translate	P1	Automatically use Spareful Hand when GP threshold is met	Spareful Hand=熟練妙招#Action:37045:0	達到 GP 門檻時自動使用熟練妙招	
 70e55a451b	AutoHook/Resources/Localization/UIStrings.resx	1290	translate	P1	Only use if swimbait count is less than:	Swimbait=游動餌#Addon:3852:0	僅在游動餌數量少於以下數值時使用：	
 2e44e05f0a	AutoHook/Resources/Localization/UIStrings.resx	1293	translate	P1	Only use Spareful Hand if the current fish has fewer than this many swimbaits stored (0-3)	Spareful Hand=熟練妙招#Action:37045:0;Swimbait=游動餌#Addon:3852:0	僅在目前這種魚的游動餌存量少於指定數量時使用熟練妙招（0-3）	
-66d7e5128d	AutoHook/Resources/Localization/UIStrings.resx	1296	translate	P1	Swap Preset After Swimbait:	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0;Swimbait=游動餌#Addon:3852:0	游動餌後切換預設組：	
+66d7e5128d	AutoHook/Resources/Localization/UIStrings.resx	1296	translate	P1	Swap Preset After Swimbait:	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0;Swimbait=游動餌#Addon:3852:0	使用游動餌後切換預設組：	
 003d85fd63	AutoHook/Resources/Localization/UIStrings.resx	1299	translate	P1	When Swimbait Fills	Swimbait=游動餌#Addon:3852:0	游動餌已滿時	
 9e7276ab93	AutoHook/Resources/Localization/UIStrings.resx	1302	translate	P1	When Swimbait is Out	Swimbait=游動餌#Addon:3852:0	游動餌用完時	
 3767b97354	AutoHook/Resources/Localization/UIStrings.resx	1305	translate	P1	Swimbait Settings	Swimbait=游動餌#Addon:3852:0	游動餌設定	
@@ -913,7 +914,7 @@ cb15f305be	AutoHook/Resources/Localization/UIStrings.resx	1356	translate	P1	Righ
 2cb89697dd	AutoHook/Resources/Localization/UIStrings.resx	1359	translate	P1	Preset Imported	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設組已匯入	
 89c2821365	AutoHook/Resources/Localization/UIStrings.resx	1362	translate	P1	Delete		刪除	
 005228d571	AutoHook/Resources/Localization/UIStrings.resx	1365	translate	P1	Community Presets	!Presets=預設解析度#Addon:4028:0;!Presets=預設技能組#Addon:5514:0;Presets=預設#Lobby:200:3	社群預設組	
-63f44abb7a	AutoHook/Resources/Localization/UIStrings.resx	1368	translate	P1	Preset Gen	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設組產生	
+63f44abb7a	AutoHook/Resources/Localization/UIStrings.resx	1368	translate	P1	Preset Gen	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設組產生器	
 32ebc5aebc	AutoHook/Resources/Localization/UIStrings.resx	1371	translate	P1	Preset Generator	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設組產生器	
 634c17614e	AutoHook/Resources/Localization/UIStrings.resx	1374	translate	P1	Fishing Presets	!Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;!Presets=預設解析度#Addon:4028:0;!Presets=預設技能組#Addon:5514:0;Presets=預設#Lobby:200:3	釣魚預設組	
 723ad8e4a8	AutoHook/Resources/Localization/UIStrings.resx	1377	translate	P1	New accounts might need to wait a bit before being able to edit the wiki		新帳號可能需要等待一段時間才能編輯 wiki	
@@ -1090,11 +1091,9 @@ b9dc34c6e2	AutoHook/Ui/SubTabFish.cs	126	preserve	-	[#{0}] {1}
 4eea8fca4a	AutoHook/Ui/SubTabFish.cs	183	internal-id	-				
 598fc2f5f0	AutoHook/Ui/SubTabFish.cs	196	internal-id	-	DrawSwapBait			
 717150992c	AutoHook/Ui/SubTabFish.cs	198	preserve	-				
-989187ffbe	AutoHook/Ui/SubTabFish.cs	202	preserve	-	{0} {1}			
 7b8867488e	AutoHook/Ui/SubTabFish.cs	207	preserve	-	[#{0}] {1}			
 954aca464e	AutoHook/Ui/SubTabFish.cs	231	internal-id	-	DrawSwapPreset			
 7471a1cb25	AutoHook/Ui/SubTabFish.cs	233	preserve	-				
-cc62152154	AutoHook/Ui/SubTabFish.cs	236	preserve	-	{0} {1}			
 3919e174cc	AutoHook/Ui/SubTabFish.cs	264	internal-id	-	DrawStopAfter			
 3b90db5f2e	AutoHook/Ui/TabAutoGig.cs	11	translate	P1	Spearfishing Presets	!Presets=預設解析度#Addon:4028:0;!Presets=預設技能組#Addon:5514:0;Presets=預設#Lobby:200:3;spearfishing=刺魚#glossary	刺魚預設組	glossary: spearfishing=刺魚
 4fff927054	AutoHook/Ui/TabAutoGig.cs	48	preserve	-	 └			
@@ -1267,13 +1266,16 @@ b41726c9f6	AutoHook/Utils/DrawUtil.cs	375	preserve	-	import_new_preset
 78ae3a41f4	AutoHook/Utils/DrawUtil.cs	420	internal-id	-	import_new_preset			
 4c6fbca665	AutoHook/Utils/DrawUtil.cs	426	preserve	-	import_new_preset			
 f7ccbbb827	AutoHook/Utils/DrawUtil.cs	431	parser	-	[Old Version]			
-6596612ec5	AutoHook/Utils/DrawUtil.cs	479	preserve	-				
-6b0a5f6e32	AutoHook/Utils/DrawUtil.cs	482	internal-id	-				
-e3135a0182	AutoHook/Utils/DrawUtil.cs	513	preserve	-	 └			
-3ae72d38fd	AutoHook/Utils/DrawUtil.cs	533	preserve	-				
-57a8c8c9cf	AutoHook/Utils/DrawUtil.cs	559	preserve	-	 └			
-9b38e311ce	AutoHook/Utils/DrawUtil.cs	573	preserve	-				
-25bf7da9be	AutoHook/Utils/DrawUtil.cs	607	preserve	-				
+46175cc2f6	AutoHook/Utils/DrawUtil.cs	483	parser	-	###			
+6596612ec5	AutoHook/Utils/DrawUtil.cs	487	preserve	-				
+6b0a5f6e32	AutoHook/Utils/DrawUtil.cs	490	internal-id	-				
+e3135a0182	AutoHook/Utils/DrawUtil.cs	521	preserve	-	 └			
+3ae72d38fd	AutoHook/Utils/DrawUtil.cs	541	preserve	-				
+57a8c8c9cf	AutoHook/Utils/DrawUtil.cs	567	preserve	-	 └			
+9b38e311ce	AutoHook/Utils/DrawUtil.cs	581	preserve	-				
+9270c3e370	AutoHook/Utils/DrawUtil.cs	584	parser	-	###			
+d428cac52e	AutoHook/Utils/DrawUtil.cs	584	internal-id	-	###			
+25bf7da9be	AutoHook/Utils/DrawUtil.cs	618	preserve	-				
 b0fed0a2ee	AutoHook/Utils/GameRes.cs	16	parser	-				
 c86e31e9b4	AutoHook/Utils/GameRes.cs	36	preserve	-	Data\\FishData\\fish_list.json			
 1076c9f102	AutoHook/Utils/GameRes.cs	46	preserve	-	Data\\FishData\\bitetimers.json			

@@ -78,7 +78,7 @@ public class TabSettings : BaseTab
 
         //DrawUtil.Checkbox(UIStrings.Show_Presets_As_Sidebar, ref Service.Configuration.ShowPresetsAsSidebar);
 
-        DrawUtil.DrawCheckboxTree(UIStrings.SwapTreeNodeButtons, ref Service.Configuration.SwapToButtons, () =>
+        DrawUtil.DrawCheckboxTree(TwText.Label(nameof(UIStrings.SwapTreeNodeButtons)), ref Service.Configuration.SwapToButtons, () =>
         {
             if (ImGui.RadioButton(UIStrings.Type_1, Service.Configuration.SwapType == 0))
             {

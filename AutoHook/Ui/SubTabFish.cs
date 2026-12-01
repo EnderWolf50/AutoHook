@@ -199,7 +199,7 @@ public class SubTabFish
         if (FishingManager.FishingHelper.SwappedBait(fishConfig.UniqueId))
             alreadySwapped = UIStrings.AlreadySwapped;
 
-        DrawUtil.DrawCheckboxTree($"{UIStrings.Swap_Bait} {alreadySwapped}", ref fishConfig.SwapBait,
+        DrawUtil.DrawCheckboxTree(TwText.Label(nameof(UIStrings.Swap_Bait), alreadySwapped), ref fishConfig.SwapBait,
             () =>
             {
                 DrawUtil.DrawComboSelector(
@@ -233,7 +233,7 @@ public class SubTabFish
         var alreadySwapped = "";
         if (FishingManager.FishingHelper.SwappedPreset(fishConfig.UniqueId))
             alreadySwapped = UIStrings.AlreadySwapped;
-        DrawUtil.DrawCheckboxTree($"{UIStrings.Swap_Preset} {alreadySwapped}", ref fishConfig.SwapPresets,
+        DrawUtil.DrawCheckboxTree(TwText.Label(nameof(UIStrings.Swap_Preset), alreadySwapped), ref fishConfig.SwapPresets,
             () =>
             {
                 DrawUtil.DrawComboSelector(
@@ -263,7 +263,7 @@ public class SubTabFish
     {
         using var _ = ImRaii.PushId("DrawStopAfter");
 
-        DrawUtil.DrawCheckboxTree(UIStrings.Stop_After_Caught, ref fishConfig.StopAfterCaught,
+        DrawUtil.DrawCheckboxTree(TwText.Label(nameof(UIStrings.Stop_After_Caught)), ref fishConfig.StopAfterCaught,
             () =>
             {
                 ImGui.SetNextItemWidth(90 * ImGuiHelpers.GlobalScale);

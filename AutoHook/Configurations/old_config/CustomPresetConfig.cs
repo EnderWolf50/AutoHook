@@ -3,7 +3,7 @@
 public class BaitPresetConfig
 {
     /* old config, dont use*/
-    private string presetName = UIStrings.New_Preset;
+    private string presetName = TwText.Saved(nameof(UIStrings.New_Preset));
 
     private List<BaitConfig> _listOfBaits = [];
 

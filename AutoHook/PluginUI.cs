@@ -219,21 +219,21 @@ public class PluginUi : Window, IDisposable
                     {
                         if (!tab.Enabled) continue;
 
-                        if (ImGui.Selectable($"{tab.TabName}###{tab.TabName}Main", _selectedTab == tab.Type))
+                        if (ImGui.Selectable($"{tab.TabName}###{TabId(tab)}Main", _selectedTab == tab.Type))
                         {
                             _selectedTab = tab.Type;
                         }
                     }
 
 #if (DEBUG)
-                    if (ImGui.Selectable($"{debug.TabName}###{debug.TabName}Main",
+                    if (ImGui.Selectable($"{debug.TabName}###{TabId(debug)}Main",
                             _selectedTab == debug.Type))
                     {
                         _selectedTab = OpenWindow.Debug;
                     }
 #endif
 
-                    if (ImGui.Selectable($"{UIStrings.AboutTab}"))
+                    if (ImGui.Selectable(TwText.Label(nameof(UIStrings.AboutTab))))
                     {
                         _selectedTab = OpenWindow.About;
                     }
@@ -324,6 +324,9 @@ public class PluginUi : Window, IDisposable
         ImGui.Separator();
     }
 
+    // Under zh-TW a tab's ID is its class name, so it does not follow the translation; otherwise upstream's tab name.
+    private static string TabId(BaseTab tab) => TwText.Tw ? tab.GetType().Name : tab.TabName;
+
     private void DrawTabs()
     {
         try
@@ -334,9 +337,9 @@ public class PluginUi : Window, IDisposable
                 {
                     if (!tab.Enabled) continue;
 
-                    if (ImGui.BeginTabItem($"{tab.TabName}###{tab.TabName}Main"))
+                    if (ImGui.BeginTabItem($"{tab.TabName}###{TabId(tab)}Main"))
                     {
-                        ImGui.PushID($"{tab.TabName}MainId");
+                        ImGui.PushID($"{TabId(tab)}MainId");
                         tab.DrawHeader();
                         tab.Draw();
                         ImGui.PopID();
@@ -344,7 +347,7 @@ public class PluginUi : Window, IDisposable
                     }
                 }
 
-                if (ImGui.BeginTabItem(UIStrings.AboutTab))
+                if (ImGui.BeginTabItem(TwText.Label(nameof(UIStrings.AboutTab))))
                 {
                     AboutTab.Draw("AutoHook");
                     ImGui.EndTabItem();

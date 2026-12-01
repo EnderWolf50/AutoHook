@@ -13,7 +13,7 @@ namespace AutoHook.Ui;
 
 public class TabCommunity : BaseTab
 {
-    public override string TabName { get; } = UIStrings.CommunityPresets;
+    public override string TabName => UIStrings.CommunityPresets;
     public override bool Enabled { get; } = true;
     public override OpenWindow Type { get; } = OpenWindow.Community;
 

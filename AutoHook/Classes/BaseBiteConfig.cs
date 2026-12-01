@@ -35,28 +35,28 @@ public class BaseBiteConfig(HookType type)
     public void DrawOptions(string biteName, bool enableSwap = false)
     {
         EnableHooksetSwap = enableSwap;
-        ImGui.PushID(@$"{biteName}");
+        ImGui.PushID(@$"{DrawUtil.IdOf(biteName)}");
 
         DrawUtil.DrawCheckboxTree(biteName, ref HooksetEnabled,
             () =>
             {
-                DrawUtil.DrawTreeNodeEx(UIStrings.Conditions, () =>
+                DrawUtil.DrawTreeNodeEx(TwText.Label(nameof(UIStrings.Conditions)), () =>
                 {
                     ImGui.Indent();
-                    DrawUtil.DrawTreeNodeEx(UIStrings.Surface_Slap_Options, DrawSurfaceSwap);
+                    DrawUtil.DrawTreeNodeEx(TwText.Label(nameof(UIStrings.Surface_Slap_Options)), DrawSurfaceSwap);
 
-                    DrawUtil.DrawTreeNodeEx(UIStrings.Identical_Cast_Options, DrawIdenticalCast);
+                    DrawUtil.DrawTreeNodeEx(TwText.Label(nameof(UIStrings.Identical_Cast_Options)), DrawIdenticalCast);
 
-                    DrawUtil.DrawTreeNodeEx(UIStrings.Prize_Catch_Options, DrawPrizeCatch);
+                    DrawUtil.DrawTreeNodeEx(TwText.Label(nameof(UIStrings.Prize_Catch_Options)), DrawPrizeCatch);
 
                     ImGui.Unindent();
 
                 }, UIStrings.Conditions_HelpText);
 
                 if (EnableHooksetSwap)
-                    DrawUtil.DrawTreeNodeEx(UIStrings.HookType, DrawBite, UIStrings.HookWillBeUsedIfPatienceIsNotUp);
+                    DrawUtil.DrawTreeNodeEx(TwText.Label(nameof(UIStrings.HookType)), DrawBite, UIStrings.HookWillBeUsedIfPatienceIsNotUp);
 
-                DrawUtil.DrawTreeNodeEx(UIStrings.HookingTimer, DrawTimers, UIStrings.HookingTimerHelpText);
+                DrawUtil.DrawTreeNodeEx(TwText.Label(nameof(UIStrings.HookingTimer)), DrawTimers, UIStrings.HookingTimerHelpText);
 
             });
 
