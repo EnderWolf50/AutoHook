@@ -205,7 +205,8 @@ public class TabCommunity : BaseTab
 
                 using (var a = ImRaii.PushColor(ImGuiCol.Text, color))
                 {
-                    ImGui.Selectable($"- {item.PresetName}");
+                    var displayName = TwText.PresetName(item.PresetName);
+                    ImGui.Selectable(displayName == item.PresetName ? $"- {item.PresetName}" : $"- {displayName}###- {item.PresetName}");
 
                     // Also open the import menu on left-click
                     var popupId = $"PresetOptions###{item.PresetName}";

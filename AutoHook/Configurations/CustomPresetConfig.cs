@@ -127,9 +127,10 @@ public class CustomPresetConfig : BasePresetConfig
 
     public override void DrawOptions()
     {
+        var displayName = TwText.PresetName(PresetName);
         ImGui.SetCursorPosX(ImGui.GetCursorPosX() + ImGui.GetContentRegionAvail().X / 2 -
-                            ImGui.CalcTextSize(PresetName).X / 2);
-        ImGui.TextColored(ImGuiColors.DalamudOrange, $" {PresetName}");
+                            ImGui.CalcTextSize(displayName).X / 2);
+        ImGui.TextColored(ImGuiColors.DalamudOrange, $" {displayName}");
 
         using var mainTab = ImRaii.TabBar(@"TabBarsPreset", ImGuiTabBarFlags.NoTooltip);
         if (!mainTab)

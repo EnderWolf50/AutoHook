@@ -297,8 +297,8 @@ public class PluginUi : Window, IDisposable
                         var baitName = MultiString.GetItemName(baitId);
 
                         var hasBait = preset != null && preset.HasBaitOrMooch(baitId);
-                        var presetName =
-                            hasBait ? _presets.SelectedPreset?.PresetName : _presets.DefaultPreset.PresetName;
+                        var presetName = TwText.PresetName(
+                            hasBait ? _presets.SelectedPreset?.PresetName : _presets.DefaultPreset.PresetName);
                         Service.Status = Loc.F("Equipped Bait: {0} - Preset '{1}' will be used.", baitName, presetName);
 
                         ImGui.TextColored(ImGuiColors.DalamudViolet, Loc.T("Equipped Bait:"));

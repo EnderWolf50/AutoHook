@@ -394,19 +394,19 @@
         <value>啟用</value>
     </data>
     <data name="TabNameAutoGig" xml:space="preserve">
-        <value>AutoGig</value>
+        <value>自動刺魚</value>
     </data>
     <data name="TabAutoGigDescription" xml:space="preserve">
         <value>這是實驗性功能，可能會刺不中魚。若經常刺不中，請嘗試將刺魚視窗的縮放比例調整為其他數值</value>
     </data>
     <data name="EnableAutoGig" xml:space="preserve">
-        <value>啟用 AutoGig</value>
+        <value>啟用自動刺魚</value>
     </data>
     <data name="HideOverlayDuringSpearfishing" xml:space="preserve">
         <value>刺魚時隱藏覆蓋層</value>
     </data>
     <data name="AutoGigHideOverlayHelpMarker" xml:space="preserve">
-        <value>僅在停用 AutoGig 選項時才會隱藏</value>
+        <value>僅在停用自動刺魚選項時才會隱藏</value>
     </data>
     <data name="DrawFishHitbox" xml:space="preserve">
         <value>繪製魚的判定範圍</value>
@@ -584,7 +584,7 @@
         <value>使用嘉惠</value>
     </data>
     <data name="Enable_AutoGig" xml:space="preserve">
-        <value>啟用 AutoGig</value>
+        <value>啟用自動刺魚</value>
     </data>
     <data name="Hitbox" xml:space="preserve">
         <value>判定範圍</value>
@@ -887,7 +887,7 @@
         <value>以聊天指令設定自訂預設組 -&gt; /ahpreset presetName</value>
     </data>
     <data name="Set_agpreset_command" xml:space="preserve">
-        <value>以聊天指令設定 Autogig 預設組 -&gt; /agpreset presetName</value>
+        <value>以聊天指令設定自動刺魚預設組 -&gt; /agpreset presetName</value>
     </data>
     <data name="Starts_AutoHook" xml:space="preserve">
         <value>以選擇的預設組開始拋竿</value>
@@ -1363,7 +1363,7 @@
         <value>釣魚預設組</value>
     </data>
     <data name="NewAccountWarning" xml:space="preserve">
-        <value>新帳號可能需要等待一段時間才能編輯 wiki</value>
+        <value>新帳號可能需要等待一段時間才能編輯維基</value>
     </data>
     <data name="Fishing" xml:space="preserve">
         <value>釣魚</value>
@@ -1372,10 +1372,10 @@
         <value>刺魚</value>
     </data>
     <data name="ClickOpenWiki" xml:space="preserve">
-        <value>按此開啟 wiki 頁面</value>
+        <value>按此開啟維基頁面</value>
     </data>
     <data name="CommunityDescription" xml:space="preserve">
-        <value>此分頁用於社群預設組。你可以從 wiki 取得預設組，或分享你自己的預設組。</value>
+        <value>此分頁用於社群預設組。你可以從維基取得預設組，或分享你自己的預設組。</value>
     </data>
     <data name="UseIcActive" xml:space="preserve">
         <value>在專一垂釣生效時使用</value>
@@ -1438,7 +1438,7 @@
         <value>自動施放技能的選項</value>
     </data>
     <data name="GetWikiPresets" xml:space="preserve">
-        <value>取得 Wiki 預設組</value>
+        <value>取得維基預設組</value>
     </data>
     <data name="ClickToToggle" xml:space="preserve">
         <value>按一下以切換開／關</value>

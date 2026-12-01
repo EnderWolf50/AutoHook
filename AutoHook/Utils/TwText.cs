@@ -21,7 +21,25 @@ internal static class TwText
         return Tw ? $"{text}###{Saved(name)}" : text;
     }
 
-    // A stored preset name as drawn: the built-in global preset's English name shows translated under zh-TW only.
-    public static string PresetName(string? presetName) =>
-        Tw && presetName == Service.GlobalPresetName ? UIStrings.GlobalPreset : presetName ?? string.Empty;
+    // A stored preset name as drawn: built-in and generated English names/prefixes show translated under zh-TW only.
+    public static string PresetName(string? presetName)
+    {
+        if (presetName is null)
+            return string.Empty;
+        if (!Tw)
+            return presetName;
+        if (presetName == Service.GlobalPresetName)
+            return UIStrings.GlobalPreset;
+        if (presetName == "Old Preset")
+            return Loc.T("Old Preset");
+        if (presetName.StartsWith("[Old Version] ", StringComparison.Ordinal))
+            return Loc.F("[Old Version] {0}", PresetName(presetName["[Old Version] ".Length..]));
+        if (presetName.StartsWith("anon_", StringComparison.Ordinal))
+            return Loc.F("anon_{0}", PresetName(presetName["anon_".Length..]));
+        if (presetName.StartsWith("Auto - ", StringComparison.Ordinal))
+            return Loc.F("Auto - {0}", PresetName(presetName["Auto - ".Length..]));
+        if (presetName.StartsWith("Copy_", StringComparison.Ordinal))
+            return Loc.F("Copy_{0}", PresetName(presetName["Copy_".Length..]));
+        return presetName;
+    }
 }

@@ -54,7 +54,7 @@ public class SubTabExtra
             if (Service.Configuration.HookPresets.SelectedPreset?.ExtraCfg.Enabled ?? false)
                 ImGui.TextColored(ImGuiColors.DalamudViolet,
                     string.Format(UIStrings.Custom_Extra_Being_Used,
-                        Service.Configuration.HookPresets.SelectedPreset.PresetName));
+                        TwText.PresetName(Service.Configuration.HookPresets.SelectedPreset.PresetName)));
             else if (!config.Enabled)
                 ImGui.TextColored(ImGuiColors.ParsedBlue, UIStrings.SubExtra_Disabled);
         }
@@ -214,8 +214,8 @@ public class SubTabExtra
             {
                 DrawUtil.DrawComboSelector(
                     Service.Configuration.HookPresets.CustomPresets,
-                    preset => preset.PresetName,
-                    text,
+                    preset => TwText.PresetName(preset.PresetName),
+                    TwText.PresetName(text),
                     preset => text = preset.PresetName);
             }
         );
@@ -271,8 +271,8 @@ public class SubTabExtra
             ImGui.Spacing();
             DrawUtil.DrawComboSelector(
                 Service.Configuration.HookPresets.CustomPresets,
-                preset => preset.PresetName,
-                config.PresetToSwapSwimbaitFills,
+                preset => TwText.PresetName(preset.PresetName),
+                TwText.PresetName(config.PresetToSwapSwimbaitFills),
                 preset => config.PresetToSwapSwimbaitFills = preset.PresetName);
         }
         ImGui.PopID();
@@ -298,8 +298,8 @@ public class SubTabExtra
             ImGui.Spacing();
             DrawUtil.DrawComboSelector(
                 Service.Configuration.HookPresets.CustomPresets,
-                preset => preset.PresetName,
-                config.PresetToSwapSwimbaitRunsOut,
+                preset => TwText.PresetName(preset.PresetName),
+                TwText.PresetName(config.PresetToSwapSwimbaitRunsOut),
                 preset => config.PresetToSwapSwimbaitRunsOut = preset.PresetName);
         }
         ImGui.PopID();

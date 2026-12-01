@@ -75,7 +75,7 @@ d05ad602a3	AutoHook/Classes/BasePresetConfig.cs	7	preserve	-
 843642c812	AutoHook/Classes/BasePresetConfig.cs	9	preserve	-				
 6f36d27a54	AutoHook/Configurations/AutoCastsConfig.cs	67	log	-	[AutoCast] Returning {0}			
 6be5c09a43	AutoHook/Configurations/AutoCastsConfig.cs	105	log	-	Trying to cancel chum animation			
-4104a473e5	AutoHook/Configurations/AutoGigConfig.cs	9	preserve	-	Old Preset	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0		default preset name saved to config
+4104a473e5	AutoHook/Configurations/AutoGigConfig.cs	9	translate	P1	Old Preset	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	舊預設組	wrapped at use: AutoHook/Utils/TwText.cs:34 (stored default name translated at draw sites)
 4304cd2388	AutoHook/Configurations/AutoGigConfig.cs	22	log	-	[AutoGig] GetGigCurrentNode - node: {0}, Total Gigs: {1}			
 8e82e31160	AutoHook/Configurations/AutoGigConfig.cs	28	log	-	[AutoGig] GetGigCurrentNode - Fish: {0}, Enabled: {1}, HasFish: {2}, HasNode: {3}	Fish=觀賞魚#Addon:6801:0		
 ccf16dec6a	AutoHook/Configurations/AutoGigConfig.cs	28	log	-	null			
@@ -99,10 +99,10 @@ d12d8a2061	AutoHook/Configurations/Configuration.cs	285	preserve	-	AH3_
 2764d1245f	AutoHook/Configurations/Configuration.cs	288	preserve	-	AHFOLDER_			
 1ba7644ef2	AutoHook/Configurations/Configuration.cs	341	log	-	Failed to DecompressBase64: {0}			
 1e5d24304f	AutoHook/Configurations/Configuration.cs	342	preserve	-				
-e78feb0a40	AutoHook/Configurations/Configuration.cs	372	preserve	-	[Old Version] {0}			migrated preset name saved to config
+e78feb0a40	AutoHook/Configurations/Configuration.cs	372	translate	P1	[Old Version] {0}		[舊版] {0}	wrapped at use: AutoHook/Utils/TwText.cs:36 (stored migrated name translated at draw sites)
 00559d45b8	AutoHook/Configurations/Configuration.cs	387	log	-	Converting v3 to v4: {0}			
-71a0b717de	AutoHook/Configurations/CustomPresetConfig.cs	132	preserve	-	 {0}			
-aed7793866	AutoHook/Configurations/CustomPresetConfig.cs	134	internal-id	-	TabBarsPreset			
+71a0b717de	AutoHook/Configurations/CustomPresetConfig.cs	133	preserve	-	 {0}			
+aed7793866	AutoHook/Configurations/CustomPresetConfig.cs	135	internal-id	-	TabBarsPreset			
 b6b54b070a	AutoHook/Configurations/ExtraConfig.cs	14	preserve	-	-			
 32cdcf4598	AutoHook/Configurations/ExtraConfig.cs	17	preserve	-	-			
 1df09d50a9	AutoHook/Configurations/ExtraConfig.cs	26	preserve	-	-			
@@ -186,7 +186,7 @@ b968aa1aea	AutoHook/Fishing/FishingManager.cs	454	translate	P0	[Extra] Angler's 
 95d120b888	AutoHook/Fishing/FishingManager.cs	465	preserve	-				
 b093d2b4bd	AutoHook/Fishing/FishingManager.cs	500	log	-	[HookManager] Error: {0}			
 9d65935fd5	AutoHook/IPC/AutoHookIPC.cs	11	preserve	-	AutoHook			
-4e8f11c204	AutoHook/IPC/AutoHookIPC.cs	70	preserve	-	anon_{0}			imported preset name saved to config
+4e8f11c204	AutoHook/IPC/AutoHookIPC.cs	70	translate	P1	anon_{0}		匿名_{0}	wrapped at use: AutoHook/Utils/TwText.cs:38 (stored IPC name translated at draw sites)
 d7ff7a05fb	AutoHook/IPC/AutoHookIPC.cs	84	preserve	-	{0}			
 df296aa552	AutoHook/IPC/AutoHookIPC.cs	118	parser	-	anon_			
 1c00051863	AutoHook/PluginChangelog.cs	9	preserve	-	5.0.0.5			
@@ -220,7 +220,7 @@ cd4e519f90	AutoHook/PluginChangelog.cs	86	translate	P1	Translation Update		翻�
 3027cc9d74	AutoHook/PluginChangelog.cs	89	preserve	-	4.3.1.10			
 4dd00e0117	AutoHook/PluginChangelog.cs	93	translate	P1	You can now Drag and Drop to organize the presets order. Folders will be added another time	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Presets=預設#Lobby:200:3	現在可以拖放來整理預設組的順序。資料夾之後再加入	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: folder=資料夾
 3c92ddc21a	AutoHook/PluginChangelog.cs	96	preserve	-	4.3.1.9			
-24d8edbc91	AutoHook/PluginChangelog.cs	100	translate	P1	Fixed AutoGig	!Fixed=固定#Addon:7982:0	修正 AutoGig	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
+24d8edbc91	AutoHook/PluginChangelog.cs	100	translate	P1	Fixed AutoGig	!Fixed=固定#Addon:7982:0	修正自動刺魚	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 5132da61d7	AutoHook/PluginChangelog.cs	103	preserve	-	4.3.1.x			
 1de3843574	AutoHook/PluginChangelog.cs	107	translate	P1	7.1 Update		7.1 更新	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 697db32028	AutoHook/PluginChangelog.cs	111	translate	P1	Fixed Ver/Amb Lures	!Fixed=固定#Addon:7982:0	修正萬能擬餌與雄心之餌	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: lure=誘餌
@@ -264,11 +264,11 @@ d64169cd3b	AutoHook/PluginChangelog.cs	188	preserve	-	4.2.6.0
 ffa74ed3da	AutoHook/PluginChangelog.cs	193	translate	P1	Added Big-game Fishing	Big-game Fishing=大魚的知識#Action:37046:0;!Big-game Fishing=大魚知識#Status:3907:0	新增大魚的知識	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 42b3c382a0	AutoHook/PluginChangelog.cs	197	translate	P1	I still don't know how to use Spareful Hand so i'll add it another time lol	Spareful Hand=熟練妙招#Action:37045:0	我還是不知道熟練妙招怎麼用，所以之後再加 lol	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 6781b6fa7f	AutoHook/PluginChangelog.cs	200	preserve	-	4.2.5.0			
-3da403ab9a	AutoHook/PluginChangelog.cs	204	translate	P1	AutoGig Updates	Updates=更新#Addon:2582:0;!Updates=更新情報#Addon:6125:0	AutoGig 更新	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
+3da403ab9a	AutoHook/PluginChangelog.cs	204	translate	P1	AutoGig Updates	Updates=更新#Addon:2582:0;!Updates=更新情報#Addon:6125:0	自動刺魚更新	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 4f4de2d13c	AutoHook/PluginChangelog.cs	205	translate	P1	Added an option to use Nature's Bounty before the fish appears while spearfishing	Nature's Bounty=嘉惠#Action:7909:0;spearfishing=刺魚#glossary	新增刺魚時在魚出現前使用嘉惠的選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: spearfishing=刺魚
 b1f96a2cb4	AutoHook/PluginChangelog.cs	206	translate	P1	Added an option to individually adjust the fish hitbox offset		新增可個別調整魚的判定範圍偏移的選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 3f0dbd824a	AutoHook/PluginChangelog.cs	209	preserve	-	4.2.4.0			
-1ace5ada47	AutoHook/PluginChangelog.cs	213	translate	P1	7.0 Autogig support		7.0 AutoGig 支援	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
+1ace5ada47	AutoHook/PluginChangelog.cs	213	translate	P1	7.0 Autogig support		7.0 自動刺魚支援	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 936fffeaa1	AutoHook/PluginChangelog.cs	216	preserve	-	4.2.3.3			
 d58771c63e	AutoHook/PluginChangelog.cs	220	translate	P1	New action Rest will be on unwanted bites, increasing recast speed	Rest=歇竿#Action:37047:0	不想要的咬鉤將使用新技能歇竿，以加快重新拋竿	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: bite=咬鉤
 b9eb70c51a	AutoHook/PluginChangelog.cs	224	translate	P1	Fixed Time Limit not working	!Fixed=固定#Addon:7982:0;!Time Limit=招募期限#Addon:2214:0;!Time Limit=挑戰期限#Addon:8153:0;!Time Limit=完成期限#Addon:15886:0;Time Limit=時間限制#Addon:16970:0	修正時間限制無效的問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
@@ -283,7 +283,7 @@ d299c588b9	AutoHook/PluginChangelog.cs	228	preserve	-	4.2.3.0
 6b30d95395	AutoHook/PluginChangelog.cs	250	preserve	-	4.2.1.9			
 8ed0cb0ee6	AutoHook/PluginChangelog.cs	254	translate	P1	Added an option to only use Makeshift Bait when mooch is not available	Makeshift Bait=熟練漁技#Action:26805:0;!Makeshift Bait=不受以小釣大發動條件限制#Status:2779:0;!Not Available=現在無法領取任務。#Addon:3681:0;Mooch=以小釣大#Action:297:0	新增僅在無法以小釣大時使用熟練漁技的選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 70d3d0b406	AutoHook/PluginChangelog.cs	257	preserve	-	4.2.1.8			
-58934fe404	AutoHook/PluginChangelog.cs	261	translate	P1	Fixed AutoGig tab not working correctly	!Fixed=固定#Addon:7982:0	修正 AutoGig 分頁無法正常運作的問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
+58934fe404	AutoHook/PluginChangelog.cs	261	translate	P1	Fixed AutoGig tab not working correctly	!Fixed=固定#Addon:7982:0	修正自動刺魚分頁無法正常運作的問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 01a4f685f7	AutoHook/PluginChangelog.cs	262	translate	P1	Fixed an issue with the fish counter not being reset correctly after a swap	!Fixed=固定#Addon:7982:0	修正切換後魚的計數器未正確重設的問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 b5274dbb87	AutoHook/PluginChangelog.cs	265	preserve	-	4.2.1.6			
 1045ddbc75	AutoHook/PluginChangelog.cs	269	translate	P1	Fixed UI being resized every update (sorry)	!Fixed=固定#Addon:7982:0	修正每次更新都會調整 UI 大小的問題（抱歉）	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
@@ -299,7 +299,7 @@ ce9696c6c1	AutoHook/PluginChangelog.cs	294	preserve	-	4.2.1.2
 840dc2da08	AutoHook/PluginChangelog.cs	299	translate	P1	[AutoCast] Added new Option to only use Fish Eyes when Makeshift Bait or Patience is active	Fish Eyes=魚眼#Action:4105:0;Makeshift Bait=熟練漁技#Action:26805:0;!Makeshift Bait=不受以小釣大發動條件限制#Status:2779:0;Patience=耐心#Action:4102:0	[自動施放] 新增僅在熟練漁技或耐心生效時使用魚眼的選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 04d5d90bfa	AutoHook/PluginChangelog.cs	300	translate	P1	[Extra Tab] Added New Angler's Art option	Angler's Art=漁師之計#Status:2778:0	[額外分頁] 新增漁師之計選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 87d54e567c	AutoHook/PluginChangelog.cs	301	translate	P1	[Extra] Added an option to force a bait swap when starting fishing (using the new Start Fishing button or /ahstart command)	!Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;bait=釣餌#glossary	[額外] 新增開始釣魚時強制切換釣餌的選項（使用新的開始釣魚按鈕或 /ahstart 指令）	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: bait=釣餌
-587d281f14	AutoHook/PluginChangelog.cs	302	translate	P1	[AutoGig] Added an option to gig everything		[AutoGig] 新增刺取所有魚的選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
+587d281f14	AutoHook/PluginChangelog.cs	302	translate	P1	[AutoGig] Added an option to gig everything		[自動刺魚] 新增刺取所有魚的選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 7273d5973b	AutoHook/PluginChangelog.cs	306	translate	P1	[4.2.1.2] Localization Update		[4.2.1.2] 在地化更新	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 4f69772c0c	AutoHook/PluginChangelog.cs	307	translate	P1	[4.2.1.1] Fixed an issue with intuition/spectral wave tracking	!Fixed=固定#Addon:7982:0;Spectral Current=幻海流#Weather:145:1	[4.2.1.1] 修正漁師之識／幻海流追蹤的問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 b3df98fe48	AutoHook/PluginChangelog.cs	308	translate	P1	Fixed wrong hook being used if intuition falls off while still fishing	!Fixed=固定#Addon:7982:0;Hook=提鉤#Action:296:0	修正釣魚途中漁師之識消失時使用錯誤提鉤的問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
@@ -308,7 +308,7 @@ c58538bd4c	AutoHook/PluginChangelog.cs	309	translate	P1	Small Improvements to th
 8cdc1113ae	AutoHook/PluginChangelog.cs	311	translate	P1	Some UI changes	!Some=簡單顯示#Addon:4151:0	一些 UI 變更	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 d9fc11b421	AutoHook/PluginChangelog.cs	314	preserve	-	4.2.0.7			
 7176782821	AutoHook/PluginChangelog.cs	318	translate	P1	New Preset Generator (Custom Preset Tab)	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	新的預設組產生器（自訂預設組分頁）	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
-dedb65261b	AutoHook/PluginChangelog.cs	319	translate	P1	AutoGig Rework		AutoGig 重製	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
+dedb65261b	AutoHook/PluginChangelog.cs	319	translate	P1	AutoGig Rework		自動刺魚重製	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 f846021643	AutoHook/PluginChangelog.cs	323	translate	P1	4.2.0.7 - Wrong text in the auto cast tab fixed		4.2.0.7 - 修正自動施放分頁中的錯誤文字	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 00e1835936	AutoHook/PluginChangelog.cs	324	translate	P1	4.2.0.6 - Fixed Fish Eyes recasting even when already up	!Fixed=固定#Addon:7982:0;Fish Eyes=魚眼#Action:4105:0	4.2.0.6 - 修正魚眼已生效時仍重複施放的問題	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 dd71095444	AutoHook/PluginChangelog.cs	325	translate	P1	4.2.0.5 - You can now choose to let Cast Line cancel mooch or not (always cancelled before)	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0;Mooch=以小釣大#Action:297:0;Cast=拋竿#Action:289:0	4.2.0.5 - 現在可以選擇是否讓拋竿取消以小釣大（之前一律取消）	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
@@ -411,7 +411,7 @@ b84ebf0a6f	AutoHook/PluginChangelog.cs	558	preserve	-	2.4.3.0
 553bf987f4	AutoHook/PluginChangelog.cs	562	translate	P1	Added Watered Cordials for AutoCasts	Cordial=強心劑#Item:6141:9	為自動施放新增輕型強心劑	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 c84529951a	AutoHook/PluginChangelog.cs	566	translate	P1	Fixed duplicated GP Configs	!Fixed=固定#Addon:7982:0	修正重複的 GP 設定	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 8ed3a14b8d	AutoHook/PluginChangelog.cs	569	preserve	-	2.4.2.0			
-d15ac3bdec	AutoHook/PluginChangelog.cs	573	translate	P1	Added customizable hitbox for autogig		為 autogig 新增可自訂的判定範圍	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
+d15ac3bdec	AutoHook/PluginChangelog.cs	573	translate	P1	Added customizable hitbox for autogig		為自動刺魚新增可自訂的判定範圍	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 2c20ea7af0	AutoHook/PluginChangelog.cs	574	translate	P1	Added an option to see the fish hitbox when spearfishing	spearfishing=刺魚#glossary	新增刺魚時查看魚判定範圍的選項	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451) glossary: spearfishing=刺魚
 d43f710f74	AutoHook/PluginChangelog.cs	575	translate	P1	(experimental) Nature's Bounty will be used when the target fish appears on screen	Nature's Bounty=嘉惠#Action:7909:0	（實驗性）目標魚出現在畫面上時將使用嘉惠	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
 632f60b91d	AutoHook/PluginChangelog.cs	576	translate	P1	Added changelog button		新增更新日誌按鈕	wrapped at use: AutoHook/PluginUI.cs:467 (LocChange: each line of Versions Main/Minor is passed to Loc.T; called at AutoHook/PluginUI.cs:419, 429, 443, 451)
@@ -481,7 +481,7 @@ f591e13503	AutoHook/PluginUI.cs	451	translate	P1	Minor Changes		次要變更
 267edcddf2	AutoHook/PresetCreator.cs	32	translate	P1	Selected the target fish		選擇目標魚	
 b774f5e4d1	AutoHook/PresetCreator.cs	39	translate	P1	Preset Name: 	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設組名稱：	
 dddc74b55b	AutoHook/PresetCreator.cs	41	internal-id	-				
-000b109c92	AutoHook/PresetCreator.cs	41	preserve	-	Auto - {0}			hint shows the generated preset name saved to config
+000b109c92	AutoHook/PresetCreator.cs	41	translate	P1	Auto - {0}		自動 - {0}	
 b4b875f978	AutoHook/PresetCreator.cs	41	translate	P1	Preset Name	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設組名稱	
 4b98cdb766	AutoHook/PresetCreator.cs	77	translate	P1	Initial Bait: {0}	bait=釣餌#glossary	初始釣餌：{0}	glossary: bait=釣餌
 da1dad09df	AutoHook/PresetCreator.cs	88	translate	P1	Mooch order: {0}	Mooch=以小釣大#Action:297:0	以小釣大順序：{0}	
@@ -597,11 +597,11 @@ b89e7cd8ec	AutoHook/Resources/Localization/UIStrings.resx	391	translate	P1	Chum 
 a0daac93c8	AutoHook/Resources/Localization/UIStrings.resx	394	translate	P1	Enable Chum Timers	!Timers=任務計時#Addon:145:0;!Timers=任務情報#Addon:4590:0;Chum=撒餌#Action:4104:0	啟用撒餌計時	
 37544dd28f	AutoHook/Resources/Localization/UIStrings.resx	397	translate	P1	Same as the option above, but only when Chum is active	Chum=撒餌#Action:4104:0	與上方選項相同，但僅在撒餌生效時	
 1d5a557cf2	AutoHook/Resources/Localization/UIStrings.resx	400	translate	P1	Enable		啟用	
-4c4dd5bd28	AutoHook/Resources/Localization/UIStrings.resx	403	translate	P1	AutoGig		AutoGig	
+4c4dd5bd28	AutoHook/Resources/Localization/UIStrings.resx	403	translate	P1	AutoGig		自動刺魚	
 04b75db308	AutoHook/Resources/Localization/UIStrings.resx	406	translate	P1	This is an experimental feature and it might miss the fish. If you find it missing too much, try adjusting the SpearFishing window scale to something different	spearfishing=刺魚#glossary	這是實驗性功能，可能會刺不中魚。若經常刺不中，請嘗試將刺魚視窗的縮放比例調整為其他數值	glossary: spearfishing=刺魚
-18070adc44	AutoHook/Resources/Localization/UIStrings.resx	409	translate	P1	Enable AutoGig		啟用 AutoGig	
+18070adc44	AutoHook/Resources/Localization/UIStrings.resx	409	translate	P1	Enable AutoGig		啟用自動刺魚	
 ccbcf4b4f0	AutoHook/Resources/Localization/UIStrings.resx	412	translate	P1	Hide overlay during Spearfishing	overlay=覆蓋層#glossary;spearfishing=刺魚#glossary	刺魚時隱藏覆蓋層	glossary: spearfishing=刺魚
-907082e64e	AutoHook/Resources/Localization/UIStrings.resx	415	translate	P1	It'll only hide if the AutoGig option is disabled		僅在停用 AutoGig 選項時才會隱藏	
+907082e64e	AutoHook/Resources/Localization/UIStrings.resx	415	translate	P1	It'll only hide if the AutoGig option is disabled		僅在停用自動刺魚選項時才會隱藏	
 89da3876c2	AutoHook/Resources/Localization/UIStrings.resx	418	translate	P1	Draw fish hitbox	!Draw=不分勝負#Addon:4748:0;!Draw=平局#Addon:9192:0;!Draw=平手#Addon:9839:0	繪製魚的判定範圍	
 86d29193df	AutoHook/Resources/Localization/UIStrings.resx	421	translate	P1	The hitbox its only available for the fish of the Size and Speed selected		判定範圍僅適用於所選大小與速度的魚	
 514aebec87	AutoHook/Resources/Localization/UIStrings.resx	424	translate	P1	Draw gig hitbox	!Draw=不分勝負#Addon:4748:0;!Draw=平局#Addon:9192:0;!Draw=平手#Addon:9839:0;Gig=刺魚#Action:7632:0	繪製刺魚判定範圍	
@@ -659,7 +659,7 @@ e6eb414621	AutoHook/Resources/Localization/UIStrings.resx	578	translate	P1	Cast 
 bf33d6e7ed	AutoHook/Resources/Localization/UIStrings.resx	584	translate	P1	Global Auto Cast Line	!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0;Cast=拋竿#Action:289:0	全域自動拋竿	
 560dc48f17	AutoHook/Resources/Localization/UIStrings.resx	587	translate	P1	Use Thaliak's Favor	Thaliak's Favor=沙利亞克的恩寵#Action:26804:0	使用沙利亞克的恩寵	
 2f10e47340	AutoHook/Resources/Localization/UIStrings.resx	590	translate	P1	Use Nature's Bounty	Nature's Bounty=嘉惠#Action:7909:0	使用嘉惠	
-bff6061c3c	AutoHook/Resources/Localization/UIStrings.resx	593	translate	P1	Enable AutoGig		啟用 AutoGig	
+bff6061c3c	AutoHook/Resources/Localization/UIStrings.resx	593	translate	P1	Enable AutoGig		啟用自動刺魚	
 524c738018	AutoHook/Resources/Localization/UIStrings.resx	596	translate	P1	Hitbox		判定範圍	
 cbb523b859	AutoHook/Resources/Localization/UIStrings.resx	599	translate	P1	Gig Hitbox	Gig=刺魚#Action:7632:0	刺魚判定範圍	
 8563d4f5ed	AutoHook/Resources/Localization/UIStrings.resx	602	translate	P1	Use Makeshift Bait	Makeshift Bait=熟練漁技#Action:26805:0;!Makeshift Bait=不受以小釣大發動條件限制#Status:2779:0	使用熟練漁技	
@@ -759,7 +759,7 @@ eeb3e08d0b	AutoHook/Resources/Localization/UIStrings.resx	864	translate	P1	This 
 9485289b68	AutoHook/Resources/Localization/UIStrings.resx	891	translate	P1	Delay before hooking (in ms)	!Delay=攻擊間隔#Addon:268:0;Hook=提鉤#Action:296:0	提鉤前延遲（毫秒）	
 157908daea	AutoHook/Resources/Localization/UIStrings.resx	894	translate	P1	Preset not found	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0;Not Found=不存在#OnlineStatus:9:6	預設組不存在	
 6f5d0fb867	AutoHook/Resources/Localization/UIStrings.resx	897	translate	P1	Set custom preset by chat command -> /ahpreset presetName	Preset=預設#Addon:14686:0	以聊天指令設定自訂預設組 -> /ahpreset presetName	
-bc651644dc	AutoHook/Resources/Localization/UIStrings.resx	900	translate	P1	Set Autogig preset by chat command -> /agpreset presetName	Preset=預設#Addon:14686:0	以聊天指令設定 Autogig 預設組 -> /agpreset presetName	
+bc651644dc	AutoHook/Resources/Localization/UIStrings.resx	900	translate	P1	Set Autogig preset by chat command -> /agpreset presetName	Preset=預設#Addon:14686:0	以聊天指令設定自動刺魚預設組 -> /agpreset presetName	
 b99aae2afd	AutoHook/Resources/Localization/UIStrings.resx	903	translate	P1	Start casting with your selected preset	Cast=拋竿#Action:289:0;Preset=預設#Addon:14686:0	以選擇的預設組開始拋竿	
 036057556b	AutoHook/Resources/Localization/UIStrings.resx	906	translate	P1	Preset set to:	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設組已設為：	
 5a3afa18f2	AutoHook/Resources/Localization/UIStrings.resx	909	translate	P1	Gig Preset set to:	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0;Gig=刺魚#Action:7632:0	刺魚預設組已設為：	
@@ -917,11 +917,11 @@ cb15f305be	AutoHook/Resources/Localization/UIStrings.resx	1356	translate	P1	Righ
 63f44abb7a	AutoHook/Resources/Localization/UIStrings.resx	1368	translate	P1	Preset Gen	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設組產生器	
 32ebc5aebc	AutoHook/Resources/Localization/UIStrings.resx	1371	translate	P1	Preset Generator	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設組產生器	
 634c17614e	AutoHook/Resources/Localization/UIStrings.resx	1374	translate	P1	Fishing Presets	!Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0;!Presets=預設解析度#Addon:4028:0;!Presets=預設技能組#Addon:5514:0;Presets=預設#Lobby:200:3	釣魚預設組	
-723ad8e4a8	AutoHook/Resources/Localization/UIStrings.resx	1377	translate	P1	New accounts might need to wait a bit before being able to edit the wiki		新帳號可能需要等待一段時間才能編輯 wiki	
+723ad8e4a8	AutoHook/Resources/Localization/UIStrings.resx	1377	translate	P1	New accounts might need to wait a bit before being able to edit the wiki		新帳號可能需要等待一段時間才能編輯維基	
 14755be4e1	AutoHook/Resources/Localization/UIStrings.resx	1380	translate	P1	Fishing	!Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0	釣魚	
 8905b73301	AutoHook/Resources/Localization/UIStrings.resx	1383	translate	P1	Spearfishing	spearfishing=刺魚#glossary	刺魚	glossary: spearfishing=刺魚
-03f8b9097f	AutoHook/Resources/Localization/UIStrings.resx	1386	translate	P1	Click here to open the wiki page		按此開啟 wiki 頁面	
-3463c6ce5a	AutoHook/Resources/Localization/UIStrings.resx	1389	translate	P1	This tab is for community presets. You can get presets from the wiki or share your own.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Presets=預設#Lobby:200:3	此分頁用於社群預設組。你可以從 wiki 取得預設組，或分享你自己的預設組。	
+03f8b9097f	AutoHook/Resources/Localization/UIStrings.resx	1386	translate	P1	Click here to open the wiki page		按此開啟維基頁面	
+3463c6ce5a	AutoHook/Resources/Localization/UIStrings.resx	1389	translate	P1	This tab is for community presets. You can get presets from the wiki or share your own.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Presets=預設#Lobby:200:3	此分頁用於社群預設組。你可以從維基取得預設組，或分享你自己的預設組。	
 4d62fa98fe	AutoHook/Resources/Localization/UIStrings.resx	1392	translate	P1	Use when Identical Cast is active	Identical Cast=專一垂釣#Action:4596:0	在專一垂釣生效時使用	
 0e1fb413e1	AutoHook/Resources/Localization/UIStrings.resx	1395	translate	P1	Use when Surface Slap is active	Surface Slap=拍擊水面#Action:4595:0	在拍擊水面生效時使用	
 e3a2bceebd	AutoHook/Resources/Localization/UIStrings.resx	1398	translate	P1	Can't fish here		無法在此釣魚	
@@ -942,7 +942,7 @@ b3208fe7e6	AutoHook/Resources/Localization/UIStrings.resx	1440	translate	P1	Auto
 65840fc343	AutoHook/Resources/Localization/UIStrings.resx	1443	translate	P1	Options for when you catch a fish		釣到魚時的選項	
 0fb1e97547	AutoHook/Resources/Localization/UIStrings.resx	1446	translate	P1	Just extra options		只是額外的選項	
 1cf014234e	AutoHook/Resources/Localization/UIStrings.resx	1449	translate	P1	Options for auto casting actions		自動施放技能的選項	
-5e6a03330c	AutoHook/Resources/Localization/UIStrings.resx	1452	translate	P1	Get Wiki Presets	!Presets=預設解析度#Addon:4028:0;!Presets=預設技能組#Addon:5514:0;Presets=預設#Lobby:200:3	取得 Wiki 預設組	
+5e6a03330c	AutoHook/Resources/Localization/UIStrings.resx	1452	translate	P1	Get Wiki Presets	!Presets=預設解析度#Addon:4028:0;!Presets=預設技能組#Addon:5514:0;Presets=預設#Lobby:200:3	取得維基預設組	
 f943bac23c	AutoHook/Resources/Localization/UIStrings.resx	1455	translate	P1	Click to toggle on/off		按一下以切換開／關	
 58c9758bca	AutoHook/Resources/Localization/UIStrings.resx	1458	translate	P1	You can also click the fish image to toggle the plugin on/off	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;plugin=插件#glossary	你也可以按魚的圖示來切換插件開／關	
 7bc854c710	AutoHook/Resources/Localization/UIStrings.resx	1461	translate	P1	Make a Copy		建立副本	
@@ -991,7 +991,7 @@ d987f5aab5	AutoHook/SeFunctions/SeFunctionBase.cs	36	log	-	Trying to generate de
 c3cd10833e	AutoHook/SeFunctions/SeFunctionBase.cs	52	log	-	[SeFunctionBase] Trying to call {0}, but no pointer available.			
 6afadf0568	AutoHook/SeFunctions/SeFunctionBase.cs	66	log	-	[SeFunctionBase] Trying to create Hook for {0}, but no pointer available.			
 9e3873b388	AutoHook/Service.cs	13	preserve	-	AutoHook			
-83ec0a8916	AutoHook/Service.cs	15	preserve	-	Global Preset	Preset=預設#Addon:14686:0;Preset=預設樣式#Addon:15020:0		preset name saved to config and matched; the status line draws UIStrings.GlobalPreset instead: AutoHook/Fishing/FishingManager.cs:168
+83ec0a8916	AutoHook/Service.cs	15	translate	P1	Global Preset	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	全域預設組	wrapped at use: AutoHook/Utils/TwText.cs:32 (stored preset name translated at draw sites)
 08c46e5867	AutoHook/Service.cs	23	preserve	-				
 2d4d65b151	AutoHook/Service.cs	25	preserve	-	-			
 2b142501e4	AutoHook/Spearfishing/AutoGig.cs	33	internal-id	-	Gig			fallback action name for /ac
@@ -1110,14 +1110,15 @@ b53946955e	AutoHook/Ui/TabCommunity.cs	147	translate	P0	No new presets to import
 6fad72d610	AutoHook/Ui/TabCommunity.cs	173	translate	P0	Imported {0} preset(s){1}.	Preset=預設#Addon:14686:0	已匯入 {0} 個預設組{1}。	
 441da56fcc	AutoHook/Ui/TabCommunity.cs	173	translate	P0	, skipped {0} duplicate(s)		，略過 {0} 個重複項目	
 c2e01d8042	AutoHook/Ui/TabCommunity.cs	175	translate	P0	No new presets to import.	Presets=預設#Lobby:200:3	沒有可匯入的新預設組。	
-6d38688546	AutoHook/Ui/TabCommunity.cs	208	preserve	-	- {0}			
-8f6461ef8c	AutoHook/Ui/TabCommunity.cs	211	internal-id	-	PresetOptions###{0}			ImGui popup id
-26ae344688	AutoHook/Ui/TabCommunity.cs	253	translate	P0	Imported {0} preset(s){1}.	Preset=預設#Addon:14686:0	已匯入 {0} 個預設組{1}。	
-a1d29cf575	AutoHook/Ui/TabCommunity.cs	253	translate	P0	, skipped {0} duplicate(s)		，略過 {0} 個重複項目	
-6220ddd02a	AutoHook/Ui/TabCommunity.cs	255	translate	P0	No new presets to import.	Presets=預設#Lobby:200:3	沒有可匯入的新預設組。	
-e2aa5780d8	AutoHook/Ui/TabCommunity.cs	260	internal-id	-	PresetOptions			
-66ea146eeb	AutoHook/Ui/TabCommunity.cs	264	parser	-	[Old Version]			
-d1d0ad0501	AutoHook/Ui/TabCommunity.cs	293	preserve	-	https://github.com/PunishXIV/AutoHook/wiki			
+6d38688546	AutoHook/Ui/TabCommunity.cs	209	preserve	-	- {0}			
+75ad703231	AutoHook/Ui/TabCommunity.cs	209	preserve	-	- {0}			
+8f6461ef8c	AutoHook/Ui/TabCommunity.cs	212	internal-id	-	PresetOptions###{0}			ImGui popup id
+26ae344688	AutoHook/Ui/TabCommunity.cs	254	translate	P0	Imported {0} preset(s){1}.	Preset=預設#Addon:14686:0	已匯入 {0} 個預設組{1}。	
+a1d29cf575	AutoHook/Ui/TabCommunity.cs	254	translate	P0	, skipped {0} duplicate(s)		，略過 {0} 個重複項目	
+6220ddd02a	AutoHook/Ui/TabCommunity.cs	256	translate	P0	No new presets to import.	Presets=預設#Lobby:200:3	沒有可匯入的新預設組。	
+e2aa5780d8	AutoHook/Ui/TabCommunity.cs	261	internal-id	-	PresetOptions			
+66ea146eeb	AutoHook/Ui/TabCommunity.cs	265	parser	-	[Old Version]			
+d1d0ad0501	AutoHook/Ui/TabCommunity.cs	294	preserve	-	https://github.com/PunishXIV/AutoHook/wiki			
 0451ff0d88	AutoHook/Ui/TabDebug.cs	39	log	-	ExecuteCommandDetour: {0} {1} {2} {3} {4}			
 bad43b7b16	AutoHook/Ui/TabDebug.cs	48	translate	P2	Debug		除錯	
 c528724e2c	AutoHook/Ui/TabDebug.cs	55	translate	P2	Theres no debug here its just random stuff i add to see what happens		這裡沒有除錯功能，只是我隨意加來看看會發生什麼的東西	
@@ -1147,8 +1148,8 @@ a9f3506281	AutoHook/Ui/TabDebug.cs	122	translate	P2	Swimbait Id	Swimbait=游動�
 cc652f3312	AutoHook/Ui/TabDebug.cs	129	translate	P2	copy mooches	Mooch=以小釣大#Action:297:0	複製以小釣大	
 c9722e83f2	AutoHook/Ui/TabDebug.cs	130	preserve	-	\n			
 f30f80e209	AutoHook/Ui/TabDebug.cs	130	preserve	-	[{0}] {1}			
-5099a24abf	AutoHook/Ui/TabDebug.cs	132	translate	P2	Get Wiki presets	Presets=預設#Lobby:200:3	取得 Wiki 預設組	
-9723410e4d	AutoHook/Ui/TabDebug.cs	136	translate	P2	Get Wiki info (cd: {0})		取得 Wiki 資訊（冷卻：{0}）	
+5099a24abf	AutoHook/Ui/TabDebug.cs	132	translate	P2	Get Wiki presets	Presets=預設#Lobby:200:3	取得維基預設組	
+9723410e4d	AutoHook/Ui/TabDebug.cs	136	translate	P2	Get Wiki info (cd: {0})		取得維基資訊（冷卻：{0}）	
 d3ce3328d3	AutoHook/Ui/TabDebug.cs	136	preserve	-	WikiUpdate			
 339a4aea72	AutoHook/Ui/TabDebug.cs	145	translate	P2	Preset: {0}, Qtd: {1}	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	預設組：{0}，數量：{1}	
 629d6f8442	AutoHook/Ui/TabDebug.cs	147	preserve	-	-> {0}			
@@ -1206,10 +1207,10 @@ e93951dade	AutoHook/Ui/TabFishingPresets.cs	540	internal-id	-
 41a50d2949	AutoHook/Ui/TabFishingPresets.cs	652	parser	-	[Old Version]			
 b4fbe9a69a	AutoHook/Ui/TabFishingPresets.cs	697	internal-id	-				
 61109fe8fe	AutoHook/Ui/TabFishingPresets.cs	735	internal-id	-				
-197b5d1c48	AutoHook/Ui/TabFishingPresets.cs	786	preserve	-	Copy_{0}			copied folder name saved to config
+197b5d1c48	AutoHook/Ui/TabFishingPresets.cs	786	translate	P1	Copy_{0}		複製_{0}	wrapped at use: AutoHook/Utils/TwText.cs:42 (stored copied folder name translated at draw sites)
 10a18679d9	AutoHook/Ui/TabFishingPresets.cs	855	internal-id	-	PresetOptions			
 dafb13f69e	AutoHook/Ui/TabFishingPresets.cs	867	internal-id	-	PresetRenameName			
-8ee58a0648	AutoHook/Ui/TabFishingPresets.cs	904	preserve	-	Copy_{0}			copied preset name saved to config
+8ee58a0648	AutoHook/Ui/TabFishingPresets.cs	904	translate	P1	Copy_{0}		複製_{0}	wrapped at use: AutoHook/Utils/TwText.cs:42 (stored copied preset name translated at draw sites)
 1cb65d2580	AutoHook/Ui/TabGlobalPreset.cs	18	internal-id	-	TabBarsGlobal			
 583c9f918c	AutoHook/Ui/TabSettings.cs	26	preserve	-	https://crowdin.com/project/autohook			
 bbb3192ab0	AutoHook/Ui/TabSettings.cs	35	preserve	-	https://github.com/PunishXIV/AutoHook/blob/main/AcceptCollectable.md			
@@ -1254,28 +1255,27 @@ c9283fdf1f	AutoHook/Utils/DrawUtil.cs	227	preserve	-
 db3b18b667	AutoHook/Utils/DrawUtil.cs	242	internal-id	-				
 3f626af436	AutoHook/Utils/DrawUtil.cs	246	preserve	-				
 f85d5c2e60	AutoHook/Utils/DrawUtil.cs	250	internal-id	-				
-1b277bbd91	AutoHook/Utils/DrawUtil.cs	262	translate	P1	Error, Try renaming		錯誤，請嘗試重新命名	
-db81217a6f	AutoHook/Utils/DrawUtil.cs	276	preserve	-				
-0940bdb4be	AutoHook/Utils/DrawUtil.cs	292	internal-id	-	PresetRenameName			
-1827b81a0c	AutoHook/Utils/DrawUtil.cs	300	internal-id	-	PresetRenameName			
-8170a454fe	AutoHook/Utils/DrawUtil.cs	303	preserve	-	Rename			initial rename buffer saved as the preset name
-4bc3487ddc	AutoHook/Utils/DrawUtil.cs	331	preserve	-	{0} {1}			
-da320624dd	AutoHook/Utils/DrawUtil.cs	369	internal-id	-	import_new_preset			
-b41726c9f6	AutoHook/Utils/DrawUtil.cs	375	preserve	-	import_new_preset			
-49a58ebfed	AutoHook/Utils/DrawUtil.cs	381	parser	-	[Old Version]			
-78ae3a41f4	AutoHook/Utils/DrawUtil.cs	420	internal-id	-	import_new_preset			
-4c6fbca665	AutoHook/Utils/DrawUtil.cs	426	preserve	-	import_new_preset			
-f7ccbbb827	AutoHook/Utils/DrawUtil.cs	431	parser	-	[Old Version]			
-46175cc2f6	AutoHook/Utils/DrawUtil.cs	483	parser	-	###			
-6596612ec5	AutoHook/Utils/DrawUtil.cs	487	preserve	-				
-6b0a5f6e32	AutoHook/Utils/DrawUtil.cs	490	internal-id	-				
-e3135a0182	AutoHook/Utils/DrawUtil.cs	521	preserve	-	 └			
-3ae72d38fd	AutoHook/Utils/DrawUtil.cs	541	preserve	-				
-57a8c8c9cf	AutoHook/Utils/DrawUtil.cs	567	preserve	-	 └			
-9b38e311ce	AutoHook/Utils/DrawUtil.cs	581	preserve	-				
-9270c3e370	AutoHook/Utils/DrawUtil.cs	584	parser	-	###			
-d428cac52e	AutoHook/Utils/DrawUtil.cs	584	internal-id	-	###			
-25bf7da9be	AutoHook/Utils/DrawUtil.cs	618	preserve	-				
+1b277bbd91	AutoHook/Utils/DrawUtil.cs	263	translate	P1	Error, Try renaming		錯誤，請嘗試重新命名	
+db81217a6f	AutoHook/Utils/DrawUtil.cs	278	preserve	-				
+0940bdb4be	AutoHook/Utils/DrawUtil.cs	294	internal-id	-	PresetRenameName			
+1827b81a0c	AutoHook/Utils/DrawUtil.cs	302	internal-id	-	PresetRenameName			
+4bc3487ddc	AutoHook/Utils/DrawUtil.cs	333	preserve	-	{0} {1}			
+da320624dd	AutoHook/Utils/DrawUtil.cs	371	internal-id	-	import_new_preset			
+b41726c9f6	AutoHook/Utils/DrawUtil.cs	377	preserve	-	import_new_preset			
+49a58ebfed	AutoHook/Utils/DrawUtil.cs	383	parser	-	[Old Version]			
+78ae3a41f4	AutoHook/Utils/DrawUtil.cs	422	internal-id	-	import_new_preset			
+4c6fbca665	AutoHook/Utils/DrawUtil.cs	428	preserve	-	import_new_preset			
+f7ccbbb827	AutoHook/Utils/DrawUtil.cs	433	parser	-	[Old Version]			
+46175cc2f6	AutoHook/Utils/DrawUtil.cs	485	parser	-	###			
+6596612ec5	AutoHook/Utils/DrawUtil.cs	489	preserve	-				
+6b0a5f6e32	AutoHook/Utils/DrawUtil.cs	492	internal-id	-				
+e3135a0182	AutoHook/Utils/DrawUtil.cs	523	preserve	-	 └			
+3ae72d38fd	AutoHook/Utils/DrawUtil.cs	543	preserve	-				
+57a8c8c9cf	AutoHook/Utils/DrawUtil.cs	569	preserve	-	 └			
+9b38e311ce	AutoHook/Utils/DrawUtil.cs	583	preserve	-				
+9270c3e370	AutoHook/Utils/DrawUtil.cs	586	parser	-	###			
+d428cac52e	AutoHook/Utils/DrawUtil.cs	586	internal-id	-	###			
+25bf7da9be	AutoHook/Utils/DrawUtil.cs	620	preserve	-				
 b0fed0a2ee	AutoHook/Utils/GameRes.cs	16	parser	-				
 c86e31e9b4	AutoHook/Utils/GameRes.cs	36	preserve	-	Data\\FishData\\fish_list.json			
 1076c9f102	AutoHook/Utils/GameRes.cs	46	preserve	-	Data\\FishData\\bitetimers.json			
@@ -1296,6 +1296,23 @@ f5c46f185d	AutoHook/Utils/PlayerRes.cs	234	preserve	-
 23147d5a72	AutoHook/Utils/SignaturePatterns.cs	6	internal-id	-	E8 ?? ?? ?? ?? 41 C6 04 24			signature
 853672761e	AutoHook/Utils/SignaturePatterns.cs	10	internal-id	-	48 89 6C 24 ?? 56 41 56 41 57 48 81 EC ?? ?? ?? ?? 48 8B 05 ?? ?? ?? ?? 48 33 C4 48 89 84 24 ?? ?? ?? ?? 48 8B 01			signature
 72be7a41f9	AutoHook/Utils/SignaturePatterns.cs	13	internal-id	-	48 8D 35 ?? ?? ?? ?? 4C 8B CE	CE=青磷水#Addon:11344:0		signature
+6ac95de17c	AutoHook/Utils/TwText.cs	9	parser	-	zh-TW			
+33fa087cb6	AutoHook/Utils/TwText.cs	20	preserve	-	{0} {1}			
+bb1abac1cb	AutoHook/Utils/TwText.cs	21	preserve	-	{0}###{1}			
+f8611b575e	AutoHook/Utils/TwText.cs	33	parser	-	Old Preset			
+cca7f00f80	AutoHook/Utils/TwText.cs	34	translate	P1	Old Preset	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	舊預設組	
+4c3e79f613	AutoHook/Utils/TwText.cs	35	parser	-	[Old Version] 			
+c737cad57b	AutoHook/Utils/TwText.cs	36	translate	P1	[Old Version] {0}		[舊版] {0}	
+6fa0239d93	AutoHook/Utils/TwText.cs	36	parser	-	[Old Version] 			
+c1758b9f23	AutoHook/Utils/TwText.cs	37	parser	-	anon_			
+7ac3811aa6	AutoHook/Utils/TwText.cs	38	translate	P1	anon_{0}		匿名_{0}	
+f09914145f	AutoHook/Utils/TwText.cs	38	preserve	-	anon_			
+e1c52891df	AutoHook/Utils/TwText.cs	39	parser	-	Auto - 			
+429d0161e9	AutoHook/Utils/TwText.cs	40	translate	P1	Auto - {0}		自動 - {0}	
+9680e101cd	AutoHook/Utils/TwText.cs	40	parser	-	Auto - 			
+77e8b87c08	AutoHook/Utils/TwText.cs	41	parser	-	Copy_			
+6e9f9299c6	AutoHook/Utils/TwText.cs	42	translate	P1	Copy_{0}		複製_{0}	
+698c61e827	AutoHook/Utils/TwText.cs	42	preserve	-	Copy_			
 4e6bdebaa5	AutoHook/Utils/WikiPresets.cs	10	preserve	-	https://github.com/PunishXIV/AutoHook/wiki			
 894896e646	AutoHook/Utils/WikiPresets.cs	11	preserve	-	https://raw.githubusercontent.com/wiki/PunishXIV/AutoHook			
 60498634d8	AutoHook/Utils/WikiPresets.cs	14	parser	-	```\\s*(AH\\s*[\\s\\S]*?)\\s*```			

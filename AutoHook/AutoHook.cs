@@ -186,7 +186,7 @@ public class AutoHook : IDalamudPlugin
 
         Service.Save();
         Service.Configuration.HookPresets.SelectedPreset = preset;
-        Svc.Chat.Print(@$"{UIStrings.Preset_set_to_} {preset.PresetName}");
+        Svc.Chat.Print(@$"{UIStrings.Preset_set_to_} {TwText.PresetName(preset.PresetName)}");
         Service.Save();
     }
 
@@ -203,7 +203,7 @@ public class AutoHook : IDalamudPlugin
 
             Service.Save();
             Service.Configuration.AutoGigConfig.SelectedPreset = preset;
-            Svc.Chat.Print(@$"{UIStrings.Gig_preset_set_to_} {preset.PresetName}");
+            Svc.Chat.Print(@$"{UIStrings.Gig_preset_set_to_} {TwText.PresetName(preset.PresetName)}");
             Service.Save();
         }
         catch (Exception e)

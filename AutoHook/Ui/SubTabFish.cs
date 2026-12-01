@@ -238,8 +238,8 @@ public class SubTabFish
             {
                 DrawUtil.DrawComboSelector(
                     Service.Configuration.HookPresets.CustomPresets,
-                    preset => preset.PresetName,
-                    fishConfig.PresetToSwap,
+                    preset => TwText.PresetName(preset.PresetName),
+                    TwText.PresetName(fishConfig.PresetToSwap),
                     preset => fishConfig.PresetToSwap = preset.PresetName);
 
                 ImGui.Spacing();

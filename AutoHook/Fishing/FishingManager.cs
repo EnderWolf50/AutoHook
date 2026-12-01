@@ -163,7 +163,7 @@ public partial class FishingManager : IDisposable
             : Presets.DefaultPreset.ListOfBaits.FirstOrDefault();
 
         var presetName = customHook?.Enabled ?? false
-            ? @$"{customHook.BaitFish.Name} ({Presets.SelectedPreset?.PresetName})"
+            ? @$"{customHook.BaitFish.Name} ({TwText.PresetName(Presets.SelectedPreset?.PresetName)})"
             : globalHook?.Enabled ?? false
                 ? @$"{(isMooching ? UIStrings.All_Mooches : UIStrings.All_Baits)} ({TwText.PresetName(Presets.DefaultPreset.PresetName)})"
                 : Loc.T("None");

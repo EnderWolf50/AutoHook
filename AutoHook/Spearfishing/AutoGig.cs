@@ -83,8 +83,8 @@ internal class AutoGig : Window, IDisposable
 
         DrawUtil.DrawComboSelector(
             _gigCfg.Presets,
-            preset => preset.PresetName,
-            _gigCfg.SelectedPreset?.PresetName ?? UIStrings.None,
+            preset => TwText.PresetName(preset.PresetName),
+            _gigCfg.SelectedPreset != null ? TwText.PresetName(_gigCfg.SelectedPreset.PresetName) : UIStrings.None,
             gig => _gigCfg.SelectedPreset = gig);
 
         ImGui.SetNextItemWidth(90);

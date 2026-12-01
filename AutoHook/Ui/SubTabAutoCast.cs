@@ -69,7 +69,7 @@ public class SubTabAutoCast
             if (Service.Configuration.HookPresets.SelectedPreset?.AutoCastsCfg.EnableAll ?? false)
                 ImGui.TextColored(ImGuiColors.DalamudViolet,
                     string.Format(UIStrings.Custom_AutoCast_Being_Used,
-                        Service.Configuration.HookPresets.SelectedPreset.PresetName));
+                        TwText.PresetName(Service.Configuration.HookPresets.SelectedPreset.PresetName)));
             else if (!acCfg.EnableAll)
                 ImGui.TextColored(ImGuiColors.ParsedBlue, UIStrings.SubAuto_Disabled);
         }

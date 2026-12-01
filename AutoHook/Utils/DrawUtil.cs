@@ -239,7 +239,7 @@ public static class DrawUtil
         ImGui.SetNextItemWidth(220 * ImGuiHelpers.GlobalScale);
 
         var selectedPreset = presetList.SelectedPreset;
-        if (ImGui.BeginCombo("###search", selectedPreset?.PresetName ?? UIStrings.Disabled))
+        if (ImGui.BeginCombo("###search", selectedPreset != null ? TwText.PresetName(selectedPreset.PresetName) : UIStrings.Disabled))
         {
             ImGui.SetNextItemWidth(210 * ImGuiHelpers.GlobalScale);
 
@@ -259,12 +259,14 @@ public static class DrawUtil
                 foreach (var item in presetList.PresetList)
                 {
                     using var id = ImRaii.PushId(item.UniqueId.ToString());
-                    var itemName = item.PresetName ?? Loc.T("Error, Try renaming");
+                    var rawName = item.PresetName;
+                    var itemName = rawName != null ? TwText.PresetName(rawName) : Loc.T("Error, Try renaming");
 
-                    if (_filterText.Length != 0 && !itemName.ToLower().Contains(_filterText.ToLower()))
+                    if (_filterText.Length != 0 && !itemName.ToLower().Contains(_filterText.ToLower()) &&
+                        !(rawName?.ToLower().Contains(_filterText.ToLower()) ?? false))
                         continue;
 
-                    var color = selectedPreset?.PresetName == itemName
+                    var color = selectedPreset?.PresetName == rawName
                         ? ImGuiColors.DalamudYellow
                         : ImGuiColors.DalamudWhite;
 
@@ -300,7 +302,7 @@ public static class DrawUtil
         if (ImGui.BeginPopup(@$"PresetRenameName"))
         {
             ImGui.Text(UIStrings.EnterToConfirm);
-            var name = selectedPreset.PresetName ?? "Rename";
+            var name = selectedPreset.PresetName ?? UIStrings.Rename;
             if (ImGui.InputText(TwText.Label(nameof(UIStrings.PresetName)), ref name, 64,
                     ImGuiInputTextFlags.AutoSelectAll | ImGuiInputTextFlags.EnterReturnsTrue))
             {

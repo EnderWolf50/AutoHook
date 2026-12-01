@@ -153,7 +153,7 @@ public class TabFishingPresets : BaseTab
                 ImGui.PushStyleColor(ImGuiCol.Text, ImGuiColors.DalamudOrange);
 
             // Display folder name with item count
-            string displayName = $"{folder.FolderName} ({folder.PresetIds.Count})";
+            string displayName = $"{TwText.PresetName(folder.FolderName)} ({folder.PresetIds.Count})";
 
             // Draw folder with tree node
             isOpen = ImGui.TreeNodeEx(displayName,
@@ -226,7 +226,7 @@ public class TabFishingPresets : BaseTab
             if (ImGui.BeginDragDropSource())
             {
                 ImGuiDragDrop.SetDragDropPayload("FOLDER_ORDER", folderIndex);
-                ImGui.Text($"{UIStrings.MovingFolder_} {folder.FolderName}");
+                ImGui.Text($"{UIStrings.MovingFolder_} {TwText.PresetName(folder.FolderName)}");
 
                 ImGui.EndDragDropSource();
             }
@@ -288,7 +288,7 @@ public class TabFishingPresets : BaseTab
 
         using (var a = ImRaii.PushColor(ImGuiCol.Text, color))
         {
-            if (ImGui.Selectable((selected ? "> " : "") + preset.PresetName,
+            if (ImGui.Selectable((selected ? "> " : "") + TwText.PresetName(preset.PresetName),
                     displayed?.UniqueId == preset.UniqueId,
                     ImGuiSelectableFlags.AllowDoubleClick))
             {
@@ -308,7 +308,7 @@ public class TabFishingPresets : BaseTab
         {
             // Use a different drag type to identify presets from folders
             ImGuiDragDrop.SetDragDropPayload("PRESET_IN_FOLDER", preset.UniqueId);
-            ImGui.Text($"{UIStrings.Moving_} {preset.PresetName}");
+            ImGui.Text($"{UIStrings.Moving_} {TwText.PresetName(preset.PresetName)}");
             ImGui.EndDragDropSource();
         }
 
@@ -366,7 +366,7 @@ public class TabFishingPresets : BaseTab
         var color = selected ? ImGuiColors.DalamudOrange : ImGuiColors.DalamudWhite;
         using (var a = ImRaii.PushColor(ImGuiCol.Text, color))
         {
-            if (ImGui.Selectable((selected ? "> " : "") + preset.PresetName,
+            if (ImGui.Selectable((selected ? "> " : "") + TwText.PresetName(preset.PresetName),
                     displayed?.UniqueId == preset.UniqueId,
                     ImGuiSelectableFlags.AllowDoubleClick))
             {
@@ -383,7 +383,7 @@ public class TabFishingPresets : BaseTab
         if (ImGui.BeginDragDropSource())
         {
             ImGuiDragDrop.SetDragDropPayload("PRESET_ORDER", i);
-            ImGui.Text($"{UIStrings.Moving_} {preset.PresetName}");
+            ImGui.Text($"{UIStrings.Moving_} {TwText.PresetName(preset.PresetName)}");
             ImGui.EndDragDropSource();
         }
 

@@ -38,7 +38,7 @@ public class PresetCreator
 
         DrawUtil.TextV(Loc.T("Preset Name: "));
         ImGui.SetNextItemWidth(220 * ImGuiHelpers.GlobalScale);
-        if (ImGui.InputTextWithHint("###input", $"Auto - {_selectedTargetFish?.Name ?? Loc.T("Preset Name")}",
+        if (ImGui.InputTextWithHint("###input", Loc.F("Auto - {0}", _selectedTargetFish?.Name ?? Loc.T("Preset Name")),
                 ref _newPresetName, 64, ImGuiInputTextFlags.AutoSelectAll))
         {
         }
