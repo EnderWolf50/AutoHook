@@ -66,17 +66,10 @@ public class AutoHook : IDalamudPlugin
         GameRes.Initialize();
 
         Service.Configuration = Configuration.Load();
-        UIStrings.Culture = new CultureInfo(Service.Configuration.CurrentLanguage == "tw" ? "zh-TW" : Service.Configuration.CurrentLanguage);
+        ApplyLanguage();
+        Svc.PluginInterface.LanguageChanged += OnDalamudLanguageChanged;
         _pluginUi = new PluginUi();
         _autoGig = new AutoGig();
-
-        foreach (var (command, help) in CommandHelp)
-        {
-            Svc.Commands.AddHandler(command, new CommandInfo(OnCommand)
-            {
-                HelpMessage = help
-            });
-        }
 
         HookManager = new FishingManager();
         AutoHookIpc = new AutoHookIPC();
@@ -84,6 +77,48 @@ public class AutoHook : IDalamudPlugin
 #if (DEBUG)
         OnOpenConfigUi();
 #endif
+    }
+
+    // The language AutoHook shows: the one picked in its Language setting, else Dalamud's.
+    internal static string EffectiveLanguage => Service.Configuration.LanguageChosen == true
+        ? Service.Configuration.CurrentLanguage
+        : Svc.PluginInterface.UiLanguage;
+
+    // Sets the resx culture and the catalog, then re-registers the commands so their help follows.
+    internal static void ApplyLanguage()
+    {
+        var language = EffectiveLanguage;
+        CultureInfo culture;
+        try
+        {
+            culture = new CultureInfo(language == "tw" ? "zh-TW" : language);
+        }
+        catch (CultureNotFoundException)
+        {
+            culture = CultureInfo.InvariantCulture;
+        }
+
+        UIStrings.Culture = culture;
+        Loc.SetLanguage(language);
+        Plugin?.RegisterCommands();
+    }
+
+    private static void OnDalamudLanguageChanged(string language)
+    {
+        if (Service.Configuration.LanguageChosen != true)
+            ApplyLanguage();
+    }
+
+    private void RegisterCommands()
+    {
+        foreach (var (command, help) in CommandHelp)
+        {
+            Svc.Commands.RemoveHandler(command);
+            Svc.Commands.AddHandler(command, new CommandInfo(OnCommand)
+            {
+                HelpMessage = help
+            });
+        }
     }
 
     private void OnCommand(string command, string args)
@@ -178,6 +213,7 @@ public class AutoHook : IDalamudPlugin
         Svc.PluginInterface.UiBuilder.Draw -= Service.WindowSystem.Draw;
         Svc.PluginInterface.UiBuilder.OpenConfigUi -= OnOpenConfigUi;
         Svc.PluginInterface.UiBuilder.OpenMainUi -= OnOpenConfigUi;
+        Svc.PluginInterface.LanguageChanged -= OnDalamudLanguageChanged;
 
         foreach (var (command, _) in CommandHelp)
         {

@@ -195,13 +195,14 @@ public class TabSettings : BaseTab
             @"zh",
             @"tw"
         };
-        var currentLanguage = languages.IndexOf(Service.Configuration.CurrentLanguage);
+        var currentLanguage = languages.IndexOf(AutoHook.EffectiveLanguage);
 
         if (!ImGui.Combo(Loc.T("Language###currentLanguage"), ref currentLanguage, languages.ToArray(), languages.Count))
             return;
 
         Service.Configuration.CurrentLanguage = languages[currentLanguage];
-        UIStrings.Culture = new CultureInfo(Service.Configuration.CurrentLanguage == "tw" ? "zh-TW" : Service.Configuration.CurrentLanguage);
+        Service.Configuration.LanguageChosen = true;
+        AutoHook.ApplyLanguage();
         Service.Save();
         //Service.Chat.Print("Saved");
     }

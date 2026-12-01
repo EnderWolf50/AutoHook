@@ -26,14 +26,14 @@ internal static class Loc
         }
 
         Loc.pluginInterface = pluginInterface;
-        pluginInterface.LanguageChanged += OnLanguageChanged;
-        OnLanguageChanged(pluginInterface.UiLanguage);
+        active = pluginInterface.UiLanguage == "tw";
     }
+
+    // AutoHook resolves its own language (its Language setting, else Dalamud's) and tells the catalog.
+    public static void SetLanguage(string language) => active = language == "tw";
 
     public static void Dispose()
     {
-        if (pluginInterface is not null)
-            pluginInterface.LanguageChanged -= OnLanguageChanged;
         pluginInterface = null;
         active = false;
         catalog = null;
@@ -57,6 +57,4 @@ internal static class Loc
 
     public static string F(string englishTemplate, params object?[] args) =>
         string.Format(CultureInfo.CurrentCulture, T(englishTemplate), args);
-
-    private static void OnLanguageChanged(string language) => active = language == "tw";
 }

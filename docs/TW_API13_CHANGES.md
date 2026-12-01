@@ -14,6 +14,7 @@
 - `AutoHook/IPC/AutoHookIPC.cs` (`b55fc06`): adds `[EzIPC]` to `SetPresetAutogig`, registering it as the IPC endpoint `AutoHook.SetPresetAutogig`. Why: Not recorded.
 - `AutoHook/IPC/AutoHookIPC.cs` (`b55fc06`): adds the `[EzIPC]` endpoint `AutoHook.DeleteSelectedAutogigPreset`, which removes the selected AutoGig preset and clears the selection, leaving normal fishing presets untouched. Why: Not recorded.
 - Traditional Chinese (Taiwan) interface: `AutoHook/Resources/Localization/UIStrings.zh-TW.resx` translates every `UIStrings` key except the unused `EditMe`; `AutoHook/Loc.cs` with the embedded catalog `AutoHook/Localization/zh-TW.json` covers the literals outside the resx (status line, chat messages, notifications, preset generator, community tab, debug tab, changelog window). The Language selector in Settings gains `tw`, which `AutoHook.cs` and `Ui/TabSettings.cs` map to `zh-TW`; the catalog follows Dalamud's language (`tw`), as `Loc.cs` does in every plugin. `CommandHelp` is now built when read, so command help follows the selected culture. The manifest `Punchline` and `Description` are hard-coded in Chinese. Game terms come from the Taiwan client data; the inventory is `docs/zh-TW-inventory.tsv`.
+- Language follows Dalamud until chosen: `Configuration.LanguageChosen` (nullable) records whether the player picked a language in AutoHook's Language selector. While it is not true, `AutoHook.ApplyLanguage` takes Dalamud's `UiLanguage` (and re-applies on `LanguageChanged`); once picked, `CurrentLanguage` wins. An old config without the field counts as chosen unless `CurrentLanguage` is `en`, the old default, which cannot be told apart from a deliberate pick and so follows Dalamud. The resx culture and the catalog (`Loc.SetLanguage`) now follow the same language, and the commands are (re)registered after the culture is set, so the installer's command help follows it. Every Preset rendering in the zh-TW resx and catalog is 「預設組」, so it no longer collides with 「預設」 (Default). The status line draws `UIStrings.GlobalPreset` instead of the stored preset name `Global Preset`.
 
 ## Build and package
 
@@ -49,6 +50,7 @@ Pending in the Taiwan client:
 - Mooching.
 - Collectable handling.
 - The AutoGig IPC endpoints, and any IPC consumer such as GatherBuddyReborn.
+- Language following Dalamud: with an existing config whose Language is `en`, and with a fresh config, AutoHook shows Traditional Chinese while Dalamud is `tw` (windows, status line, chat messages, and the `/ahbait`, `/ahcfg`, ... help in the plugin installer) and English after switching Dalamud to English, without a restart; after picking a language in AutoHook's Language selector, that language stays whatever Dalamud's is. Preset reads 「預設組」 and Default 「預設」 in the tabs, sidebar and status line.
 - Traditional Chinese interface: with Dalamud's language set to `tw` and `tw` chosen in AutoHook's Language selector, the windows, status line, chat messages, notifications, command help and changelog show Traditional Chinese; after switching Dalamud to English and AutoHook to `en`, they show English again.
 
 ## Rebase policy

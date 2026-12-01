@@ -127,16 +127,16 @@
         <value>取消</value>
     </data>
     <data name="ImportPresetFromClipboard" xml:space="preserve">
-        <value>從剪貼簿匯入預設。</value>
+        <value>從剪貼簿匯入預設組。</value>
     </data>
     <data name="Import" xml:space="preserve">
         <value>匯入</value>
     </data>
     <data name="PresetName" xml:space="preserve">
-        <value>預設名稱</value>
+        <value>預設組名稱</value>
     </data>
     <data name="ImportThisPreset" xml:space="preserve">
-        <value>要匯入此預設嗎？</value>
+        <value>要匯入此預設組嗎？</value>
     </data>
     <data name="AutoMooch" xml:space="preserve">
         <value>自動以小釣大</value>
@@ -145,16 +145,16 @@
         <value>加入最後釣到的魚：</value>
     </data>
     <data name="ExportPresetToClipboard" xml:space="preserve">
-        <value>將預設匯出至剪貼簿。</value>
+        <value>將預設組匯出至剪貼簿。</value>
     </data>
     <data name="PresetExportedToTheClipboard" xml:space="preserve">
-        <value>預設已匯出至剪貼簿</value>
+        <value>預設組已匯出至剪貼簿</value>
     </data>
     <data name="APresetWithTheSameNameAlreadyExists" xml:space="preserve">
-        <value>已有相同名稱的預設</value>
+        <value>已有相同名稱的預設組</value>
     </data>
     <data name="PresetAlreadyExist" xml:space="preserve">
-        <value>已有相同名稱的預設</value>
+        <value>已有相同名稱的預設組</value>
     </data>
     <data name="CurrentBaitMooch" xml:space="preserve">
         <value>目前的釣餌／以小釣大用魚：</value>
@@ -184,27 +184,27 @@
         <value>按右鍵重新命名</value>
     </data>
     <data name="EnterToConfirm" xml:space="preserve">
-        <value>編輯預設名稱（按 Enter 確認）</value>
+        <value>編輯預設組名稱（按 Enter 確認）</value>
     </data>
     <data name="HookPresets" xml:space="preserve">
-        <value>提鉤預設</value>
+        <value>提鉤預設組</value>
     </data>
     <data name="AddNewPreset" xml:space="preserve">
-        <value>新增預設</value>
+        <value>新增預設組</value>
     </data>
     <data name="TabPresets_DrawHeader_TabDescription" xml:space="preserve">
         <value>你可以在此依目前的釣餌或以小釣大自訂要使用的提鉤。
-若未指定釣餌／以小釣大，將改用全域預設。</value>
+若未指定釣餌／以小釣大，將改用全域預設組。</value>
     </data>
     <data name="TabPresets_DrawHeader_NewTabDescription" xml:space="preserve">
         <value>你可以在此依目前的釣餌或以小釣大自訂要使用的提鉤。
-若未指定釣餌／以小釣大，將改用全域預設。</value>
+若未指定釣餌／以小釣大，將改用全域預設組。</value>
     </data>
     <data name="NewPreset" xml:space="preserve">
-        <value>新預設</value>
+        <value>新預設組</value>
     </data>
     <data name="TabNameCustomPresets" xml:space="preserve">
-        <value>自訂預設</value>
+        <value>自訂預設組</value>
     </data>
     <data name="TabNameGPConfig" xml:space="preserve">
         <value>GP 設定</value>
@@ -563,7 +563,7 @@
         <value>這不是有效的匯入資料。</value>
     </data>
     <data name="New_Preset" xml:space="preserve">
-        <value>新預設</value>
+        <value>新預設組</value>
     </data>
     <data name="Auto_Casts" xml:space="preserve">
         <value>自動施放</value>
@@ -572,7 +572,7 @@
         <value>咬鉤後將使用拋竿（漁師技能）
 
 重要！！！
-若未啟用自動以小釣大（全域或自訂預設），將正常拋竿，你會失去以小釣大的機會（若原本有此機會）</value>
+若未啟用自動以小釣大（全域或自訂預設組），將正常拋竿，你會失去以小釣大的機會（若原本有此機會）</value>
     </data>
     <data name="Global_Auto_Cast_Line" xml:space="preserve">
         <value>全域自動拋竿</value>
@@ -679,7 +679,7 @@
         <value>普通提鉤</value>
     </data>
     <data name="GlobalPreset" xml:space="preserve">
-        <value>全域預設</value>
+        <value>全域預設組</value>
     </data>
     <data name="Bait" xml:space="preserve">
         <value>釣餌</value>
@@ -715,7 +715,7 @@
         <value>以小釣大設定</value>
     </data>
     <data name="Swap_Preset" xml:space="preserve">
-        <value>切換預設</value>
+        <value>切換預設組</value>
     </data>
     <data name="Swap_Bait" xml:space="preserve">
         <value>切換釣餌</value>
@@ -760,11 +760,11 @@
         <value>說明</value>
     </data>
     <data name="TabDefaultPreset_Description" xml:space="preserve">
-        <value>未偵測到自訂的釣餌／以小釣大／魚／自動施放時，會使用預設配置。你可以在此設定所有釣餌與以小釣大用魚的提鉤行為，除非已建立自訂預設。
+        <value>未偵測到自訂的釣餌／以小釣大／魚／自動施放時，會使用預設的預設組。你可以在此設定所有釣餌與以小釣大用魚的提鉤行為，除非已建立自訂預設組。
 指南請查看「指南」分頁。</value>
     </data>
     <data name="TabGlobalPreset_Description" xml:space="preserve">
-        <value>找不到自訂的提鉤／釣到的魚／自動施放設定時，會使用全域預設。你可以在此設定所有釣餌與以小釣大用魚的共同行為，除非已建立自訂預設</value>
+        <value>找不到自訂的提鉤／釣到的魚／自動施放設定時，會使用全域預設組。你可以在此設定所有釣餌與以小釣大用魚的共同行為，除非已建立自訂預設組</value>
     </data>
     <data name="Old_Preset_Warning" xml:space="preserve">
         <value>這是舊版的匯入資料，部分設定可能遺失。</value>
@@ -788,7 +788,7 @@
         <value>顯示除錯主控台</value>
     </data>
     <data name="Show_Chat_Logs_HelpText" xml:space="preserve">
-        <value>在聊天中顯示「已切換預設」等訊息</value>
+        <value>在聊天中顯示「已切換預設組」等訊息</value>
     </data>
     <data name="TabName_Config_Guides" xml:space="preserve">
         <value>設定／指南</value>
@@ -812,10 +812,10 @@
         <value>改用 [全域] 的自動施放</value>
     </data>
     <data name="GlobalActionsBeingUsed" xml:space="preserve">
-        <value>改用全域預設的自動技能</value>
+        <value>改用全域預設組的自動技能</value>
     </data>
     <data name="Custom_AutoCast_Being_Used" xml:space="preserve">
-        <value>改用自訂預設 [{0}] 的自動施放</value>
+        <value>改用自訂預設組 [{0}] 的自動施放</value>
     </data>
     <data name="Default_Extra_Being_Used" xml:space="preserve">
         <value>改用 [預設] 的額外設定</value>
@@ -824,7 +824,7 @@
         <value>改用 [全域] 的額外設定</value>
     </data>
     <data name="Custom_Extra_Being_Used" xml:space="preserve">
-        <value>改用自訂預設 [{0}] 的額外設定</value>
+        <value>改用自訂預設組 [{0}] 的額外設定</value>
     </data>
     <data name="Auto_Cast_Alert_Manual_Hook" xml:space="preserve">
         <value>重要！若手動提鉤，將不會使用自動施放。</value>
@@ -860,7 +860,7 @@
         <value>放生所有魚</value>
     </data>
     <data name="ReleaseAllFishHelpText" xml:space="preserve">
-        <value>若不想放生特定的魚，請將其加入預設並選擇「永不放生」</value>
+        <value>若不想放生特定的魚，請將其加入預設組並選擇「永不放生」</value>
     </data>
     <data name="Enable_Extra_Configs" xml:space="preserve">
         <value>啟用額外設定</value>
@@ -881,22 +881,22 @@
         <value>提鉤前延遲（毫秒）</value>
     </data>
     <data name="Preset_not_found" xml:space="preserve">
-        <value>預設不存在</value>
+        <value>預設組不存在</value>
     </data>
     <data name="Set_preset_command" xml:space="preserve">
-        <value>以聊天指令設定自訂預設 -&gt; /ahpreset presetName</value>
+        <value>以聊天指令設定自訂預設組 -&gt; /ahpreset presetName</value>
     </data>
     <data name="Set_agpreset_command" xml:space="preserve">
-        <value>以聊天指令設定 Autogig 預設 -&gt; /agpreset presetName</value>
+        <value>以聊天指令設定 Autogig 預設組 -&gt; /agpreset presetName</value>
     </data>
     <data name="Starts_AutoHook" xml:space="preserve">
-        <value>以選擇的預設開始拋竿</value>
+        <value>以選擇的預設組開始拋竿</value>
     </data>
     <data name="Preset_set_to_" xml:space="preserve">
-        <value>預設已設為：</value>
+        <value>預設組已設為：</value>
     </data>
     <data name="Gig_preset_set_to_" xml:space="preserve">
-        <value>刺魚預設已設為：</value>
+        <value>刺魚預設組已設為：</value>
     </data>
     <data name="When_gaining_spectral_current" xml:space="preserve">
         <value>幻海流出現時...</value>
@@ -953,7 +953,7 @@
         <value>僅在啟用強心劑時適用</value>
     </data>
     <data name="Show_Presets_As_Sidebar" xml:space="preserve">
-        <value>將預設選單顯示為側邊欄</value>
+        <value>將預設組選單顯示為側邊欄</value>
     </data>
     <data name="Hide_Tab_Description" xml:space="preserve">
         <value>隱藏分頁說明</value>
@@ -965,7 +965,7 @@
         <value>重設計數器</value>
     </data>
     <data name="Reset_counter_after_swapping_presets" xml:space="preserve">
-        <value>切換預設後重設提鉤次數／釣獲數</value>
+        <value>切換預設組後重設提鉤次數／釣獲數</value>
     </data>
     <data name="Only_use_when_Cordial_is_available" xml:space="preserve">
         <value>僅在強心劑可用時使用</value>
@@ -995,7 +995,7 @@
         <value>技能會由上而下使用。按箭頭按鈕可重新排序。</value>
     </data>
     <data name="Current_Selected_Preset" xml:space="preserve">
-        <value>目前選擇的預設：</value>
+        <value>目前選擇的預設組：</value>
     </data>
     <data name="AutoCastOnlyUnderFishEyes" xml:space="preserve">
         <value>僅在魚眼生效時使用。</value>
@@ -1150,7 +1150,7 @@
         <value>選擇開始釣魚時使用的釣餌：</value>
     </data>
     <data name="BaitPresetPriorityWarning" xml:space="preserve">
-        <value>此處的釣餌與預設切換優先於「釣到的魚」的切換</value>
+        <value>此處的釣餌與預設組切換優先於「釣到的魚」的切換</value>
     </data>
     <data name="WhenAnglersAt" xml:space="preserve">
         <value>當漁師之計的階數達到...</value>
@@ -1168,7 +1168,7 @@
         <value>全部刺取</value>
     </data>
     <data name="IgnoresPresets" xml:space="preserve">
-        <value>忽略預設</value>
+        <value>忽略預設組</value>
     </data>
     <data name="CatchAllNotice" xml:space="preserve">
         <value>已啟用全部刺取。刺魚時將忽略下方設定..</value>
@@ -1177,7 +1177,7 @@
         <value>僅在啟用全部刺取時</value>
     </data>
     <data name="CatchAllGigWindow" xml:space="preserve">
-        <value>已啟用全部刺取。將忽略預設。</value>
+        <value>已啟用全部刺取。將忽略預設組。</value>
     </data>
     <data name="Intuition" xml:space="preserve">
         <value>漁師之識</value>
@@ -1186,7 +1186,7 @@
         <value>延遲設定</value>
     </data>
     <data name="GeneratePreset" xml:space="preserve">
-        <value>產生預設</value>
+        <value>產生預設組</value>
     </data>
     <data name="OnlyWhenMoochNotAvailable" xml:space="preserve">
         <value>僅在無法以小釣大時</value>
@@ -1282,7 +1282,7 @@
         <value>僅在目前這種魚的游動餌存量少於指定數量時使用熟練妙招（0-3）</value>
     </data>
     <data name="Swap_Preset_After_Swimbait" xml:space="preserve">
-        <value>游動餌後切換預設：</value>
+        <value>游動餌後切換預設組：</value>
     </data>
     <data name="WhenSwimbaitFills" xml:space="preserve">
         <value>游動餌已滿時</value>
@@ -1339,28 +1339,28 @@
         <value>已停用</value>
     </data>
     <data name="PresetCopied" xml:space="preserve">
-        <value>預設已複製到剪貼簿</value>
+        <value>預設組已複製到剪貼簿</value>
     </data>
     <data name="RightClickOptions" xml:space="preserve">
         <value>按右鍵開啟選項</value>
     </data>
     <data name="PresetImported" xml:space="preserve">
-        <value>預設已匯入</value>
+        <value>預設組已匯入</value>
     </data>
     <data name="Delete" xml:space="preserve">
         <value>刪除</value>
     </data>
     <data name="CommunityPresets" xml:space="preserve">
-        <value>社群預設</value>
+        <value>社群預設組</value>
     </data>
     <data name="PresetGen" xml:space="preserve">
-        <value>預設產生</value>
+        <value>預設組產生</value>
     </data>
     <data name="PresetGenerator" xml:space="preserve">
-        <value>預設產生器</value>
+        <value>預設組產生器</value>
     </data>
     <data name="FishingPresets" xml:space="preserve">
-        <value>釣魚預設</value>
+        <value>釣魚預設組</value>
     </data>
     <data name="NewAccountWarning" xml:space="preserve">
         <value>新帳號可能需要等待一段時間才能編輯 wiki</value>
@@ -1375,7 +1375,7 @@
         <value>按此開啟 wiki 頁面</value>
     </data>
     <data name="CommunityDescription" xml:space="preserve">
-        <value>此分頁用於社群預設。你可以從 wiki 取得預設，或分享你自己的預設。</value>
+        <value>此分頁用於社群預設組。你可以從 wiki 取得預設組，或分享你自己的預設組。</value>
     </data>
     <data name="UseIcActive" xml:space="preserve">
         <value>在專一垂釣生效時使用</value>
@@ -1396,7 +1396,7 @@
         <value>重新命名</value>
     </data>
     <data name="GlobalPresetHelpText" xml:space="preserve">
-        <value>若未選擇預設，將使用全域預設</value>
+        <value>若未選擇預設組，將使用全域預設組</value>
     </data>
     <data name="AlreadySwapped" xml:space="preserve">
         <value>（已切換）</value>
@@ -1438,7 +1438,7 @@
         <value>自動施放技能的選項</value>
     </data>
     <data name="GetWikiPresets" xml:space="preserve">
-        <value>取得 Wiki 預設</value>
+        <value>取得 Wiki 預設組</value>
     </data>
     <data name="ClickToToggle" xml:space="preserve">
         <value>按一下以切換開／關</value>
@@ -1450,7 +1450,7 @@
         <value>建立副本</value>
     </data>
     <data name="StatusNoPreset" xml:space="preserve">
-        <value>沒有使用中的預設，將改用全域預設</value>
+        <value>沒有使用中的預設組，將改用全域預設組</value>
     </data>
     <data name="LureSSActive" xml:space="preserve">
         <value>僅在拍擊水面生效時使用誘餌</value>
@@ -1528,22 +1528,22 @@
         <value>輸入新資料夾的名稱：</value>
     </data>
     <data name="NoPresetsSelected" xml:space="preserve">
-        <value>未選擇要匯入的預設</value>
+        <value>未選擇要匯入的預設組</value>
     </data>
     <data name="RenamePreset" xml:space="preserve">
-        <value>重新命名預設</value>
+        <value>重新命名預設組</value>
     </data>
     <data name="ImportFolderAndPresets" xml:space="preserve">
-        <value>要匯入此資料夾及其預設嗎？</value>
+        <value>要匯入此資料夾及其預設組嗎？</value>
     </data>
     <data name="Presets_" xml:space="preserve">
-        <value>預設：</value>
+        <value>預設組：</value>
     </data>
     <data name="FolderName" xml:space="preserve">
         <value>資料夾名稱</value>
     </data>
     <data name="ImportPresetOrFolder" xml:space="preserve">
-        <value>從剪貼簿匯入預設或資料夾</value>
+        <value>從剪貼簿匯入預設組或資料夾</value>
     </data>
     <data name="CreateFolder" xml:space="preserve">
         <value>建立資料夾</value>
