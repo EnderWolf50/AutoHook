@@ -55,12 +55,6 @@ internal static class TwText
             return UIStrings.GlobalPreset;
         if (presetName == "Old Preset")
             return Loc.T("Old Preset");
-        if (presetName.StartsWith("[Old Version] ", StringComparison.Ordinal))
-            return Loc.F("[Old Version] {0}", PresetName(presetName["[Old Version] ".Length..]));
-        if (presetName.StartsWith("anon_", StringComparison.Ordinal))
-            return Loc.F("anon_{0}", PresetName(presetName["anon_".Length..]));
-        if (presetName.StartsWith("Copy_", StringComparison.Ordinal))
-            return Loc.F("Copy_{0}", PresetName(presetName["Copy_".Length..]));
         return presetName;
     }
 }

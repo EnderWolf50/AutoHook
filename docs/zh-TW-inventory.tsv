@@ -1315,15 +1315,6 @@ c382054129	AutoHook/Utils/TwText.cs	31	translate	P1	Triple	Triple Hook=三重提
 ee86fa29bc	AutoHook/Utils/TwText.cs	43	translate	P1	None		無	
 f8611b575e	AutoHook/Utils/TwText.cs	56	parser	-	Old Preset			
 cca7f00f80	AutoHook/Utils/TwText.cs	57	translate	P1	Old Preset	Preset=預設#Addon:14686:0;!Preset=預設樣式#Addon:15020:0	舊預設組	
-4c3e79f613	AutoHook/Utils/TwText.cs	58	parser	-	[Old Version] 			
-c737cad57b	AutoHook/Utils/TwText.cs	59	translate	P1	[Old Version] {0}		[舊版] {0}	
-6fa0239d93	AutoHook/Utils/TwText.cs	59	parser	-	[Old Version] 			
-c1758b9f23	AutoHook/Utils/TwText.cs	60	parser	-	anon_			
-7ac3811aa6	AutoHook/Utils/TwText.cs	61	translate	P1	anon_{0}		匿名_{0}	
-f09914145f	AutoHook/Utils/TwText.cs	61	preserve	-	anon_			
-77e8b87c08	AutoHook/Utils/TwText.cs	62	parser	-	Copy_			
-6e9f9299c6	AutoHook/Utils/TwText.cs	63	translate	P1	Copy_{0}		複製_{0}	
-698c61e827	AutoHook/Utils/TwText.cs	63	preserve	-	Copy_			
 4e6bdebaa5	AutoHook/Utils/WikiPresets.cs	10	preserve	-	https://github.com/PunishXIV/AutoHook/wiki			
 894896e646	AutoHook/Utils/WikiPresets.cs	11	preserve	-	https://raw.githubusercontent.com/wiki/PunishXIV/AutoHook			
 60498634d8	AutoHook/Utils/WikiPresets.cs	14	parser	-	```\\s*(AH\\s*[\\s\\S]*?)\\s*```			
